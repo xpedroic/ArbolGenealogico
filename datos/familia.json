@@ -169,7 +169,7 @@
    "sexo": "M",
    "vivo": true,
    "nacimiento": {},
-   "padre": null,
+   "padre": "luis",
    "madre": null,
    "certeza": "confirmado"
   },
@@ -180,8 +180,8 @@
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
-   "padre": null,
-   "madre": null,
+   "padre": "francisco-noblejas",
+   "madre": "luciana",
    "certeza": "confirmado"
   },
   {
@@ -192,8 +192,61 @@
    "vivo": true,
    "nacimiento": {},
    "padre": null,
-   "madre": null,
+   "madre": "eusebia",
    "certeza": "confirmado"
+  },
+  {
+   "id": "luis",
+   "nombre": "Luis",
+   "apellidos": "Algaba",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado",
+   "pendientes": [
+    "Averiguar su segundo apellido."
+   ]
+  },
+  {
+   "id": "francisco-noblejas",
+   "nombre": "Francisco",
+   "apellidos": "Noblejas",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado",
+   "pendientes": [
+    "Averiguar su segundo apellido."
+   ]
+  },
+  {
+   "id": "luciana",
+   "nombre": "Luciana",
+   "apellidos": "Lucendo",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado",
+   "pendientes": [
+    "Averiguar su segundo apellido."
+   ]
+  },
+  {
+   "id": "eusebia",
+   "nombre": "Eusebia",
+   "apellidos": "Chaparro",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "pendientes": [
+    "Averiguar su segundo apellido.",
+    "Confirmar el nombre: la familia lo anotó como «Eusebio», pero como abuela materna."
+   ]
   }
  ],
  "uniones": [],
@@ -330,12 +383,12 @@
   },
   {
    "nombre": "Algaba",
-   "persona": "josefa",
+   "persona": "luis",
    "menciones": []
   },
   {
    "nombre": "Noblejas",
-   "persona": "miguel",
+   "persona": "francisco-noblejas",
    "lugar": "noblejas",
    "origen": "Coincide con el nombre de un pueblo de Toledo. Que venga de allí es solo una suposición.",
    "menciones": []
@@ -418,6 +471,16 @@
    ]
   },
   {
+   "nombre": "Lucendo",
+   "persona": "luciana",
+   "origen": "De origen incierto y muy poco frecuente: aparece sobre todo en Madrid y en la provincia de Ciudad Real. Al ser tan raro, es una buena pista para buscar.",
+   "fuente": {
+    "nombre": "Instituto de Historia Familiar, «Lucendo»",
+    "url": "https://www.heraldicafamiliar.com/lucendo/"
+   },
+   "menciones": []
+  },
+  {
    "nombre": "Pérez",
    "persona": "emiliana",
    "menciones": []
@@ -433,13 +496,8 @@
    "menciones": []
   },
   {
-   "nombre": "Lucendo",
-   "persona": "miguel",
-   "menciones": []
-  },
-  {
    "nombre": "Chaparro",
-   "persona": "emilia",
+   "persona": "eusebia",
    "menciones": []
   }
  ]
