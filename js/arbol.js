@@ -30,7 +30,17 @@ export function arbol(caja, { centro, ir }) {
       baja(h, hx, hy);
     }
   })(c, 0, 0, true);
-  hermanos(c).forEach((h, i) => { const x = -(i + 1) * (W + SX); poner(h, x, 0, 'hermano'); lineas.push(`M0 ${-H / 2}C0 ${-H / 2 - 34} ${x} ${-H / 2 - 34} ${x} ${-H / 2}`); });
+  // Hermanos con sus parejas: los de la persona central y los del padre hacia la izquierda, los de la madre hacia la derecha.
+  const lado = (p, x, y, dir) => {
+    let k = 0;
+    for (const h of hermanos(p)) {
+      const hx = x + dir * ++k * (W + SX);
+      poner(h, hx, y, 'hermano'); lineas.push(`M${x} ${y - H / 2}V${y - H / 2 - 16}H${hx}V${y - H / 2}`);
+      for (const q of parejas(h.id)) { const qx = x + dir * ++k * (W + SX); poner(q, qx, y, 'pareja'); lineas.push(`M${qx - dir * (W / 2 + SX)} ${y}h${dir * SX}`); }
+    }
+  };
+  lado(c, 0, 0, -1);
+  for (const [id, dir] of [[c.padre, -1], [c.madre, 1]]) { const n = nodos.find(n => n.p.id === id); if (n) lado(n.p, n.x, n.y, dir); }
 
   const xs = nodos.map(n => n.x), ys = nodos.map(n => n.y);
   const x0 = Math.min(...xs) - W, x1 = Math.max(...xs) + W, y0 = Math.min(...ys) - H, y1 = Math.max(...ys) + H;
@@ -45,7 +55,7 @@ export function arbol(caja, { centro, ir }) {
   const l = lienzo(el, (x, y, k) => g.setAttribute('transform', `translate(${x} ${y}) scale(${k})`), { min: .15, max: 3 });
   const encajar = () => { const k = Math.min(1.15, el.clientWidth / (x1 - x0), el.clientHeight / (y1 - y0)); l.poner(el.clientWidth / 2 - (x0 + x1) / 2 * k, el.clientHeight / 2 - (y0 + y1) / 2 * k, k); };
   // En pantallas estrechas el árbol entero sería ilegible: se empieza por la persona central.
-  if (el.clientWidth / (x1 - x0) < .5) l.poner(el.clientWidth / 2, el.clientHeight * .7, .8); else encajar();
+  if (el.clientWidth / (x1 - x0) < .5) l.poner(el.clientWidth / 2, el.clientHeight * (innerWidth < 800 ? .7 : .84), innerWidth < 800 ? .8 : .72); else encajar();
   el.addEventListener('click', e => {
     const b = e.target.closest('[data-z]'); if (b) return +b.dataset.z ? l.acercar(+b.dataset.z) : encajar();
     const n = e.target.closest('[data-p]'); if (n) ir({ persona: n.dataset.p });

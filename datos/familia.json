@@ -42,6 +42,171 @@
    "certeza": "confirmado"
   },
   {
+   "id": "marta",
+   "nombre": "Marta",
+   "apellidos": "Izquierdo Castellanos",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "pedro-ramon",
+   "madre": "pilar",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "raquel",
+   "nombre": "Raquel",
+   "apellidos": "Izquierdo Castellanos",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "pedro-ramon",
+   "madre": "pilar",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "ruben",
+   "nombre": "Rubén",
+   "apellidos": "Fernández Martínez",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "carmen-castellanos",
+   "nombre": "Carmen",
+   "apellidos": "Castellanos Noblejas",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "eustaquio",
+   "madre": "carmen-noblejas",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "diego-manuel",
+   "nombre": "Diego Manuel",
+   "apellidos": "Martínez Pradillos",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "eustaquio-hijo",
+   "nombre": "Eustaquio",
+   "apellidos": "Castellanos Noblejas",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "eustaquio",
+   "madre": "carmen-noblejas",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "juani-serna",
+   "nombre": "Juani",
+   "apellidos": "Serna",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "luis-miguel",
+   "nombre": "Luis Miguel",
+   "apellidos": "Castellanos Noblejas",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "eustaquio",
+   "madre": "carmen-noblejas",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "juani",
+   "nombre": "Juani",
+   "apellidos": "",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "juan-jose-hijo",
+   "nombre": "Juan José",
+   "apellidos": "Izquierdo García",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "juan-antonio",
+   "madre": "carmen-garcia",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "santiago-hijo",
+   "nombre": "Santiago",
+   "apellidos": "Izquierdo García",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "juan-antonio",
+   "madre": "carmen-garcia",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "juan-antonio-hijo",
+   "nombre": "Juan Antonio",
+   "apellidos": "Izquierdo García",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "juan-antonio",
+   "madre": "carmen-garcia",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "miguel-izquierdo",
+   "nombre": "Miguel",
+   "apellidos": "Izquierdo García",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "juan-antonio",
+   "madre": "carmen-garcia",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "mari-carmen",
+   "nombre": "Mari Carmen",
+   "apellidos": "Izquierdo García",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "juan-antonio",
+   "madre": "carmen-garcia",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "emiliana-hija",
+   "nombre": "Emiliana",
+   "apellidos": "Izquierdo García",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "juan-antonio",
+   "madre": "carmen-garcia",
+   "certeza": "confirmado"
+  },
+  {
    "id": "pedro-ramon",
    "nombre": "Pedro Ramón",
    "apellidos": "Izquierdo García",
@@ -248,7 +413,24 @@
    ]
   }
  ],
- "uniones": [],
+ "uniones": [
+  {
+   "a": "marta",
+   "b": "ruben"
+  },
+  {
+   "a": "carmen-castellanos",
+   "b": "diego-manuel"
+  },
+  {
+   "a": "eustaquio-hijo",
+   "b": "juani-serna"
+  },
+  {
+   "a": "luis-miguel",
+   "b": "juani"
+  }
+ ],
  "documentos": [
   {
    "id": "libro-1901-portada",
