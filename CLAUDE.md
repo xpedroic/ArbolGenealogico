@@ -1,0 +1,20 @@
+# Árbol genealógico: guía de trabajo
+
+Web estática en español, sin compilación. Los datos viven en `datos/familia.json`; `js/datos.js` deduce lo demás (parentescos, ramas, generaciones). Tras tocar datos: `node scripts/validar.mjs`.
+
+## Formato
+- `meta`: `titulo`, `raiz` (id de la persona de partida), `ejemplo` (true muestra el aviso de familia inventada). Al meter la familia real se borran **todos** los datos de ejemplo y `documentos/ejemplo/`, y `ejemplo` pasa a false.
+- Persona: `id, nombre, apellidos, sexo (H|M), vivo, nacimiento{fecha,lugar}, defuncion{fecha,lugar}, oficio, padre, madre, foto, biografia, hechos[{fecha,titulo,lugar,texto,documento}], pendientes[], certeza`.
+- Fechas: `1893-04-12`, `1893-04`, `1893`, con prefijo `~` (hacia), `<` (antes de) o `>` (después de).
+- `lugar` es una clave de `lugares`. `certeza`: confirmado, probable o hipotesis.
+- Documento: `id, tipo, titulo, fecha, lugar, personas[], imagen, transcripcion, fuente{nombre,url,signatura}, certeza`.
+
+## Reglas
+- **No inventar nada.** Cada dato sale de la familia o de una fuente citada. Coincidir en nombre y apellidos no basta: hace falta otro dato (fecha, lugar, cónyuge, padres). Si no, `hipotesis`, y lo que falta va a `pendientes`.
+- **Personas vivas:** solo nombre, parentesco y década de nacimiento. El repositorio puede ser público, así que lo privado no se guarda en ningún archivo ni commit. Si se duda de si alguien vive, se trata como vivo.
+- Las capturas son de documentos reales, con enlace y signatura. Respetar las condiciones de cada archivo: si no permite reproducir la imagen, enlazarla y transcribir lo esencial.
+- Respetar las webs que rechazan visitas automáticas; en esos casos, dar a la familia el enlace y los pasos para buscarlo.
+
+## Acceso a fuentes desde la sesión en la nube (comprobado en diciembre de 2026)
+- Responden: BOE y Gaceta histórica, Archive.org, Dokuklik (Euskadi), Arxius en Línia (Cataluña), Cervantes Virtual, API de Europeana (pide clave gratuita).
+- Rechazan visitas automáticas: PARES, FamilySearch, BNE (Hemeroteca y datos), Prensa Histórica, Hispana, Geneanet. No se elude el bloqueo: se prepara la búsqueda para que la familia la abra y suba la captura o descarga.

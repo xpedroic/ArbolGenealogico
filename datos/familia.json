@@ -1,0 +1,668 @@
+{
+ "meta": {
+  "titulo": "Familia Salcedo Ibarra",
+  "raiz": "vera",
+  "ejemplo": true
+ },
+ "lugares": {
+  "madrid": {
+   "nombre": "Madrid",
+   "lat": 40.4168,
+   "lon": -3.7038
+  },
+  "cuenca": {
+   "nombre": "Cuenca",
+   "lat": 40.0704,
+   "lon": -2.1374
+  },
+  "toledo": {
+   "nombre": "Toledo",
+   "lat": 39.8628,
+   "lon": -4.0273
+  },
+  "pamplona": {
+   "nombre": "Pamplona",
+   "lat": 42.8125,
+   "lon": -1.6458
+  },
+  "lugo": {
+   "nombre": "Lugo",
+   "lat": 43.0097,
+   "lon": -7.5568
+  },
+  "teruel": {
+   "nombre": "Teruel",
+   "lat": 40.3456,
+   "lon": -1.1065
+  },
+  "buenosaires": {
+   "nombre": "Buenos Aires",
+   "lat": -34.6037,
+   "lon": -58.3816
+  }
+ },
+ "personas": [
+  {
+   "id": "vera",
+   "nombre": "Vera",
+   "apellidos": "Salcedo Ibarra",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {
+    "fecha": "~1990",
+    "lugar": "madrid"
+   },
+   "padre": "julian",
+   "madre": "ines",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "nicolas",
+   "nombre": "Nicolás",
+   "apellidos": "Salcedo Ibarra",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {
+    "fecha": "~1990",
+    "lugar": "madrid"
+   },
+   "padre": "julian",
+   "madre": "ines",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "julian",
+   "nombre": "Julián",
+   "apellidos": "Salcedo Prieto",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {
+    "fecha": "~1960",
+    "lugar": "madrid"
+   },
+   "padre": "tomas",
+   "madre": "rosario",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "ines",
+   "nombre": "Inés",
+   "apellidos": "Ibarra Quiroga",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {
+    "fecha": "~1960",
+    "lugar": "madrid"
+   },
+   "padre": "andres",
+   "madre": "carmela",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "lucia",
+   "nombre": "Lucía",
+   "apellidos": "Salcedo Prieto",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {
+    "fecha": "~1960",
+    "lugar": "madrid"
+   },
+   "padre": "tomas",
+   "madre": "rosario",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "tomas",
+   "nombre": "Tomás",
+   "apellidos": "Salcedo Arnal",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1931-03-07",
+    "lugar": "cuenca"
+   },
+   "defuncion": {
+    "fecha": "2004-11-19",
+    "lugar": "madrid"
+   },
+   "oficio": "Ferroviario",
+   "padre": "eusebio",
+   "madre": "pilar",
+   "certeza": "confirmado",
+   "biografia": "Entró de aprendiz en los talleres del ferrocarril con quince años y se jubiló como jefe de estación. Se trasladó a Madrid en 1957, recién casado.",
+   "hechos": [
+    {
+     "fecha": "1957",
+     "titulo": "Se traslada a Madrid",
+     "lugar": "madrid",
+     "texto": "Primer domicilio en el barrio de Delicias."
+    }
+   ],
+   "pendientes": [
+    "Localizar su expediente laboral ferroviario."
+   ]
+  },
+  {
+   "id": "rosario",
+   "nombre": "Rosario",
+   "apellidos": "Prieto Luna",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1935-10-02",
+    "lugar": "toledo"
+   },
+   "defuncion": {
+    "fecha": "2011-01-28",
+    "lugar": "madrid"
+   },
+   "oficio": "Modista",
+   "padre": "florencio",
+   "madre": "consuelo",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "andres",
+   "nombre": "Andrés",
+   "apellidos": "Ibarra Goñi",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1929-06-24",
+    "lugar": "pamplona"
+   },
+   "defuncion": {
+    "fecha": "1998-08-15",
+    "lugar": "madrid"
+   },
+   "oficio": "Impresor",
+   "padre": "martin",
+   "madre": "josefa",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "carmela",
+   "nombre": "Carmela",
+   "apellidos": "Quiroga Seoane",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1934-02-11",
+    "lugar": "lugo"
+   },
+   "defuncion": {
+    "fecha": "2016-05-03",
+    "lugar": "madrid"
+   },
+   "oficio": "Maestra",
+   "padre": "ramon",
+   "madre": "dolores",
+   "certeza": "confirmado",
+   "biografia": "Maestra rural en Lugo antes de instalarse en Madrid."
+  },
+  {
+   "id": "eusebio",
+   "nombre": "Eusebio",
+   "apellidos": "Salcedo Vela",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1898-12-16",
+    "lugar": "cuenca"
+   },
+   "defuncion": {
+    "fecha": "1971-04-09",
+    "lugar": "cuenca"
+   },
+   "oficio": "Molinero",
+   "padre": "gregorio",
+   "madre": "teresa",
+   "certeza": "confirmado",
+   "biografia": "Llevó el molino de la familia a orillas del Júcar. Aparece en la prensa local por la riada de 1926.",
+   "hechos": [
+    {
+     "fecha": "1919",
+     "titulo": "Alistamiento en quintas",
+     "lugar": "cuenca",
+     "texto": "Medido y declarado útil."
+    },
+    {
+     "fecha": "1926-11",
+     "titulo": "La riada daña el molino",
+     "lugar": "cuenca",
+     "texto": "Noticia en la prensa local.",
+     "documento": "recorte"
+    }
+   ]
+  },
+  {
+   "id": "pilar",
+   "nombre": "Pilar",
+   "apellidos": "Arnal Bosch",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1903-10-12",
+    "lugar": "teruel"
+   },
+   "defuncion": {
+    "fecha": "1984-02-20",
+    "lugar": "cuenca"
+   },
+   "padre": "miguel",
+   "madre": "rosa",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "florencio",
+   "nombre": "Florencio",
+   "apellidos": "Prieto Mora",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1905",
+    "lugar": "toledo"
+   },
+   "defuncion": {
+    "fecha": "1938-07-25",
+    "lugar": "teruel"
+   },
+   "oficio": "Jornalero",
+   "padre": null,
+   "madre": "agueda",
+   "certeza": "probable",
+   "pendientes": [
+    "Confirmar lugar exacto de la defunción en 1938.",
+    "Su padre no consta en la partida de bautismo."
+   ]
+  },
+  {
+   "id": "consuelo",
+   "nombre": "Consuelo",
+   "apellidos": "Luna Rey",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1909-01-06",
+    "lugar": "toledo"
+   },
+   "defuncion": {
+    "fecha": "1990-09-30",
+    "lugar": "toledo"
+   },
+   "oficio": "Lavandera",
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "martin",
+   "nombre": "Martín",
+   "apellidos": "Ibarra Leiza",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1895-11-11",
+    "lugar": "pamplona"
+   },
+   "defuncion": {
+    "fecha": "1962-03-19",
+    "lugar": "pamplona"
+   },
+   "oficio": "Tipógrafo",
+   "padre": "fermin",
+   "madre": "juana",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "josefa",
+   "nombre": "Josefa",
+   "apellidos": "Goñi Arbea",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1900-03-19",
+    "lugar": "pamplona"
+   },
+   "defuncion": {
+    "fecha": "1979-12-01",
+    "lugar": "pamplona"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "ramon",
+   "nombre": "Ramón",
+   "apellidos": "Quiroga Lema",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1901-08-31",
+    "lugar": "lugo"
+   },
+   "defuncion": {
+    "fecha": "1966-10-10",
+    "lugar": "lugo"
+   },
+   "oficio": "Labrador",
+   "padre": "benito",
+   "madre": null,
+   "certeza": "confirmado",
+   "hechos": [
+    {
+     "fecha": "1922",
+     "titulo": "Emigra a Buenos Aires",
+     "lugar": "buenosaires",
+     "texto": "Regresa siete años después."
+    }
+   ]
+  },
+  {
+   "id": "dolores",
+   "nombre": "Dolores",
+   "apellidos": "Seoane Castro",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1908",
+    "lugar": "lugo"
+   },
+   "defuncion": {
+    "fecha": "1987",
+    "lugar": "lugo"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "gregorio",
+   "nombre": "Gregorio",
+   "apellidos": "Salcedo Ruiz",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1866-05-09",
+    "lugar": "cuenca"
+   },
+   "defuncion": {
+    "fecha": "1931-01-30",
+    "lugar": "cuenca"
+   },
+   "oficio": "Molinero",
+   "padre": "anselmo",
+   "madre": "bernarda",
+   "certeza": "confirmado",
+   "biografia": "Compró el molino por escritura ante notario en 1894."
+  },
+  {
+   "id": "teresa",
+   "nombre": "Teresa",
+   "apellidos": "Vela Cano",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1871",
+    "lugar": "cuenca"
+   },
+   "defuncion": {
+    "fecha": "1918-10-22",
+    "lugar": "cuenca"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado",
+   "biografia": "Falleció durante la epidemia de gripe de 1918."
+  },
+  {
+   "id": "miguel",
+   "nombre": "Miguel",
+   "apellidos": "Arnal Gil",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1870",
+    "lugar": "teruel"
+   },
+   "defuncion": {
+    "fecha": "~1940",
+    "lugar": "teruel"
+   },
+   "oficio": "Alfarero",
+   "padre": null,
+   "madre": null,
+   "certeza": "probable"
+  },
+  {
+   "id": "rosa",
+   "nombre": "Rosa",
+   "apellidos": "Bosch Pla",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1876",
+    "lugar": "teruel"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "hipotesis",
+   "pendientes": [
+    "Buscar su partida de defunción."
+   ]
+  },
+  {
+   "id": "agueda",
+   "nombre": "Águeda",
+   "apellidos": "Mora Díaz",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1880",
+    "lugar": "toledo"
+   },
+   "defuncion": {
+    "fecha": "1951",
+    "lugar": "toledo"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "fermin",
+   "nombre": "Fermín",
+   "apellidos": "Ibarra Osés",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1860-07-07",
+    "lugar": "pamplona"
+   },
+   "defuncion": {
+    "fecha": "1929-07-08",
+    "lugar": "pamplona"
+   },
+   "oficio": "Encuadernador",
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "juana",
+   "nombre": "Juana",
+   "apellidos": "Leiza Echarri",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1868",
+    "lugar": "pamplona"
+   },
+   "defuncion": {
+    "fecha": "1940",
+    "lugar": "pamplona"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "benito",
+   "nombre": "Benito",
+   "apellidos": "Quiroga Pardo",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1872",
+    "lugar": "lugo"
+   },
+   "defuncion": {
+    "fecha": "1949",
+    "lugar": "lugo"
+   },
+   "oficio": "Cantero",
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "anselmo",
+   "nombre": "Anselmo",
+   "apellidos": "Salcedo Nieto",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1835",
+    "lugar": "cuenca"
+   },
+   "defuncion": {
+    "fecha": "1899-02-14",
+    "lugar": "cuenca"
+   },
+   "oficio": "Arriero",
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "pendientes": [
+    "Revisar libros de bautismos de 1830 a 1840."
+   ]
+  },
+  {
+   "id": "bernarda",
+   "nombre": "Bernarda",
+   "apellidos": "Ruiz Olmo",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1840",
+    "lugar": "cuenca"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "hipotesis"
+  }
+ ],
+ "uniones": [
+  {
+   "a": "tomas",
+   "b": "rosario",
+   "fecha": "1956-09-15",
+   "lugar": "toledo"
+  },
+  {
+   "a": "andres",
+   "b": "carmela",
+   "fecha": "1959",
+   "lugar": "madrid"
+  },
+  {
+   "a": "eusebio",
+   "b": "pilar",
+   "fecha": "1925",
+   "lugar": "cuenca"
+  },
+  {
+   "a": "gregorio",
+   "b": "teresa",
+   "fecha": "1893-04-12",
+   "lugar": "cuenca"
+  }
+ ],
+ "documentos": [
+  {
+   "id": "partida",
+   "tipo": "parroquial",
+   "titulo": "Partida de bautismo de Gregorio",
+   "fecha": "1866-05-10",
+   "lugar": "cuenca",
+   "personas": [
+    "gregorio",
+    "anselmo",
+    "bernarda"
+   ],
+   "imagen": "documentos/ejemplo/partida.svg",
+   "transcripcion": "En la ciudad de Cuenca, a diez de mayo de mil ochocientos sesenta y seis, bauticé solemnemente a un niño que nació el día anterior, a quien puse por nombre Gregorio, hijo de Anselmo Salcedo y de Bernarda Ruiz.",
+   "fuente": {
+    "nombre": "Documento ficticio de ejemplo",
+    "url": "",
+    "signatura": ""
+   },
+   "certeza": "confirmado"
+  },
+  {
+   "id": "escritura",
+   "tipo": "notarial",
+   "titulo": "Escritura de compra del molino",
+   "fecha": "1894-03-02",
+   "lugar": "cuenca",
+   "personas": [
+    "gregorio"
+   ],
+   "imagen": "documentos/ejemplo/escritura.svg",
+   "transcripcion": "Comparece Gregorio Salcedo Ruiz, mayor de edad, casado, de oficio molinero, y adquiere el molino harinero con su presa y caz.",
+   "fuente": {
+    "nombre": "Documento ficticio de ejemplo",
+    "url": "",
+    "signatura": ""
+   },
+   "certeza": "confirmado"
+  },
+  {
+   "id": "recorte",
+   "tipo": "prensa",
+   "titulo": "La crecida del Júcar alcanza los molinos",
+   "fecha": "1926-11-14",
+   "lugar": "cuenca",
+   "personas": [
+    "eusebio",
+    "pilar"
+   ],
+   "imagen": "documentos/ejemplo/recorte.svg",
+   "transcripcion": "La crecida de estos días ha causado daños en varios molinos de la ribera, entre ellos el de Eusebio Salcedo. No hay que lamentar desgracias.",
+   "fuente": {
+    "nombre": "Documento ficticio de ejemplo",
+    "url": "",
+    "signatura": ""
+   },
+   "certeza": "confirmado"
+  },
+  {
+   "id": "retrato",
+   "tipo": "foto",
+   "titulo": "Tomás y Rosario el día de su boda",
+   "fecha": "1956-09-15",
+   "lugar": "toledo",
+   "personas": [
+    "tomas",
+    "rosario"
+   ],
+   "imagen": "documentos/ejemplo/retrato.svg",
+   "transcripcion": "",
+   "fuente": {
+    "nombre": "Documento ficticio de ejemplo",
+    "url": "",
+    "signatura": ""
+   },
+   "certeza": "confirmado"
+  },
+  {
+   "id": "libro",
+   "tipo": "registro",
+   "titulo": "Libro de familia de Tomás y Rosario",
+   "fecha": "1956",
+   "lugar": "toledo",
+   "personas": [
+    "tomas",
+    "rosario"
+   ],
+   "imagen": "documentos/ejemplo/libro.svg",
+   "transcripcion": "Titular: Tomás Salcedo Arnal. Esposa: Rosario Prieto Luna.",
+   "fuente": {
+    "nombre": "Documento ficticio de ejemplo",
+    "url": "",
+    "signatura": ""
+   },
+   "certeza": "confirmado"
+  }
+ ]
+}
