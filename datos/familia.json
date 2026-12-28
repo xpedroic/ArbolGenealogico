@@ -242,10 +242,9 @@
    "nacimiento": {},
    "padre": null,
    "madre": null,
-   "certeza": "probable",
+   "certeza": "confirmado",
    "pendientes": [
-    "Averiguar su segundo apellido.",
-    "Confirmar el nombre: la familia lo anotó como «Eusebio», pero como abuela materna."
+    "Averiguar su segundo apellido."
    ]
   }
  ],
