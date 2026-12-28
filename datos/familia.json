@@ -70,8 +70,8 @@
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
-   "padre": null,
-   "madre": null,
+   "padre": "juan-jose",
+   "madre": "emiliana",
    "certeza": "confirmado"
   },
   {
@@ -81,8 +81,8 @@
    "sexo": "M",
    "vivo": true,
    "nacimiento": {},
-   "padre": null,
-   "madre": null,
+   "padre": "santiago",
+   "madre": "eugenia",
    "certeza": "confirmado"
   },
   {
@@ -92,14 +92,102 @@
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
-   "padre": null,
-   "madre": null,
+   "padre": "francisco",
+   "madre": "josefa",
    "certeza": "confirmado"
   },
   {
    "id": "carmen-noblejas",
    "nombre": "Carmen",
    "apellidos": "Noblejas Lozano",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "miguel",
+   "madre": "emilia",
+   "certeza": "confirmado"
+  },
+  {
+   "id": "juan-jose",
+   "nombre": "Juan José",
+   "apellidos": "Izquierdo García",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "emiliana",
+   "nombre": "Emiliana",
+   "apellidos": "Culebras Pérez",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "santiago",
+   "nombre": "Santiago",
+   "apellidos": "García Ortiz",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "eugenia",
+   "nombre": "Eugenia",
+   "apellidos": "Pertusa Picazo",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "francisco",
+   "nombre": "Francisco",
+   "apellidos": "Castellanos Navarro",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "josefa",
+   "nombre": "Josefa",
+   "apellidos": "Algaba Sierra",
+   "sexo": "M",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "miguel",
+   "nombre": "Miguel",
+   "apellidos": "Noblejas Lucendo",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado"
+  },
+  {
+   "id": "emilia",
+   "nombre": "Emilia",
+   "apellidos": "Lozano Chaparro",
    "sexo": "M",
    "vivo": true,
    "nacimiento": {},
@@ -165,7 +253,7 @@
  "apellidos": [
   {
    "nombre": "Izquierdo",
-   "persona": "juan-antonio",
+   "persona": "juan-jose",
    "menciones": [
     {
      "anio": 1664,
@@ -179,7 +267,7 @@
     {
      "anio": 1771,
      "titulo": "Josefa Izquierdo ante la Inquisición",
-     "texto": "Se abre una causa contra ella en Tomelloso, acusada de curanderismo.",
+     "texto": "Se abre una causa contra ella en Tomelloso, acusada de curanderismo. Declaran como testigos Juan Jiménez Carretero y el matrimonio de Francisco Navarro y Ramona López.",
      "fuente": {
       "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso XXV: Carretero»",
       "url": "https://lavozdetomelloso.com/56432/apellidos_tomelloso_xxv_carretero"
@@ -199,7 +287,7 @@
   },
   {
    "nombre": "Culebras",
-   "persona": "juan-antonio",
+   "persona": "emiliana",
    "lugar": "culebras",
    "origen": "Coincide con el nombre de un pueblo de Cuenca. Un genealogista con antepasados Culebras lo sitúa en la Alcarria y dice que hoy es más frecuente en Cuenca y Ciudad Real.",
    "fuente": {
@@ -210,12 +298,12 @@
   },
   {
    "nombre": "García",
-   "persona": "carmen-garcia",
+   "persona": "santiago",
    "menciones": []
   },
   {
    "nombre": "Pertusa",
-   "persona": "carmen-garcia",
+   "persona": "eugenia",
    "lugar": "pertusa",
    "origen": "Los heraldistas lo hacen venir de la villa de Pertusa, en Huesca, aunque otros cronistas hablan del Rosellón. Es un apellido poco frecuente, así que es la mejor pista para buscar.",
    "fuente": {
@@ -226,7 +314,7 @@
   },
   {
    "nombre": "Castellanos",
-   "persona": "eustaquio",
+   "persona": "francisco",
    "menciones": [
     {
      "anio": 1774,
@@ -242,24 +330,116 @@
   },
   {
    "nombre": "Algaba",
-   "persona": "eustaquio",
+   "persona": "josefa",
    "menciones": []
   },
   {
    "nombre": "Noblejas",
-   "persona": "carmen-noblejas",
+   "persona": "miguel",
    "lugar": "noblejas",
    "origen": "Coincide con el nombre de un pueblo de Toledo. Que venga de allí es solo una suposición.",
    "menciones": []
   },
   {
    "nombre": "Lozano",
-   "persona": "carmen-noblejas",
+   "persona": "emilia",
    "origen": "En 2022 era el apellido número 33 más común en Tomelloso.",
    "fuente": {
     "nombre": "Cuadernos Manchegos, «Apellidos en Tomelloso (XXV): Lozano»",
     "url": "https://www.cuadernosmanchegos.com/detalle-noticia.php?id_noticia=36412"
    },
+   "menciones": []
+  },
+  {
+   "nombre": "Ortiz",
+   "persona": "santiago",
+   "origen": "Los primeros Ortiz de Tomelloso venían de Socuéllamos. Es un apellido con muchas familias sin relación entre sí.",
+   "fuente": {
+    "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
+    "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
+   },
+   "menciones": [
+    {
+     "anio": 1526,
+     "titulo": "Labradores antes de que hubiera pueblo",
+     "texto": "Juan Ortiz o García Ortiz «el Viejo» aparecen como labradores de la alquería de Tomelloso.",
+     "fuente": {
+      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
+      "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
+     }
+    },
+    {
+     "anio": 1531,
+     "titulo": "Blas Ortiz, entre los fundadores",
+     "texto": "Es uno de los que piden que la iglesia de Tomelloso pueda administrar los sacramentos, para no depender de Socuéllamos. La fecha es aproximada.",
+     "fuente": {
+      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
+      "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
+     }
+    },
+    {
+     "anio": 1592,
+     "titulo": "García Ortiz, uno de los primeros alcaldes",
+     "texto": "Es testigo de cómo Socuéllamos toma posesión de la villa de Tomelloso el 14 de diciembre.",
+     "fuente": {
+      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
+      "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Navarro",
+   "persona": "francisco",
+   "origen": "La mayoría de los estudiosos lo relacionan con Navarra. En Tomelloso tiene mucho arraigo.",
+   "fuente": {
+    "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (XII). Navarro»",
+    "url": "https://lavozdetomelloso.com/45069/www.saboresdelquijote.es"
+   },
+   "menciones": [
+    {
+     "anio": 1530,
+     "titulo": "Padre e hijo entre los fundadores",
+     "texto": "Alonso Navarro «el Viejo» y Alonso Navarro «el Mozo» ya están en el sitio del Tomelloso. En 1565 son mayordomos de la Cofradía de Nuestra Señora de la Asunción.",
+     "fuente": {
+      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (XII). Navarro»",
+      "url": "https://lavozdetomelloso.com/45069/www.saboresdelquijote.es"
+     }
+    },
+    {
+     "anio": 1771,
+     "titulo": "Testigos en la causa de Josefa Izquierdo",
+     "texto": "Francisco Navarro y su mujer, Ramona López, declaran ante el Santo Oficio por las «sanaciones increíbles» que hacía Josefa Izquierdo.",
+     "fuente": {
+      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (XII). Navarro»",
+      "url": "https://lavozdetomelloso.com/45069/www.saboresdelquijote.es"
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Pérez",
+   "persona": "emiliana",
+   "menciones": []
+  },
+  {
+   "nombre": "Picazo",
+   "persona": "eugenia",
+   "menciones": []
+  },
+  {
+   "nombre": "Sierra",
+   "persona": "josefa",
+   "menciones": []
+  },
+  {
+   "nombre": "Lucendo",
+   "persona": "miguel",
+   "menciones": []
+  },
+  {
+   "nombre": "Chaparro",
+   "persona": "emilia",
    "menciones": []
   }
  ]

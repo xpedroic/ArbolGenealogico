@@ -20,3 +20,5 @@ Web estática en español, sin compilación. Los datos viven en `datos/familia.j
 ## Acceso a fuentes desde la sesión en la nube (comprobado en diciembre de 2026)
 - Responden: BOE y Gaceta histórica, Archive.org, Dokuklik (Euskadi), Arxius en Línia (Cataluña), Cervantes Virtual, API de Europeana (pide clave gratuita).
 - Rechazan visitas automáticas: PARES, FamilySearch, BNE (Hemeroteca y datos), Prensa Histórica, Hispana, Geneanet. No se elude el bloqueo: se prepara la búsqueda para que la familia la abra y suba la captura o descarga.
+- **El archivo parroquial antiguo de Tomelloso consta como desaparecido** (La Voz de Tomelloso, artículo sobre Ortiz, 2022). La vía principal es el Registro Civil de Tomelloso (desde 1871). El investigador Rafael Olmedo Pérez aporta datos que había en ese archivo.
+- Serie útil: «De los apellidos de Tomelloso», de Ángel Martín-Fontecha, en La Voz de Tomelloso.
