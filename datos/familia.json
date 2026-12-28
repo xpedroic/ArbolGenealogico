@@ -564,6 +564,15 @@
       "nombre": "La Voz de Tomelloso, «Altercados y disputas (1)»",
       "url": "https://lavozdetomelloso.com/32008/altercados_disputas"
      }
+    },
+    {
+     "anio": 1940,
+     "titulo": "José Castellanos Díaz, jornalero",
+     "texto": "Vecino de Tomelloso, de 46 años. Muere fusilado en Alcázar de San Juan el 15 de mayo.",
+     "fuente": {
+      "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
+      "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
+     }
     }
    ]
   },
@@ -633,6 +642,15 @@
       "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
       "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
      }
+    },
+    {
+     "anio": 1939,
+     "titulo": "José María Navarro Ortiz, jornalero",
+     "texto": "Vecino de Tomelloso, de 36 años. Muere fusilado en Alcázar de San Juan el 8 de octubre, en la posguerra. Llevaba juntos los apellidos Navarro y Ortiz.",
+     "fuente": {
+      "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
+      "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
+     }
     }
    ]
   },
@@ -662,6 +680,15 @@
       "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (XII). Navarro»",
       "url": "https://lavozdetomelloso.com/45069/www.saboresdelquijote.es"
      }
+    },
+    {
+     "anio": 1939,
+     "titulo": "José María Navarro Ortiz, jornalero",
+     "texto": "Vecino de Tomelloso, de 36 años. Muere fusilado en Alcázar de San Juan el 8 de octubre, en la posguerra. Llevaba juntos los apellidos Navarro y Ortiz.",
+     "fuente": {
+      "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
+      "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
+     }
     }
    ]
   },
@@ -676,13 +703,23 @@
    "menciones": []
   },
   {
-   "nombre": "Pérez",
-   "persona": "emiliana",
-   "menciones": []
-  },
-  {
    "nombre": "Picazo",
    "persona": "eugenia",
+   "menciones": [
+    {
+     "anio": 1939,
+     "titulo": "Ramón Picazo Castillejo, albañil",
+     "texto": "Vecino de Tomelloso, de 29 años. Muere fusilado en Alcázar de San Juan el 8 de octubre, en la posguerra. En otra lista de víctimas la causa anotada es «traumatismo».",
+     "fuente": {
+      "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
+      "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Pérez",
+   "persona": "emiliana",
    "menciones": []
   },
   {

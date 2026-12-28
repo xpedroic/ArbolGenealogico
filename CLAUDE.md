@@ -22,3 +22,4 @@ Web estática en español, sin compilación. Los datos viven en `datos/familia.j
 - Rechazan visitas automáticas: PARES, FamilySearch, BNE (Hemeroteca y datos), Prensa Histórica, Hispana, Geneanet. No se elude el bloqueo: se prepara la búsqueda para que la familia la abra y suba la captura o descarga.
 - **El archivo parroquial antiguo de Tomelloso consta como desaparecido** (La Voz de Tomelloso, artículo sobre Ortiz, 2022). La vía principal es el Registro Civil de Tomelloso (desde 1871). El investigador Rafael Olmedo Pérez aporta datos que había en ese archivo.
 - Serie útil: «De los apellidos de Tomelloso», de Ángel Martín-Fontecha, en La Voz de Tomelloso.
+- Búsquedas ya hechas en BOE y Gaceta (formulario, frase exacta), sin resultado: Izquierdo Culebras, Pertusa Picazo, Algaba Sierra, Noblejas Lucendo. Por confirmar con la familia: un Francisco Castellanos Navarro con molino en Corvera, Murcia (BOE 27-7-1957, p. 3510).
