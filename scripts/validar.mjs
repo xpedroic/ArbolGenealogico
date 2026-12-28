@@ -34,10 +34,10 @@ for (const p of D.personas) {
     const a = +P.get(p[k])?.nacimiento?.fecha?.match(/\d{4}/)?.[0];
     if (a && n && !P.get(p[k]).vivo && (n - a < 12 || n - a > 75)) e(`${p.id}: diferencia de edad improbable con ${p[k]}`);
   }
-  // Privacidad: de las personas vivas solo se publica nombre, parentesco y década.
+  // Privacidad: de las personas vivas solo se publica el nombre de pila y el parentesco.
   if (p.vivo) {
     if (p.defuncion) e(`${p.id}: está marcada como viva y tiene defunción`);
-    if (p.nacimiento?.fecha && !/^~\d{3}0$/.test(p.nacimiento.fecha)) e(`${p.id}: persona viva, usa solo la década («~1960»)`);
+    if (p.apellidos || p.nacimiento?.fecha || p.nacimiento?.lugar) e(`${p.id}: persona viva, solo se publica el nombre de pila`);
     if (p.oficio || p.biografia || p.hechos?.length || p.foto) e(`${p.id}: persona viva con datos personales`);
   } else if (!p.defuncion && n > 1910) e(`${p.id}: sin defunción y nacida después de 1910: márcala como viva`);
 }

@@ -2,6 +2,8 @@
 import { P, esc, nombre, vida, rama, hijos, hermanos, parejas } from './datos.js';
 import { lienzo } from './lienzo.js';
 
+// «directa»: antepasados, hermanos y tíos. «toda»: además, sus parejas.
+let modo = 'directa';
 const W = 172, H = 74, SX = 22, SY = 66;
 export function arbol(caja, { centro, ir }) {
   const nodos = [], lineas = [], c = P.get(centro);
@@ -36,7 +38,7 @@ export function arbol(caja, { centro, ir }) {
     for (const h of hermanos(p)) {
       const hx = x + dir * ++k * (W + SX);
       poner(h, hx, y, 'hermano'); lineas.push(`M${x} ${y - H / 2}V${y - H / 2 - 16}H${hx}V${y - H / 2}`);
-      for (const q of parejas(h.id)) { const qx = x + dir * ++k * (W + SX); poner(q, qx, y, 'pareja'); lineas.push(`M${qx - dir * (W / 2 + SX)} ${y}h${dir * SX}`); }
+      if (modo === 'toda') for (const q of parejas(h.id)) { const qx = x + dir * ++k * (W + SX); poner(q, qx, y, 'pareja'); lineas.push(`M${qx - dir * (W / 2 + SX)} ${y}h${dir * SX}`); }
     }
   };
   lado(c, 0, 0, -1);
@@ -49,6 +51,7 @@ export function arbol(caja, { centro, ir }) {
     ${nodos.map(({ p, x, y, cl }) => `<g class="nodo ${cl} ${p.certeza}" data-p="${p.id}" tabindex="0" role="button" aria-label="${esc(`${nombre(p)}, ${vida(p)}`)}" transform="translate(${x - W / 2} ${y - H / 2})" style="--c:${rama(p.id)}">
       <rect width="${W}" height="${H}" rx="5"/><text class="l0" x="12" y="27">${esc(p.nombre)}</text><text class="l1" x="12" y="45">${esc(p.apellidos)}</text><text class="l2" x="12" y="62">${esc(vida(p))}</text></g>`).join('')}
   </g></svg>
+  <div class="modos" role="group" aria-label="Quién se muestra"><button data-m="directa" aria-pressed="${modo === 'directa'}">Familia directa</button><button data-m="toda" aria-pressed="${modo === 'toda'}">Toda la familia</button></div>
   <div class="controles"><button data-z="1.3" aria-label="Acercar">+</button><button data-z="0.77" aria-label="Alejar">−</button><button data-z="0">Ver todo</button></div>
   <p class="pista">Arrastra para moverte. Pulsa una tarjeta para abrir su ficha.</p></div>`;
   const el = caja.firstElementChild, g = el.querySelector('svg > g');
@@ -57,6 +60,7 @@ export function arbol(caja, { centro, ir }) {
   // En pantallas estrechas el árbol entero sería ilegible: se empieza por la persona central.
   if (el.clientWidth / (x1 - x0) < .5) l.poner(el.clientWidth / 2, el.clientHeight * (innerWidth < 800 ? .7 : .84), innerWidth < 800 ? .8 : .72); else encajar();
   el.addEventListener('click', e => {
+    const o = e.target.closest('[data-m]'); if (o) { modo = o.dataset.m; arbol(caja, { centro, ir }); caja.querySelector(`[data-m=${modo}]`).focus(); return; }
     const b = e.target.closest('[data-z]'); if (b) return +b.dataset.z ? l.acercar(+b.dataset.z) : encajar();
     const n = e.target.closest('[data-p]'); if (n) ir({ persona: n.dataset.p });
   });

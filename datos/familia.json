@@ -1,6 +1,6 @@
 {
  "meta": {
-  "titulo": "Familia Izquierdo Castellanos",
+  "titulo": "La familia de Pedro",
   "raiz": "pedro",
   "ejemplo": false
  },
@@ -30,13 +30,10 @@
   {
    "id": "pedro",
    "nombre": "Pedro",
-   "apellidos": "Izquierdo Castellanos",
+   "apellidos": "",
    "sexo": "H",
    "vivo": true,
-   "nacimiento": {
-    "fecha": "~1990",
-    "lugar": "tomelloso"
-   },
+   "nacimiento": {},
    "padre": "pedro-ramon",
    "madre": "pilar",
    "certeza": "confirmado"
@@ -44,7 +41,7 @@
   {
    "id": "marta",
    "nombre": "Marta",
-   "apellidos": "Izquierdo Castellanos",
+   "apellidos": "",
    "sexo": "M",
    "vivo": true,
    "nacimiento": {},
@@ -55,7 +52,7 @@
   {
    "id": "raquel",
    "nombre": "Raquel",
-   "apellidos": "Izquierdo Castellanos",
+   "apellidos": "",
    "sexo": "M",
    "vivo": true,
    "nacimiento": {},
@@ -66,7 +63,7 @@
   {
    "id": "ruben",
    "nombre": "Rubén",
-   "apellidos": "Fernández Martínez",
+   "apellidos": "",
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
@@ -75,20 +72,20 @@
    "certeza": "confirmado"
   },
   {
-   "id": "carmen-castellanos",
+   "id": "carmen-tia",
    "nombre": "Carmen",
-   "apellidos": "Castellanos Noblejas",
+   "apellidos": "",
    "sexo": "M",
    "vivo": true,
    "nacimiento": {},
    "padre": "eustaquio",
-   "madre": "carmen-noblejas",
+   "madre": "carmen-abuela",
    "certeza": "confirmado"
   },
   {
    "id": "diego-manuel",
    "nombre": "Diego Manuel",
-   "apellidos": "Martínez Pradillos",
+   "apellidos": "",
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
@@ -99,18 +96,18 @@
   {
    "id": "eustaquio-hijo",
    "nombre": "Eustaquio",
-   "apellidos": "Castellanos Noblejas",
+   "apellidos": "",
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
    "padre": "eustaquio",
-   "madre": "carmen-noblejas",
+   "madre": "carmen-abuela",
    "certeza": "confirmado"
   },
   {
-   "id": "juani-serna",
+   "id": "juani-e",
    "nombre": "Juani",
-   "apellidos": "Serna",
+   "apellidos": "",
    "sexo": "M",
    "vivo": true,
    "nacimiento": {},
@@ -121,12 +118,12 @@
   {
    "id": "luis-miguel",
    "nombre": "Luis Miguel",
-   "apellidos": "Castellanos Noblejas",
+   "apellidos": "",
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
    "padre": "eustaquio",
-   "madre": "carmen-noblejas",
+   "madre": "carmen-abuela",
    "certeza": "confirmado"
   },
   {
@@ -143,7 +140,7 @@
   {
    "id": "juan-jose-hijo",
    "nombre": "Juan José",
-   "apellidos": "Izquierdo García",
+   "apellidos": "",
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
@@ -154,7 +151,7 @@
   {
    "id": "santiago-hijo",
    "nombre": "Santiago",
-   "apellidos": "Izquierdo García",
+   "apellidos": "",
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
@@ -165,7 +162,7 @@
   {
    "id": "juan-antonio-hijo",
    "nombre": "Juan Antonio",
-   "apellidos": "Izquierdo García",
+   "apellidos": "",
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
@@ -174,9 +171,9 @@
    "certeza": "confirmado"
   },
   {
-   "id": "miguel-izquierdo",
+   "id": "miguel-tio",
    "nombre": "Miguel",
-   "apellidos": "Izquierdo García",
+   "apellidos": "",
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
@@ -189,7 +186,6 @@
    "nombre": "Mari Carmen",
    "apellidos": "Izquierdo García",
    "sexo": "M",
-   "vivo": true,
    "nacimiento": {},
    "padre": "juan-antonio",
    "madre": "carmen-garcia",
@@ -198,7 +194,7 @@
   {
    "id": "emiliana-hija",
    "nombre": "Emiliana",
-   "apellidos": "Izquierdo García",
+   "apellidos": "",
    "sexo": "M",
    "vivo": true,
    "nacimiento": {},
@@ -209,7 +205,7 @@
   {
    "id": "pedro-ramon",
    "nombre": "Pedro Ramón",
-   "apellidos": "Izquierdo García",
+   "apellidos": "",
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
@@ -220,12 +216,12 @@
   {
    "id": "pilar",
    "nombre": "María del Pilar",
-   "apellidos": "Castellanos Noblejas",
+   "apellidos": "",
    "sexo": "M",
    "vivo": true,
    "nacimiento": {},
    "padre": "eustaquio",
-   "madre": "carmen-noblejas",
+   "madre": "carmen-abuela",
    "certeza": "confirmado"
   },
   {
@@ -233,7 +229,6 @@
    "nombre": "Juan Antonio",
    "apellidos": "Izquierdo Culebras",
    "sexo": "H",
-   "vivo": true,
    "nacimiento": {},
    "padre": "juan-jose",
    "madre": "emiliana",
@@ -244,7 +239,6 @@
    "nombre": "Carmen",
    "apellidos": "García Pertusa",
    "sexo": "M",
-   "vivo": true,
    "nacimiento": {},
    "padre": "santiago",
    "madre": "eugenia",
@@ -253,7 +247,7 @@
   {
    "id": "eustaquio",
    "nombre": "Eustaquio",
-   "apellidos": "Castellanos Algaba",
+   "apellidos": "",
    "sexo": "H",
    "vivo": true,
    "nacimiento": {},
@@ -262,9 +256,9 @@
    "certeza": "confirmado"
   },
   {
-   "id": "carmen-noblejas",
+   "id": "carmen-abuela",
    "nombre": "Carmen",
-   "apellidos": "Noblejas Lozano",
+   "apellidos": "",
    "sexo": "M",
    "vivo": true,
    "nacimiento": {},
@@ -277,7 +271,6 @@
    "nombre": "Juan José",
    "apellidos": "Izquierdo García",
    "sexo": "H",
-   "vivo": true,
    "nacimiento": {},
    "padre": null,
    "madre": null,
@@ -288,7 +281,6 @@
    "nombre": "Emiliana",
    "apellidos": "Culebras Pérez",
    "sexo": "M",
-   "vivo": true,
    "nacimiento": {},
    "padre": null,
    "madre": null,
@@ -299,7 +291,6 @@
    "nombre": "Santiago",
    "apellidos": "García Ortiz",
    "sexo": "H",
-   "vivo": true,
    "nacimiento": {},
    "padre": null,
    "madre": null,
@@ -310,7 +301,6 @@
    "nombre": "Eugenia",
    "apellidos": "Pertusa Picazo",
    "sexo": "M",
-   "vivo": true,
    "nacimiento": {},
    "padre": null,
    "madre": null,
@@ -321,7 +311,6 @@
    "nombre": "Francisco",
    "apellidos": "Castellanos Navarro",
    "sexo": "H",
-   "vivo": true,
    "nacimiento": {},
    "padre": null,
    "madre": null,
@@ -332,7 +321,6 @@
    "nombre": "Josefa",
    "apellidos": "Algaba Sierra",
    "sexo": "M",
-   "vivo": true,
    "nacimiento": {},
    "padre": "luis",
    "madre": null,
@@ -343,7 +331,6 @@
    "nombre": "Miguel",
    "apellidos": "Noblejas Lucendo",
    "sexo": "H",
-   "vivo": true,
    "nacimiento": {},
    "padre": "francisco-noblejas",
    "madre": "luciana",
@@ -354,7 +341,6 @@
    "nombre": "Emilia",
    "apellidos": "Lozano Chaparro",
    "sexo": "M",
-   "vivo": true,
    "nacimiento": {},
    "padre": null,
    "madre": "eusebia",
@@ -419,12 +405,12 @@
    "b": "ruben"
   },
   {
-   "a": "carmen-castellanos",
+   "a": "carmen-tia",
    "b": "diego-manuel"
   },
   {
    "a": "eustaquio-hijo",
-   "b": "juani-serna"
+   "b": "juani-e"
   },
   {
    "a": "luis-miguel",

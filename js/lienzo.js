@@ -6,7 +6,7 @@ export function lienzo(el, pintar, { min = .3, max = 6 } = {}) {
   const zoom = (f, cx, cy) => { const n = Math.min(max, Math.max(min, k * f)); x = cx - (cx - x) * n / k; y = cy - (cy - y) * n / k; k = n; ver(); };
   const pos = e => { const r = el.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
   el.addEventListener('wheel', e => { e.preventDefault(); zoom(Math.exp(-e.deltaY * .0015), ...pos(e)); }, { passive: false });
-  el.addEventListener('pointerdown', e => { if (e.target.closest('.controles')) return; if (!dedos.size) movido = 0; dedos.set(e.pointerId, pos(e)); });
+  el.addEventListener('pointerdown', e => { if (e.target.closest('.controles,.modos')) return; if (!dedos.size) movido = 0; dedos.set(e.pointerId, pos(e)); });
   el.addEventListener('pointermove', e => {
     const a = dedos.get(e.pointerId); if (!a) return;
     const b = pos(e);

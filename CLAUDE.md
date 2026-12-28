@@ -13,7 +13,7 @@ Web estática en español, sin compilación. Los datos viven en `datos/familia.j
 
 ## Reglas
 - **No inventar nada.** Cada dato sale de la familia o de una fuente citada. Coincidir en nombre y apellidos no basta: hace falta otro dato (fecha, lugar, cónyuge, padres). Si no, `hipotesis`, y lo que falta va a `pendientes`.
-- **Personas vivas:** solo nombre, parentesco y década de nacimiento. El repositorio puede ser público, así que lo privado no se guarda en ningún archivo ni commit. Si se duda de si alguien vive, se trata como vivo.
+- **Personas vivas:** solo nombre de pila y parentesco: sin apellidos, fechas ni lugares, tampoco en los identificadores (lo pidió la familia). El repositorio puede ser público, así que lo privado no se guarda en ningún archivo ni commit. Si se duda de si alguien vive, se trata como vivo.
 - Las capturas son de documentos reales, con enlace y signatura. Respetar las condiciones de cada archivo: si no permite reproducir la imagen, enlazarla y transcribir lo esencial.
 - Respetar las webs que rechazan visitas automáticas; en esos casos, dar a la familia el enlace y los pasos para buscarlo.
 

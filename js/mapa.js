@@ -17,7 +17,7 @@ export async function mapa(caja, { ir }) {
   const cuna = (D.apellidos ?? []).filter(a => D.lugares[a.lugar]);
   const gente = v => new Set(v.map(x => x.p.id)).size;
   const orden = [...sitios].sort((a, b) => gente(b[1]) - gente(a[1]));
-  caja.innerHTML = `<div class="mapa"><div id="plano"></div><section class="lugares"><h2>Lugares</h2><ul>${orden.map(([l, v]) => `<li><button data-l="${l}">${esc(D.lugares[l].nombre)} <small>${gente(v)}</small></button></li>`).join('')}</ul><p>Las líneas siguen a cada familia desde donde nacieron los padres hasta donde nacieron los hijos.</p>${cuna.length ? `<h3>Posible origen de los apellidos</h3><ul>${cuna.map(a => `<li><button data-l="${a.lugar}">${esc(D.lugares[a.lugar].nombre)}</button></li>`).join('')}</ul>` : ''}</section></div>`;
+  caja.innerHTML = `<div class="mapa"><div id="plano"></div><section class="lugares"><h2>Lugares</h2>${orden.length ? '' : '<p>Aún no se sabe dónde nació ninguno de los antepasados.</p>'}<ul>${orden.map(([l, v]) => `<li><button data-l="${l}">${esc(D.lugares[l].nombre)} <small>${gente(v)}</small></button></li>`).join('')}</ul>${orden.length ? '<p>Las líneas siguen a cada familia desde donde nacieron los padres hasta donde nacieron los hijos.</p>' : ''}${cuna.length ? `<h3>Posible origen de los apellidos</h3><ul>${cuna.map(a => `<li><button data-l="${a.lugar}">${esc(D.lugares[a.lugar].nombre)}</button></li>`).join('')}</ul>` : ''}</section></div>`;
   const plano = caja.querySelector('#plano');
   const L = await leaflet().catch(() => null);
   if (!plano.isConnected) return;
@@ -35,10 +35,14 @@ export async function mapa(caja, { ir }) {
   const marcas = new Map(orden.map(([l, v]) => [l, L.circleMarker(ll(l), { radius: 7 + Math.sqrt(v.length) * 3, color: '#fff', weight: 2, fillColor: '#17352b', fillOpacity: .9 }).addTo(m)
     .bindPopup(`<h3>${esc(D.lugares[l].nombre)}</h3><ul>${v.sort((a, b) => (nace(a.p) ?? 0) - (nace(b.p) ?? 0)).map(x => `<li><button data-p="${x.p.id}">${esc(nombre(x.p))}</button> ${esc(x.que)}${x.f ? `, ${fecha(x.f)}` : ''}</li>`).join('')}</ul>`, { maxHeight: 260 })]));
   for (const a of cuna) if (!marcas.has(a.lugar)) marcas.set(a.lugar, L.circleMarker(ll(a.lugar), { radius: 9, color: rama(a.persona), weight: 3, fillColor: '#fff', fillOpacity: .9 }).addTo(m).bindPopup(`<h3>${esc(a.nombre)}</h3><p>${esc(a.origen)}</p>`));
+  // Lugares sin personas todavía, pero con documentos en el archivo.
+  for (const l of new Set(D.documentos.map(d => d.lugar))) if (D.lugares[l] && !marcas.has(l)) marcas.set(l, L.circleMarker(ll(l), { radius: 10, color: '#fff', weight: 2, fillColor: '#17352b', fillOpacity: .9 }).addTo(m)
+    .bindPopup(`<h3>${esc(D.lugares[l].nombre)}</h3><ul>${D.documentos.filter(d => d.lugar === l).map(d => `<li><button data-d="${d.id}">${esc(d.titulo)}</button></li>`).join('')}</ul>`));
   const casa = orden.filter(([, v]) => v.length > 1);
-  if (orden.length) m.fitBounds([...(casa.length ? casa : orden).map(([l]) => l), ...cuna.map(a => a.lugar)].map(ll), { padding: [60, 60], maxZoom: 10 }); else m.setView([40.2, -3.7], 6);
+  if (marcas.size) m.fitBounds([...(casa.length ? casa : orden).map(([l]) => l), ...marcas.keys()].map(ll), { padding: [60, 60], maxZoom: 10 }); else m.setView([40.2, -3.7], 6);
   caja.querySelector('.mapa').addEventListener('click', e => {
     const p = e.target.closest('[data-p]'); if (p) return ir({ persona: p.dataset.p });
+    const d = e.target.closest('[data-d]'); if (d) return ir({ doc: d.dataset.d });
     const l = e.target.closest('[data-l]'); if (l) { m.setView(ll(l.dataset.l), Math.max(m.getZoom(), 7)); marcas.get(l.dataset.l).openPopup(); }
   });
 }
