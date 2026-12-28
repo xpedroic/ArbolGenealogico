@@ -196,7 +196,7 @@ dl.gente button:hover{background:#c8d5c1}
  .arbol,.mapa{min-height:calc(100dvh - 190px)}
  .mapa{display:flex;flex-direction:column}#plano{order:0;height:58dvh}.lugares{padding:18px 14px}
  .tiempo{padding:0 14px 20px}.ahora{gap:12px;min-height:92px}.ahora h2{font-size:44px}.ahora p{font-size:15.5px;line-height:1.25}
- .tiempo li button span{font-size:15px}
+ .tiempo li button span{font-size:15px}.tiempo li small{display:none}
  .galeria{columns:2;column-gap:14px}
  .ficha{top:auto;height:76dvh;width:100%;border-radius:10px 10px 0 0;padding:0 18px 30px}.ficha header{margin:0 -18px;padding:20px 18px}
  .visor{width:100vw;height:100dvh;border-radius:0}.visor[open]{grid-template:52% 48%/1fr}
