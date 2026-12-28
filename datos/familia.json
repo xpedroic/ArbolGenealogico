@@ -351,7 +351,17 @@
   {
    "nombre": "García",
    "persona": "santiago",
-   "menciones": []
+   "menciones": [
+    {
+     "anio": 1740,
+     "titulo": "Diego García Castellanos, alcalde",
+     "texto": "Es uno de los dos alcaldes de Tomelloso que revisan los papeles de un nuevo regidor perpetuo.",
+     "fuente": {
+      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
+      "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
+     }
+    }
+   ]
   },
   {
    "nombre": "Pertusa",
@@ -368,6 +378,15 @@
    "nombre": "Castellanos",
    "persona": "francisco",
    "menciones": [
+    {
+     "anio": 1740,
+     "titulo": "Diego García Castellanos, alcalde",
+     "texto": "Es uno de los dos alcaldes de Tomelloso que revisan los papeles de un nuevo regidor perpetuo.",
+     "fuente": {
+      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
+      "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
+     }
+    },
     {
      "anio": 1774,
      "dudoso": true,
@@ -433,6 +452,15 @@
      "anio": 1592,
      "titulo": "García Ortiz, uno de los primeros alcaldes",
      "texto": "Es testigo de cómo Socuéllamos toma posesión de la villa de Tomelloso el 14 de diciembre.",
+     "fuente": {
+      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
+      "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
+     }
+    },
+    {
+     "anio": 1604,
+     "titulo": "Catalina Ortiz, acusada de blasfemia",
+     "texto": "La Inquisición la acusa a ella, como ya había hecho con María Ortiz en 1582. Los expedientes las relacionan con Socuéllamos y Tomelloso.",
      "fuente": {
       "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
       "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
