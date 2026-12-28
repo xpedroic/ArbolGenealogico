@@ -24,6 +24,11 @@
    "nombre": "Noblejas",
    "lat": 39.9803,
    "lon": -3.4404
+  },
+  "corvera": {
+   "nombre": "Corvera (Murcia)",
+   "lat": 37.8421,
+   "lon": -1.1711
   }
  },
  "personas": [
@@ -419,55 +424,324 @@
  ],
  "documentos": [
   {
-   "id": "libro-1901-portada",
-   "tipo": "libro",
-   "titulo": "Tomelloso a vista de pájaro",
-   "fecha": "1901",
-   "lugar": "tomelloso",
+   "id": "1957-castellanos-navarro",
+   "tipo": "prensa",
+   "fecha": "1957-07-27",
    "personas": [],
-   "imagen": "documentos/tomelloso-1901/portada.jpg",
-   "transcripcion": "Tomelloso á vista de pájaro. Humorada cómico-local y semi-fantástica en un acto y cuatro cuadros, original y en verso de D. Florentino Molina. Estrenada con extraordinario éxito en el Teatro Echegaray, la noche del 20 de Enero de 1901.",
-   "contexto": "Retrata el pueblo en 1901. No menciona a nadie de la familia.",
+   "imagen": "documentos/recortes/1957-castellanos-navarro.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Francisco Castellanos Navarro y su molino",
+   "lugar": "corvera",
+   "posible": "francisco",
+   "contexto": "Pide legalizar la ampliación de su molino maquilero en Corvera (Murcia): tres pares de piedras y un motor eléctrico de 70 caballos en lugar del de 20. Capital: 90.000 pesetas. Se llama exactamente igual que el bisabuelo, pero puede ser otra persona: falta que la familia lo confirme.",
    "fuente": {
-    "nombre": "Florentino Molina, Tomelloso a vista de pájaro (Madrid, 1901), en Internet Archive",
-    "url": "https://archive.org/details/tomellosovistade00moli",
-    "signatura": "cubierta"
-   },
-   "certeza": "confirmado"
+    "nombre": "Boletín Oficial del Estado",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1957/192/B03510-03513.pdf",
+    "signatura": "núm. 192, p. 3510"
+   }
   },
   {
-   "id": "libro-1901-p8",
-   "tipo": "libro",
-   "titulo": "«Un pueblo que a primera vista engaña»",
-   "fecha": "1901",
-   "lugar": "tomelloso",
+   "id": "1902-garcia-ortiz",
+   "tipo": "prensa",
+   "fecha": "1902-04-22",
    "personas": [],
-   "imagen": "documentos/tomelloso-1901/pagina-8.jpg",
-   "transcripcion": "El Tomelloso es un pueblo que á primera vista engaña; es industrioso, y contiene una buena millonada en vinos, en cereales y en fabricaciones varias.",
-   "contexto": "Retrata el pueblo en 1901. No menciona a nadie de la familia.",
+   "imagen": "documentos/recortes/1902-garcia-ortiz.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Santiago García Ortiz, de Burguillos",
+   "posible": "santiago",
+   "contexto": "Aparece en una lista de reclamaciones pendientes en la Delegación de Hacienda de Toledo. Se llama igual que el bisabuelo, pero es de Burguillos: lo más probable es que sea otra persona.",
    "fuente": {
-    "nombre": "Florentino Molina, Tomelloso a vista de pájaro (Madrid, 1901), en Internet Archive",
-    "url": "https://archive.org/details/tomellosovistade00moli",
-    "signatura": "p. 8"
-   },
-   "certeza": "confirmado"
+    "nombre": "Gaceta de Madrid",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1902/112/A00329-00332.pdf",
+    "signatura": "núm. 112, p. 330"
+   }
   },
   {
-   "id": "libro-1901-p9",
-   "tipo": "libro",
-   "titulo": "La luz eléctrica llega a Tomelloso",
-   "fecha": "1901",
-   "lugar": "tomelloso",
+   "id": "1938-garcia-ortiz",
+   "tipo": "prensa",
+   "fecha": "1938-03-19",
    "personas": [],
-   "imagen": "documentos/tomelloso-1901/pagina-9.jpg",
-   "transcripcion": "¿Hay aquí fábrica de luz eléctrica? Sí; la mejor de esta comarca: su dueño no economiza cuantos adelantos halla.",
-   "contexto": "Retrata el pueblo en 1901. No menciona a nadie de la familia.",
+   "imagen": "documentos/recortes/1938-garcia-ortiz.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Santiago García Ortiz, soldado",
+   "posible": "santiago",
+   "contexto": "Soldado del Parque de Automovilismo de Córdoba, destinado al Arma de Aviación en plena guerra. Se llama igual que el bisabuelo, pero la orden no dice de dónde era.",
    "fuente": {
-    "nombre": "Florentino Molina, Tomelloso a vista de pájaro (Madrid, 1901), en Internet Archive",
-    "url": "https://archive.org/details/tomellosovistade00moli",
-    "signatura": "p. 9"
-   },
-   "certeza": "confirmado"
+    "nombre": "Boletín Oficial del Estado",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1938/514/A06331-06332.pdf",
+    "signatura": "núm. 514, p. 6331"
+   }
+  },
+  {
+   "id": "1941-garcia-ortiz",
+   "tipo": "prensa",
+   "fecha": "1941-06-17",
+   "personas": [],
+   "imagen": "documentos/recortes/1941-garcia-ortiz.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Santiago García Ortiz, de Cádiz",
+   "posible": "santiago",
+   "contexto": "Figura entre los vecinos de Cádiz a los que se abre expediente de responsabilidades políticas. Se llama igual que el bisabuelo, pero vivía en Cádiz: lo más probable es que sea otra persona.",
+   "fuente": {
+    "nombre": "Boletín Oficial del Estado",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1941/168/C02492-02502.pdf",
+    "signatura": "núm. 168, p. 10 del anexo"
+   }
+  },
+  {
+   "id": "1882-telegrama-noblejas",
+   "tipo": "prensa",
+   "fecha": "1882-02-08",
+   "personas": [],
+   "imagen": "documentos/recortes/1882-telegrama-noblejas.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Un telegrama para Miguel Noblejas",
+   "contexto": "Enviado desde Manzanares, llega a Madrid y no se puede entregar porque no lleva señas. Se llama como el bisabuelo Miguel, pero parece demasiado antiguo para ser él.",
+   "fuente": {
+    "nombre": "Gaceta de Madrid",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1882/039/A00538-00538.pdf",
+    "signatura": "núm. 39, p. 538"
+   }
+  },
+  {
+   "id": "1937-noblejas-sanchez",
+   "tipo": "prensa",
+   "fecha": "1937-10-14",
+   "personas": [],
+   "imagen": "documentos/recortes/1937-noblejas-sanchez.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Francisco Noblejas Sánchez, guardia de Seguridad y Asalto",
+   "contexto": "Está en la relación de ascensos del cuerpo durante la guerra. Coincide el apellido, pero no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "Gaceta de la República",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1937/287/B00164-00166.pdf",
+    "signatura": "núm. 287, p. 165"
+   }
+  },
+  {
+   "id": "1900-luciana-lucendo",
+   "tipo": "prensa",
+   "fecha": "1900-04-24",
+   "personas": [],
+   "imagen": "documentos/recortes/1900-luciana-lucendo.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Luciana Lucendo, una niña de 3 años",
+   "contexto": "Está en la lista de entierros de Madrid del 10 de abril de 1900. Tenía 3 años, así que no es la tatarabuela Luciana.",
+   "fuente": {
+    "nombre": "Gaceta de Madrid",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1900/114/A00411-00411.pdf",
+    "signatura": "núm. 114, p. 411"
+   }
+  },
+  {
+   "id": "1935-algaba-frias",
+   "tipo": "prensa",
+   "fecha": "1935-04-03",
+   "personas": [],
+   "imagen": "documentos/recortes/1935-algaba-frias.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Josefa Algaba Frías, viuda",
+   "contexto": "Cobra una ayuda como viuda de Braulio Riquelme Caballero, capataz de carreteras. Su segundo apellido es Frías, así que no es la bisabuela Josefa.",
+   "fuente": {
+    "nombre": "Gaceta de Madrid",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1935/093/A00077-00080.pdf",
+    "signatura": "núm. 93, p. 79"
+   }
+  },
+  {
+   "id": "1941-algaba-cordero",
+   "tipo": "prensa",
+   "fecha": "1941-10-13",
+   "personas": [],
+   "imagen": "documentos/recortes/1941-algaba-cordero.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Josefa Algaba Cordero, madre de un soldado",
+   "contexto": "Ella y su marido, José Fernández Morillo, reciben una pensión por su hijo, el soldado José Fernández Algaba. Su segundo apellido es Cordero, así que no es la bisabuela Josefa.",
+   "fuente": {
+    "nombre": "Boletín Oficial del Estado",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1941/286/A07909-07920.pdf",
+    "signatura": "núm. 286, p. 7914"
+   }
+  },
+  {
+   "id": "1940-castellanos-navarro",
+   "tipo": "prensa",
+   "fecha": "1940-05-22",
+   "personas": [],
+   "imagen": "documentos/recortes/1940-castellanos-navarro.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Rafael Castellanos Navarro sale de prisión",
+   "contexto": "Se le concede la libertad condicional en la Prisión Provincial de Albacete. Lleva los mismos dos apellidos que el bisabuelo Francisco, pero no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "Boletín Oficial del Estado",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1940/143/A03512-03513.pdf",
+    "signatura": "núm. 143, p. 3513"
+   }
+  },
+  {
+   "id": "1943-castellanos-navarro",
+   "tipo": "prensa",
+   "fecha": "1943-04-23",
+   "personas": [],
+   "imagen": "documentos/recortes/1943-castellanos-navarro.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Juan Castellanos Navarro, guardia civil",
+   "contexto": "Su nombre figura en una relación de pensiones para familiares de guardias y militares. Lleva los mismos dos apellidos que el bisabuelo Francisco, pero no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "Boletín Oficial del Estado",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1943/113/A03659-03681.pdf",
+    "signatura": "núm. 113, p. 3672"
+   }
+  },
+  {
+   "id": "1942-garcia-pertusa",
+   "tipo": "prensa",
+   "fecha": "1942-01-27",
+   "personas": [],
+   "imagen": "documentos/recortes/1942-garcia-pertusa.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Francisco García Pertusa, albañil",
+   "contexto": "Casado y vecino de Benejúzar (Alicante). Sale en una lista de vecinos de la provincia, en la sección de Administración de Justicia. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "Boletín Oficial del Estado",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1942/027/C00559-00574.pdf",
+    "signatura": "núm. 27, p. 564"
+   }
+  },
+  {
+   "id": "1945-garcia-pertusa",
+   "tipo": "prensa",
+   "fecha": "1945-05-15",
+   "personas": [],
+   "imagen": "documentos/recortes/1945-garcia-pertusa.jpg",
+   "certeza": "hipotesis",
+   "titulo": "José García Pertusa, portero en Albacete",
+   "contexto": "Portero de la Delegación de Trabajo de Albacete, fallecido el 11 de enero de 1945. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "Boletín Oficial del Estado",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1945/135/A03962-03963.pdf",
+    "signatura": "núm. 135, p. 3963"
+   }
+  },
+  {
+   "id": "1939-picazo-castillejo",
+   "tipo": "otro",
+   "fecha": "1939-10-08",
+   "personas": [],
+   "imagen": "documentos/recortes/1939-picazo-castillejo.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Ramón Picazo Castillejo, albañil",
+   "lugar": "tomelloso",
+   "contexto": "Vecino de Tomelloso, de 29 años. Muere fusilado en Alcázar de San Juan el 8 de octubre, en la posguerra. En otra lista de víctimas la causa anotada es «traumatismo». No hay prueba de parentesco con la familia.",
+   "fuente": {
+    "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
+    "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
+   }
+  },
+  {
+   "id": "1939-navarro-ortiz",
+   "tipo": "otro",
+   "fecha": "1939-10-08",
+   "personas": [],
+   "imagen": "documentos/recortes/1939-navarro-ortiz.jpg",
+   "certeza": "hipotesis",
+   "titulo": "José María Navarro Ortiz, jornalero",
+   "lugar": "tomelloso",
+   "contexto": "Vecino de Tomelloso, de 36 años. Muere fusilado en Alcázar de San Juan el 8 de octubre, en la posguerra. Llevaba juntos los apellidos Navarro y Ortiz. No hay prueba de parentesco con la familia.",
+   "fuente": {
+    "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
+    "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
+   }
+  },
+  {
+   "id": "1940-castellanos-diaz",
+   "tipo": "otro",
+   "fecha": "1940-05-15",
+   "personas": [],
+   "imagen": "documentos/recortes/1940-castellanos-diaz.jpg",
+   "certeza": "hipotesis",
+   "titulo": "José Castellanos Díaz, jornalero",
+   "lugar": "tomelloso",
+   "contexto": "Vecino de Tomelloso, de 46 años. Muere fusilado en Alcázar de San Juan el 15 de mayo. No hay prueba de parentesco con la familia.",
+   "fuente": {
+    "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
+    "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
+   }
+  },
+  {
+   "id": "lavoz-1664-izquierdo",
+   "tipo": "otro",
+   "fecha": "1664",
+   "personas": [],
+   "imagen": "documentos/recortes/lavoz-1664-izquierdo.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Un alcalde de la Santa Hermandad",
+   "lugar": "tomelloso",
+   "contexto": "Bartolomé Arias Izquierdo Nieto, alcalde de la Santa Hermandad de Tomelloso, detiene en la Venta Vieja a un fugitivo que iba camino de Andalucía. No hay prueba de parentesco con la familia.",
+   "fuente": {
+    "nombre": "La Voz de Tomelloso, «Altercados y disputas (1)»",
+    "url": "https://lavozdetomelloso.com/32008/altercados_disputas"
+   }
+  },
+  {
+   "id": "lavoz-1771-josefa-izquierdo",
+   "tipo": "otro",
+   "fecha": "1771",
+   "personas": [],
+   "imagen": "documentos/recortes/lavoz-1771-josefa-izquierdo.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Josefa Izquierdo ante la Inquisición",
+   "lugar": "tomelloso",
+   "contexto": "Se abre una causa contra ella en Tomelloso, acusada de curanderismo. Declaran como testigos Juan Jiménez Carretero y el matrimonio de Francisco Navarro y Ramona López. No hay prueba de parentesco con la familia.",
+   "fuente": {
+    "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso XXV: Carretero»",
+    "url": "https://lavozdetomelloso.com/56432/apellidos_tomelloso_xxv_carretero"
+   }
+  },
+  {
+   "id": "lavoz-galeras",
+   "tipo": "otro",
+   "fecha": "~1774",
+   "personas": [],
+   "imagen": "documentos/recortes/lavoz-galeras.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Tres galeras de lana y un juicio",
+   "lugar": "tomelloso",
+   "contexto": "Ángel Izquierdo y los hermanos Francisco y Gabriel Castellanos, vecinos de Tomelloso, llevan lana a la fábrica de pólvora de Alcázar de San Juan. A la vuelta, la galera de Francisco atropella mortalmente a un hombre y los tres acaban presos. A Gabriel, de 18 años, le ponen además una multa por sacar un cuchillo, y lo describen como «de genio quieto, pacífico y nada violento». Francisco se refugia en una iglesia y después desaparece. El artículo da dos fechas que no cuadran, 1774 y 1749: hay que comprobarla en el expediente. No hay prueba de parentesco con la familia.",
+   "fuente": {
+    "nombre": "La Voz de Tomelloso, «Altercados y disputas (1)»",
+    "url": "https://lavozdetomelloso.com/32008/altercados_disputas"
+   }
+  },
+  {
+   "id": "lavoz-ortiz",
+   "tipo": "otro",
+   "fecha": "1526",
+   "personas": [],
+   "imagen": "documentos/recortes/lavoz-ortiz.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Labradores antes de que hubiera pueblo",
+   "lugar": "tomelloso",
+   "contexto": "Juan Ortiz o García Ortiz «el Viejo» aparecen como labradores de la alquería de Tomelloso. No hay prueba de parentesco con la familia.",
+   "fuente": {
+    "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
+    "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
+   }
+  },
+  {
+   "id": "lavoz-navarro",
+   "tipo": "otro",
+   "fecha": "1530",
+   "personas": [],
+   "imagen": "documentos/recortes/lavoz-navarro.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Padre e hijo entre los fundadores",
+   "lugar": "tomelloso",
+   "contexto": "Alonso Navarro «el Viejo» y Alonso Navarro «el Mozo» ya están en el sitio del Tomelloso. En 1565 son mayordomos de la Cofradía de Nuestra Señora de la Asunción. No hay prueba de parentesco con la familia.",
+   "fuente": {
+    "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (XII). Navarro»",
+    "url": "https://lavozdetomelloso.com/45069/www.saboresdelquijote.es"
+   }
   }
  ],
  "apellidos": [
@@ -482,7 +756,8 @@
      "fuente": {
       "nombre": "La Voz de Tomelloso, «Altercados y disputas (1)»",
       "url": "https://lavozdetomelloso.com/32008/altercados_disputas"
-     }
+     },
+     "documento": "lavoz-1664-izquierdo"
     },
     {
      "anio": 1771,
@@ -491,7 +766,8 @@
      "fuente": {
       "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso XXV: Carretero»",
       "url": "https://lavozdetomelloso.com/56432/apellidos_tomelloso_xxv_carretero"
-     }
+     },
+     "documento": "lavoz-1771-josefa-izquierdo"
     },
     {
      "anio": 1774,
@@ -501,7 +777,8 @@
      "fuente": {
       "nombre": "La Voz de Tomelloso, «Altercados y disputas (1)»",
       "url": "https://lavozdetomelloso.com/32008/altercados_disputas"
-     }
+     },
+     "documento": "lavoz-galeras"
     }
    ]
   },
@@ -528,6 +805,56 @@
       "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
       "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
      }
+    },
+    {
+     "anio": 1902,
+     "titulo": "Santiago García Ortiz, de Burguillos",
+     "texto": "Aparece en una lista de reclamaciones pendientes en la Delegación de Hacienda de Toledo. Se llama igual que el bisabuelo, pero es de Burguillos: lo más probable es que sea otra persona.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 112, p. 330",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1902/112/A00329-00332.pdf"
+     },
+     "documento": "1902-garcia-ortiz"
+    },
+    {
+     "anio": 1938,
+     "titulo": "Santiago García Ortiz, soldado",
+     "texto": "Soldado del Parque de Automovilismo de Córdoba, destinado al Arma de Aviación en plena guerra. Se llama igual que el bisabuelo, pero la orden no dice de dónde era.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 514, p. 6331",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1938/514/A06331-06332.pdf"
+     },
+     "documento": "1938-garcia-ortiz"
+    },
+    {
+     "anio": 1941,
+     "titulo": "Santiago García Ortiz, de Cádiz",
+     "texto": "Figura entre los vecinos de Cádiz a los que se abre expediente de responsabilidades políticas. Se llama igual que el bisabuelo, pero vivía en Cádiz: lo más probable es que sea otra persona.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 168, p. 10 del anexo",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1941/168/C02492-02502.pdf"
+     },
+     "documento": "1941-garcia-ortiz"
+    },
+    {
+     "anio": 1942,
+     "titulo": "Francisco García Pertusa, albañil",
+     "texto": "Casado y vecino de Benejúzar (Alicante). Sale en una lista de vecinos de la provincia, en la sección de Administración de Justicia. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 27, p. 564",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1942/027/C00559-00574.pdf"
+     },
+     "documento": "1942-garcia-pertusa"
+    },
+    {
+     "anio": 1945,
+     "titulo": "José García Pertusa, portero en Albacete",
+     "texto": "Portero de la Delegación de Trabajo de Albacete, fallecido el 11 de enero de 1945. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 135, p. 3963",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1945/135/A03962-03963.pdf"
+     },
+     "documento": "1945-garcia-pertusa"
     }
    ]
   },
@@ -540,7 +867,28 @@
     "nombre": "Blasonari, «Apellido Pertusa»",
     "url": "https://www.blasonari.net/apellidos/Pertusa.html"
    },
-   "menciones": []
+   "menciones": [
+    {
+     "anio": 1942,
+     "titulo": "Francisco García Pertusa, albañil",
+     "texto": "Casado y vecino de Benejúzar (Alicante). Sale en una lista de vecinos de la provincia, en la sección de Administración de Justicia. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 27, p. 564",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1942/027/C00559-00574.pdf"
+     },
+     "documento": "1942-garcia-pertusa"
+    },
+    {
+     "anio": 1945,
+     "titulo": "José García Pertusa, portero en Albacete",
+     "texto": "Portero de la Delegación de Trabajo de Albacete, fallecido el 11 de enero de 1945. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 135, p. 3963",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1945/135/A03962-03963.pdf"
+     },
+     "documento": "1945-garcia-pertusa"
+    }
+   ]
   },
   {
    "nombre": "Castellanos",
@@ -563,7 +911,8 @@
      "fuente": {
       "nombre": "La Voz de Tomelloso, «Altercados y disputas (1)»",
       "url": "https://lavozdetomelloso.com/32008/altercados_disputas"
-     }
+     },
+     "documento": "lavoz-galeras"
     },
     {
      "anio": 1940,
@@ -572,21 +921,94 @@
      "fuente": {
       "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
       "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
-     }
+     },
+     "documento": "1940-castellanos-diaz"
+    },
+    {
+     "anio": 1940,
+     "titulo": "Rafael Castellanos Navarro sale de prisión",
+     "texto": "Se le concede la libertad condicional en la Prisión Provincial de Albacete. Lleva los mismos dos apellidos que el bisabuelo Francisco, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 143, p. 3513",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1940/143/A03512-03513.pdf"
+     },
+     "documento": "1940-castellanos-navarro"
+    },
+    {
+     "anio": 1943,
+     "titulo": "Juan Castellanos Navarro, guardia civil",
+     "texto": "Su nombre figura en una relación de pensiones para familiares de guardias y militares. Lleva los mismos dos apellidos que el bisabuelo Francisco, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 113, p. 3672",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1943/113/A03659-03681.pdf"
+     },
+     "documento": "1943-castellanos-navarro"
+    },
+    {
+     "anio": 1957,
+     "titulo": "Francisco Castellanos Navarro y su molino",
+     "texto": "Pide legalizar la ampliación de su molino maquilero en Corvera (Murcia): tres pares de piedras y un motor eléctrico de 70 caballos en lugar del de 20. Capital: 90.000 pesetas. Se llama exactamente igual que el bisabuelo, pero puede ser otra persona: falta que la familia lo confirme.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 192, p. 3510",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1957/192/B03510-03513.pdf"
+     },
+     "documento": "1957-castellanos-navarro"
     }
    ]
   },
   {
    "nombre": "Algaba",
    "persona": "luis",
-   "menciones": []
+   "menciones": [
+    {
+     "anio": 1935,
+     "titulo": "Josefa Algaba Frías, viuda",
+     "texto": "Cobra una ayuda como viuda de Braulio Riquelme Caballero, capataz de carreteras. Su segundo apellido es Frías, así que no es la bisabuela Josefa.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 93, p. 79",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1935/093/A00077-00080.pdf"
+     },
+     "documento": "1935-algaba-frias"
+    },
+    {
+     "anio": 1941,
+     "titulo": "Josefa Algaba Cordero, madre de un soldado",
+     "texto": "Ella y su marido, José Fernández Morillo, reciben una pensión por su hijo, el soldado José Fernández Algaba. Su segundo apellido es Cordero, así que no es la bisabuela Josefa.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 286, p. 7914",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1941/286/A07909-07920.pdf"
+     },
+     "documento": "1941-algaba-cordero"
+    }
+   ]
   },
   {
    "nombre": "Noblejas",
    "persona": "francisco-noblejas",
    "lugar": "noblejas",
    "origen": "Coincide con el nombre de un pueblo de Toledo. Que venga de allí es solo una suposición.",
-   "menciones": []
+   "menciones": [
+    {
+     "anio": 1882,
+     "titulo": "Un telegrama para Miguel Noblejas",
+     "texto": "Enviado desde Manzanares, llega a Madrid y no se puede entregar porque no lleva señas. Se llama como el bisabuelo Miguel, pero parece demasiado antiguo para ser él.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 39, p. 538",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1882/039/A00538-00538.pdf"
+     },
+     "documento": "1882-telegrama-noblejas"
+    },
+    {
+     "anio": 1937,
+     "titulo": "Francisco Noblejas Sánchez, guardia de Seguridad y Asalto",
+     "texto": "Está en la relación de ascensos del cuerpo durante la guerra. Coincide el apellido, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Gaceta de la República, núm. 287, p. 165",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1937/287/B00164-00166.pdf"
+     },
+     "documento": "1937-noblejas-sanchez"
+    }
+   ]
   },
   {
    "nombre": "Lozano",
@@ -614,7 +1036,8 @@
      "fuente": {
       "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
       "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
-     }
+     },
+     "documento": "lavoz-ortiz"
     },
     {
      "anio": 1531,
@@ -644,13 +1067,44 @@
      }
     },
     {
+     "anio": 1902,
+     "titulo": "Santiago García Ortiz, de Burguillos",
+     "texto": "Aparece en una lista de reclamaciones pendientes en la Delegación de Hacienda de Toledo. Se llama igual que el bisabuelo, pero es de Burguillos: lo más probable es que sea otra persona.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 112, p. 330",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1902/112/A00329-00332.pdf"
+     },
+     "documento": "1902-garcia-ortiz"
+    },
+    {
+     "anio": 1938,
+     "titulo": "Santiago García Ortiz, soldado",
+     "texto": "Soldado del Parque de Automovilismo de Córdoba, destinado al Arma de Aviación en plena guerra. Se llama igual que el bisabuelo, pero la orden no dice de dónde era.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 514, p. 6331",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1938/514/A06331-06332.pdf"
+     },
+     "documento": "1938-garcia-ortiz"
+    },
+    {
      "anio": 1939,
      "titulo": "José María Navarro Ortiz, jornalero",
      "texto": "Vecino de Tomelloso, de 36 años. Muere fusilado en Alcázar de San Juan el 8 de octubre, en la posguerra. Llevaba juntos los apellidos Navarro y Ortiz.",
      "fuente": {
       "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
       "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
-     }
+     },
+     "documento": "1939-navarro-ortiz"
+    },
+    {
+     "anio": 1941,
+     "titulo": "Santiago García Ortiz, de Cádiz",
+     "texto": "Figura entre los vecinos de Cádiz a los que se abre expediente de responsabilidades políticas. Se llama igual que el bisabuelo, pero vivía en Cádiz: lo más probable es que sea otra persona.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 168, p. 10 del anexo",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1941/168/C02492-02502.pdf"
+     },
+     "documento": "1941-garcia-ortiz"
     }
    ]
   },
@@ -670,7 +1124,8 @@
      "fuente": {
       "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (XII). Navarro»",
       "url": "https://lavozdetomelloso.com/45069/www.saboresdelquijote.es"
-     }
+     },
+     "documento": "lavoz-navarro"
     },
     {
      "anio": 1771,
@@ -688,7 +1143,38 @@
      "fuente": {
       "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
       "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
-     }
+     },
+     "documento": "1939-navarro-ortiz"
+    },
+    {
+     "anio": 1940,
+     "titulo": "Rafael Castellanos Navarro sale de prisión",
+     "texto": "Se le concede la libertad condicional en la Prisión Provincial de Albacete. Lleva los mismos dos apellidos que el bisabuelo Francisco, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 143, p. 3513",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1940/143/A03512-03513.pdf"
+     },
+     "documento": "1940-castellanos-navarro"
+    },
+    {
+     "anio": 1943,
+     "titulo": "Juan Castellanos Navarro, guardia civil",
+     "texto": "Su nombre figura en una relación de pensiones para familiares de guardias y militares. Lleva los mismos dos apellidos que el bisabuelo Francisco, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 113, p. 3672",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1943/113/A03659-03681.pdf"
+     },
+     "documento": "1943-castellanos-navarro"
+    },
+    {
+     "anio": 1957,
+     "titulo": "Francisco Castellanos Navarro y su molino",
+     "texto": "Pide legalizar la ampliación de su molino maquilero en Corvera (Murcia): tres pares de piedras y un motor eléctrico de 70 caballos en lugar del de 20. Capital: 90.000 pesetas. Se llama exactamente igual que el bisabuelo, pero puede ser otra persona: falta que la familia lo confirme.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 192, p. 3510",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1957/192/B03510-03513.pdf"
+     },
+     "documento": "1957-castellanos-navarro"
     }
    ]
   },
@@ -700,7 +1186,18 @@
     "nombre": "Instituto de Historia Familiar, «Lucendo»",
     "url": "https://www.heraldicafamiliar.com/lucendo/"
    },
-   "menciones": []
+   "menciones": [
+    {
+     "anio": 1900,
+     "titulo": "Luciana Lucendo, una niña de 3 años",
+     "texto": "Está en la lista de entierros de Madrid del 10 de abril de 1900. Tenía 3 años, así que no es la tatarabuela Luciana.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 114, p. 411",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1900/114/A00411-00411.pdf"
+     },
+     "documento": "1900-luciana-lucendo"
+    }
+   ]
   },
   {
    "nombre": "Picazo",
@@ -713,7 +1210,8 @@
      "fuente": {
       "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
       "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
-     }
+     },
+     "documento": "1939-picazo-castillejo"
     }
    ]
   },

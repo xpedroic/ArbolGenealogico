@@ -7,7 +7,7 @@ export const tarjeta = d => `<button class="doc" data-d="${d.id}">${d.imagen ? `
 export function archivo(caja, { ir }) {
   const hay = Object.keys(TIPOS).filter(t => D.documentos.some(d => d.tipo === t));
   const lista = t => D.documentos.filter(d => !t || d.tipo === t).sort((a, b) => (anio(a.fecha) ?? 0) - (anio(b.fecha) ?? 0)).map(tarjeta).join('') || '<p class="vacio">Todavía no hay documentos. Aparecerán aquí según se vayan encontrando.</p>';
-  caja.innerHTML = `<div class="archivo"><h1>Archivo familiar</h1><div class="filtros"><button aria-pressed="true" data-t="">Todo</button>${hay.map(t => `<button aria-pressed="false" data-t="${t}">${TIPOS[t]}</button>`).join('')}</div><div class="galeria">${lista('')}</div></div>`;
+  caja.innerHTML = `<div class="archivo"><h1>Archivo familiar</h1>${D.documentos.some(d => !d.personas.length) ? '<p class="lema">Recortes con los apellidos de la familia. <strong>Están sin confirmar:</strong> pueden ser de otras personas que se llamaban igual.</p>' : ''}<div class="filtros"><button aria-pressed="true" data-t="">Todo</button>${hay.map(t => `<button aria-pressed="false" data-t="${t}">${TIPOS[t]}</button>`).join('')}</div><div class="galeria">${lista('')}</div></div>`;
   caja.firstElementChild.addEventListener('click', e => {
     const d = e.target.closest('[data-d]'); if (d) return ir({ doc: d.dataset.d });
     const t = e.target.closest('[data-t]'); if (!t) return;

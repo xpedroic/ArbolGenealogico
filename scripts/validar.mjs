@@ -64,12 +64,13 @@ for (const d of D.documentos) {
     if (!P.has(x)) e(`${d.id}: persona «${x}» no existe`);
     else if (P.get(x).vivo) e(`${d.id}: documento de una persona viva (${x})`);
   }
+  if (d.posible && (!P.has(d.posible) || P.get(d.posible).vivo || d.certeza !== 'hipotesis')) e(`${d.id}: «posible» debe ser una persona fallecida y el documento, hipótesis`);
   fecha(d.fecha, d.id); lugar(d.lugar, d.id);
 }
 for (const a of D.apellidos ?? []) {
   if (!P.has(a.persona)) e(`Apellido ${a.nombre}: persona «${a.persona}» no existe`);
   lugar(a.lugar, a.nombre);
-  for (const m of a.menciones) if (!m.anio || !m.fuente?.nombre) e(`Apellido ${a.nombre}: mención sin año o sin fuente`);
+  for (const m of a.menciones) if (!m.anio || !m.fuente?.nombre) e(`Apellido ${a.nombre}: mención sin año o sin fuente`); else if (m.documento && !docs.has(m.documento)) e(`Apellido ${a.nombre}: documento «${m.documento}» no existe`);
 }
 if (errores.length) { console.error(errores.join('\n')); process.exit(1); }
 console.log(`Datos correctos: ${P.size} personas, ${docs.size} documentos.`);

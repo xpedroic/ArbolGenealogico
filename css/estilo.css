@@ -216,3 +216,5 @@ dl.gente button:hover{background:#c8d5c1}
  .visor{width:100vw;height:100dvh;border-radius:0}.visor[open]{grid-template:52% 48%/1fr}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.recorte{display:block;margin:8px 0;padding:0;border:0;background:none;cursor:zoom-in;max-width:100%}.recorte img{display:block;max-width:100%;max-height:260px;width:auto;height:auto;box-shadow:0 2px 9px #17352b40}

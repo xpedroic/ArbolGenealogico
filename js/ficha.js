@@ -16,7 +16,7 @@ export function ficha(el, id, { centro, ir }) {
   const orden = x => x.t === 'Defunción' ? '9999' : (x.f ?? '9998').replace(/^[~<>]/, '');
   h.sort((a, b) => orden(a) < orden(b) ? -1 : 1);
   const gente = (t, v) => v.length ? `<div><dt>${t}</dt><dd>${v.map(q => `<button data-p="${q.id}" style="--c:${rama(q.id)}">${esc(nombre(q))} <small>${esc(vida(q))}</small></button>`).join('')}</dd></div>` : '';
-  const docs = documentosDe(id), pend = [...(p.pendientes ?? [])];
+  const docs = documentosDe(id), pend = [...(p.pendientes ?? [])], posibles = p.vivo ? [] : D.documentos.filter(d => d.posible === id);
   const [ap1, ap2, ...mas] = p.apellidos.split(' '), pista = x => x && !mas.length ? ` Primer apellido probable: ${x}.` : '';
   if (!p.padre) pend.push(`Identificar a su padre.${pista(ap1)}`);
   if (!p.madre) pend.push(`Identificar a su madre.${pista(ap2)}`);
@@ -31,6 +31,7 @@ export function ficha(el, id, { centro, ir }) {
     ${p.vivo ? `<p class="privado">Aquí solo se muestran el nombre y el parentesco. Es lo que se hace con las personas vivas y con las que aún no consta si han fallecido.</p>` : ''}
     ${p.biografia ? `<p class="bio">${esc(p.biografia)}</p>` : ''}
     ${docs.length ? `<h3>Documentos</h3><div class="tira">${docs.map(tarjeta).join('')}</div>` : ''}
+    ${posibles.length ? `<h3>¿Podría ser esta persona?</h3><p>Recortes de alguien con el mismo nombre y apellidos. Está sin confirmar.</p><div class="tira">${posibles.map(tarjeta).join('')}</div>` : ''}
     ${h.length ? `<h3>Su vida</h3><ol class="crono">${h.map(x => `<li><time>${esc(fecha(x.f)) || 'sin fecha'}</time><strong>${esc(x.t)}</strong>${x.l ? ` <span>en ${esc(lugar(x.l))}</span>` : ''}${x.x ? `<p>${esc(x.x)}</p>` : ''}${x.d ? `<button class="enlace" data-d="${x.d}">Ver documento</button>` : ''}</li>`).join('')}</ol>` : ''}
     <h3>Familia</h3><dl class="gente">${gente('Padres', [p.padre, p.madre].filter(Boolean).map(x => P.get(x)))}${gente('Pareja', parejas(id))}${gente('Hijos', hijos(id))}${gente('Hermanos', hermanos(p))}</dl>
     ${pend.length ? `<h3>Por averiguar</h3><ul class="pend">${pend.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}`;
