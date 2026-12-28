@@ -27,7 +27,9 @@ export function anillos(caja, { centro, ir }) {
     const d = sector(r1, r2, a, b);
     if (!p) {
       celdas += `<path class="hueco" d="${d}" data-ir="${hijo.id}" style="--g:${g}"><title>Falta por encontrar: ${i % 2 ? 'madre' : 'padre'} de ${esc(nombre(hijo))}</title></path>`;
-      if (g < 5) { const [x, y] = xy((r1 + r2) / 2, m).split(' '); textos += `<text class="duda" x="${x}" y="${y}" style="--g:${g}">?</text>`; }
+      // Con dos apellidos, el primero de cada progenitor se deduce del hijo.
+      const ap = hijo.apellidos.split(' '), [x, y] = xy((r1 + r2) / 2, m).split(' ');
+      if (g < 5) textos += `<text class="duda" x="${x}" y="${y}" style="--g:${g}">?${ap.length === 2 ? `<tspan class="l1" x="${x}" dy="19">${esc(ap[i % 2])}</tspan>` : ''}</text>`;
       continue;
     }
     const color = g === 1 && centro === D.meta.raiz ? NEUTRO : centro === D.meta.raiz ? RAMA[i >> (g - 2)] : rama(p.id);
@@ -56,7 +58,7 @@ export function anillos(caja, { centro, ir }) {
       <h1>${esc(centro === D.meta.raiz ? D.meta.titulo : nombre(c))}</h1>
       <p class="lema">${centro === D.meta.raiz ? 'Cada anillo es una generación. Cuanto más cerca de la corteza, más atrás en el tiempo.' : `Los ascendientes de ${esc(c.nombre)}. <button class="enlace" data-volver>Volver a ${esc(P.get(D.meta.raiz).nombre)}</button>`}</p>
       <dl class="cifras"><div><dt>personas</dt><dd>${n}</dd></div><div><dt>generaciones</dt><dd>${generaciones}</dd></div><div><dt>documentos</dt><dd>${docs}</dd></div><div><dt>huecos por llenar</dt><dd>${huecos}</dd></div></dl>
-      <div class="crecer">
+      ${D.personas.filter(nace).length < 3 ? '<div hidden>' : '<div class="crecer">'}
         <button class="boton" id="play">Ver crecer el árbol</button>
         <label for="anio">Año <output id="oanio">${HOY}</output></label>
         <input id="anio" type="range" min="${primerAnio}" max="${HOY}" value="${HOY}">

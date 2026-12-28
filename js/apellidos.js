@@ -1,0 +1,13 @@
+// Los apellidos de los abuelos: de dónde pueden venir y qué rastros dejaron en el pueblo.
+import { D, P, esc, nombre, rama } from './datos.js';
+
+const enlace = f => !f ? '' : /^https?:\/\//.test(f.url ?? '') ? `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.nombre)}</a>` : esc(f.nombre);
+export function apellidos(caja, { ir }) {
+  const lista = D.apellidos ?? [];
+  caja.innerHTML = `<div class="apellidos"><h1>Tus apellidos</h1>
+    <p class="lema">Rastros de gente que se llamaba igual. Compartir apellido <strong>no demuestra parentesco</strong>: son pistas para seguir buscando.</p>
+    ${lista.map(a => `<section style="--c:${rama(a.persona)}"><header><h2>${esc(a.nombre)}</h2><button class="enlace" data-p="${esc(a.persona)}">por ${esc(nombre(P.get(a.persona)))}</button></header>
+      <div>${a.origen ? `<p>${esc(a.origen)}</p>${a.fuente ? `<p class="fuente">${enlace(a.fuente)}</p>` : ''}` : ''}
+      ${a.menciones.length ? `<ol class="crono">${a.menciones.map(m => `<li><time>${m.anio}${m.dudoso ? ' (fecha dudosa)' : ''}</time><strong>${esc(m.titulo)}</strong><p>${esc(m.texto)}</p><p class="fuente">${enlace(m.fuente)}</p></li>`).join('')}</ol>` : a.origen ? '' : '<p>Todavía sin rastros.</p>'}</div></section>`).join('') || '<p class="vacio">Todavía no hay apellidos investigados.</p>'}</div>`;
+  caja.firstElementChild.addEventListener('click', e => { const b = e.target.closest('[data-p]'); if (b) ir({ persona: b.dataset.p }); });
+}

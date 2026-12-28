@@ -17,7 +17,10 @@ export function ficha(el, id, { centro, ir }) {
   h.sort((a, b) => orden(a) < orden(b) ? -1 : 1);
   const gente = (t, v) => v.length ? `<div><dt>${t}</dt><dd>${v.map(q => `<button data-p="${q.id}" style="--c:${rama(q.id)}">${esc(nombre(q))} <small>${esc(vida(q))}</small></button>`).join('')}</dd></div>` : '';
   const docs = documentosDe(id), pend = [...(p.pendientes ?? [])];
-  if (!p.vivo) { if (!p.padre) pend.push(`Identificar a su padre.`); if (!p.madre) pend.push(`Identificar a su madre.`); if (!p.nacimiento?.fecha) pend.push('Averiguar cuándo nació.'); }
+  const [ap1, ap2, ...mas] = p.apellidos.split(' '), pista = x => x && !mas.length ? ` Primer apellido probable: ${x}.` : '';
+  if (!p.padre) pend.push(`Identificar a su padre.${pista(ap1)}`);
+  if (!p.madre) pend.push(`Identificar a su madre.${pista(ap2)}`);
+  if (!p.vivo) { if (!p.nacimiento?.fecha) pend.push('Averiguar cuándo nació.'); }
   el.style.setProperty('--c', rama(id));
   el.innerHTML = `<header><button class="cerrar" aria-label="Cerrar ficha">×</button>
       ${p.foto ? `<img class="retrato" src="${esc(p.foto)}" alt="Retrato de ${esc(nombre(p))}">` : ''}
@@ -25,7 +28,7 @@ export function ficha(el, id, { centro, ir }) {
       <p>${esc([vida(p), p.oficio].filter(Boolean).join(', '))}</p>
       ${p.vivo ? '' : `<p class="sello ${p.certeza}">${CERTEZA[p.certeza]}</p>`}
       ${id === centro ? '' : `<button class="boton" data-centrar>Poner en el centro</button>`}</header>
-    ${p.vivo ? `<p class="privado">Sus datos personales no se publican porque es una persona viva.</p>` : ''}
+    ${p.vivo ? `<p class="privado">Aquí solo se muestran el nombre y el parentesco. Es lo que se hace con las personas vivas y con las que aún no consta si han fallecido.</p>` : ''}
     ${p.biografia ? `<p class="bio">${esc(p.biografia)}</p>` : ''}
     ${docs.length ? `<h3>Documentos</h3><div class="tira">${docs.map(tarjeta).join('')}</div>` : ''}
     ${h.length ? `<h3>Su vida</h3><ol class="crono">${h.map(x => `<li><time>${esc(fecha(x.f)) || 'sin fecha'}</time><strong>${esc(x.t)}</strong>${x.l ? ` <span>en ${esc(lugar(x.l))}</span>` : ''}${x.x ? `<p>${esc(x.x)}</p>` : ''}${x.d ? `<button class="enlace" data-d="${x.d}">Ver documento</button>` : ''}</li>`).join('')}</ol>` : ''}

@@ -3,11 +3,13 @@
 Web estática en español, sin compilación. Los datos viven en `datos/familia.json`; `js/datos.js` deduce lo demás (parentescos, ramas, generaciones). Tras tocar datos: `node scripts/validar.mjs`.
 
 ## Formato
-- `meta`: `titulo`, `raiz` (id de la persona de partida), `ejemplo` (true muestra el aviso de familia inventada). Al meter la familia real se borran **todos** los datos de ejemplo y `documentos/ejemplo/`, y `ejemplo` pasa a false.
+- `meta`: `titulo`, `raiz` (id de la persona de partida), `ejemplo` (true muestra el aviso de familia inventada).
 - Persona: `id, nombre, apellidos, sexo (H|M), vivo, nacimiento{fecha,lugar}, defuncion{fecha,lugar}, oficio, padre, madre, foto, biografia, hechos[{fecha,titulo,lugar,texto,documento}], pendientes[], certeza`.
 - Fechas: `1893-04-12`, `1893-04`, `1893`, con prefijo `~` (hacia), `<` (antes de) o `>` (después de).
 - `lugar` es una clave de `lugares`. `certeza`: confirmado, probable o hipotesis.
 - Documento: `id, tipo, titulo, fecha, lugar, personas[], imagen, transcripcion, fuente{nombre,url,signatura}, certeza`.
+- `apellidos`: rastros de gente con el mismo apellido, `{nombre, persona, lugar, origen, fuente, menciones[{anio,titulo,texto,fuente}]}`. Nunca se presentan como antepasados.
+- La vista Tiempo y el control de año aparecen solos cuando hay al menos tres personas con fecha de nacimiento.
 
 ## Reglas
 - **No inventar nada.** Cada dato sale de la familia o de una fuente citada. Coincidir en nombre y apellidos no basta: hace falta otro dato (fecha, lugar, cónyuge, padres). Si no, `hipotesis`, y lo que falta va a `pendientes`.

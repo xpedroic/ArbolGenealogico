@@ -7,7 +7,7 @@ export const P = new Map(D.personas.map(p => [p.id, p]));
 export const DOC = new Map(D.documentos.map(d => [d.id, d]));
 export const HOY = new Date().getFullYear();
 
-export const TIPOS = { registro: 'Registro civil', parroquial: 'Libro parroquial', notarial: 'Notaría', prensa: 'Prensa', foto: 'Fotografía', censo: 'Padrón o censo', militar: 'Militar', otro: 'Otros' };
+export const TIPOS = { registro: 'Registro civil', parroquial: 'Libro parroquial', notarial: 'Notaría', prensa: 'Prensa', foto: 'Fotografía', libro: 'Libro', censo: 'Padrón o censo', militar: 'Militar', otro: 'Otros' };
 export const CERTEZA = { confirmado: 'Confirmado', probable: 'Probable', hipotesis: 'Hipótesis' };
 export const RAMA = ['#b9770e', '#a8383b', '#2a628f', '#457a35'];
 export const NEUTRO = '#5d6b62';

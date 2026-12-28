@@ -125,12 +125,23 @@ small{font-size:.86em;color:var(--suave)}
 .lugares{padding:26px 24px}
 .lugares h2{font-size:42px}
 .lugares ul{list-style:none;padding:0;margin:16px 0}
+.lugares h3{font-size:25px;margin-top:28px}
+.duda .l1{font:500 15px Alegreya,sans-serif}
 .lugares li button{width:100%;padding:8px 0;border-bottom:1px solid var(--linea);display:flex;justify-content:space-between;font-weight:500}
 .lugares li button:hover{border-color:var(--tinta)}
 .leaflet-popup-content{font:16px/1.4 Alegreya,sans-serif;overflow:auto}
 .leaflet-popup-content h3{font-size:25px}.leaflet-popup-content ul{padding:0;list-style:none;margin:8px 0 0}
 .leaflet-popup-content li{margin:4px 0}.leaflet-popup-content button{font-weight:700;text-decoration:underline}
 .leaflet-tile-pane{filter:saturate(.45) sepia(.12)}
+
+/* Apellidos */
+.apellidos{padding:34px 5vw 60px;max-width:1180px}
+.apellidos h1{font-size:clamp(44px,6vw,72px);font-weight:500}
+.apellidos .lema{max-width:58ch}
+.apellidos section{display:grid;grid-template-columns:300px 1fr;gap:10px 40px;padding:24px 0;border-top:2px solid var(--c)}
+.apellidos h2{font-size:46px;font-weight:500;color:color-mix(in srgb,var(--c) 70%,#000)}
+.apellidos p{margin:0 0 6px;max-width:66ch}.fuente{font-size:15px}.apellidos a,.datos a{color:inherit}
+.apellidos .crono{margin-top:8px}.apellidos .crono li::before{background:var(--fondo)}
 
 /* Archivo */
 .archivo{padding:34px 5vw}
@@ -186,7 +197,7 @@ dl.gente button:hover{background:#c8d5c1}
  :root{--cab:98px}
  .cab{flex-wrap:wrap;gap:0;padding:6px 10px 0;height:var(--cab)}
  .busca{order:-1;width:100%;margin:0}#resultados{left:0;right:auto;width:100%}
- #nav{width:100%;height:46px;align-self:auto;justify-content:space-between}#nav button{padding:0 9px}
+ #nav{width:100%;height:46px;align-self:auto;justify-content:space-between}#nav button{padding:0 7px;font-size:16px}
  .busca input{font-size:16px}
  .aviso{padding:7px 14px}
  .anillos{display:flex;flex-direction:column;align-items:stretch;padding:20px 14px}
@@ -197,6 +208,7 @@ dl.gente button:hover{background:#c8d5c1}
  .mapa{display:flex;flex-direction:column}#plano{order:0;height:58dvh}.lugares{padding:18px 14px}
  .tiempo{padding:0 14px 20px}.ahora{gap:12px;min-height:92px}.ahora h2{font-size:44px}.ahora p{font-size:15.5px;line-height:1.25}
  .tiempo li button span{font-size:15px}.tiempo li small{display:none}
+ .apellidos{padding:24px 14px 40px}.apellidos section{grid-template-columns:1fr}
  .galeria{columns:2;column-gap:14px}
  .ficha{top:auto;height:76dvh;width:100%;border-radius:10px 10px 0 0;padding:0 18px 30px}.ficha header{margin:0 -18px;padding:20px 18px}
  .visor{width:100vw;height:100dvh;border-radius:0}.visor[open]{grid-template:52% 48%/1fr}

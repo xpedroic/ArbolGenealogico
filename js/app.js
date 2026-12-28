@@ -1,14 +1,17 @@
-import { D, P, esc, nombre, vida, rama, buscar, gedcom } from './datos.js';
+import { D, P, esc, nombre, vida, rama, buscar, gedcom, nace } from './datos.js';
 import { anillos } from './anillos.js';
 import { arbol } from './arbol.js';
 import { tiempo } from './tiempo.js';
 import { mapa } from './mapa.js';
 import { archivo, visor } from './archivo.js';
+import { apellidos } from './apellidos.js';
 import { ficha } from './ficha.js';
 
-const VISTAS = { anillos: ['Anillos', anillos], arbol: ['Árbol', arbol], tiempo: ['Tiempo', tiempo], mapa: ['Mapa', mapa], archivo: ['Archivo', archivo] };
+const VISTAS = { anillos: ['Anillos', anillos], arbol: ['Árbol', arbol], tiempo: ['Tiempo', tiempo], mapa: ['Mapa', mapa], archivo: ['Archivo', archivo], apellidos: ['Apellidos', apellidos] };
 const $ = s => document.querySelector(s);
 let antes = {};
+// Con menos de tres personas fechadas la línea del tiempo no dice nada: se oculta hasta que haya datos.
+if (D.personas.filter(nace).length < 3) delete VISTAS.tiempo;
 
 // Todo el estado vive en la dirección, así cualquier ficha se puede compartir con un enlace.
 function leer() {

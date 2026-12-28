@@ -5,7 +5,7 @@ const errores = [];
 const e = m => errores.push(m);
 const FECHA = /^[~<>]?\d{4}(-\d{2}(-\d{2})?)?$/;
 const CERTEZA = ['confirmado', 'probable', 'hipotesis'];
-const TIPOS = ['registro', 'parroquial', 'notarial', 'prensa', 'foto', 'censo', 'militar', 'otro'];
+const TIPOS = ['registro', 'parroquial', 'notarial', 'prensa', 'foto', 'libro', 'censo', 'militar', 'otro'];
 const P = new Map(D.personas.map(p => [p.id, p]));
 const docs = new Set(D.documentos.map(d => d.id));
 const fecha = (f, q) => { if (f && !FECHA.test(f)) e(`${q}: fecha no válida «${f}»`); };
@@ -65,6 +65,11 @@ for (const d of D.documentos) {
     else if (P.get(x).vivo) e(`${d.id}: documento de una persona viva (${x})`);
   }
   fecha(d.fecha, d.id); lugar(d.lugar, d.id);
+}
+for (const a of D.apellidos ?? []) {
+  if (!P.has(a.persona)) e(`Apellido ${a.nombre}: persona «${a.persona}» no existe`);
+  lugar(a.lugar, a.nombre);
+  for (const m of a.menciones) if (!m.anio || !m.fuente?.nombre) e(`Apellido ${a.nombre}: mención sin año o sin fuente`);
 }
 if (errores.length) { console.error(errores.join('\n')); process.exit(1); }
 console.log(`Datos correctos: ${P.size} personas, ${docs.size} documentos.`);

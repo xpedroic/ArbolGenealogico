@@ -3,14 +3,13 @@
 Web interactiva para explorar una familia: personas, documentos, lugares y épocas.
 Es una web estática, sin compilación ni servicios de pago, pensada para GitHub Pages.
 
-> Ahora muestra una **familia inventada** como ejemplo.
-
 | Vista | Qué enseña |
 | --- | --- |
 | Anillos | Los ascendientes como anillos de un tronco. El control de año muestra quién vivía en cada momento |
 | Árbol | Ascendientes, hermanos, parejas y descendientes de la persona central |
 | Tiempo | Todas las vidas en paralelo, con el contexto histórico |
 | Mapa | Lugares y movimientos de cada rama |
+| Apellidos | Posible origen y rastros históricos de cada apellido, con su fuente |
 | Archivo | Partidas, escrituras, prensa y fotos, con transcripción y fuente |
 
 ## Publicarla

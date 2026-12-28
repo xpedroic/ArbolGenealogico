@@ -22,7 +22,8 @@ export function visor(dlg, id, ir) {
   dlg.innerHTML = `<div class="lamina">${d.imagen ? `<img src="${esc(d.imagen)}" alt="${esc(d.titulo)}" draggable="false"><div class="controles"><button data-z="1.4" aria-label="Acercar">+</button><button data-z="0.7" aria-label="Alejar">−</button></div>` : '<p class="vacio">Este documento no tiene imagen.</p>'}</div>
     <div class="datos"><button class="cerrar" aria-label="Cerrar">×</button><h2>${esc(d.titulo)}</h2><p>${esc([TIPOS[d.tipo], fecha(d.fecha), lugar(d.lugar)].filter(Boolean).join(', '))}</p>
     ${d.transcripcion ? `<h3>Transcripción</h3><blockquote>${esc(d.transcripcion)}</blockquote>` : ''}
-    <h3>Personas</h3><ul class="gente">${d.personas.map(x => `<li><button data-p="${x}">${esc(nombre(P.get(x)))}</button></li>`).join('')}</ul>
+    ${d.contexto ? `<h3>Contexto</h3><p>${esc(d.contexto)}</p>` : ''}
+    ${!d.personas.length ? '' : `<h3>Personas</h3><ul class="gente">${d.personas.map(x => `<li><button data-p="${x}">${esc(nombre(P.get(x)))}</button></li>`).join('')}</ul>`}
     <h3>Fuente</h3><p>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(d.fuente.nombre)}</a>` : esc(d.fuente.nombre)}${d.fuente.signatura ? `, ${esc(d.fuente.signatura)}` : ''}</p><p class="sello ${d.certeza}">${CERTEZA[d.certeza]}</p></div>`;
   if (!dlg.open) dlg.showModal();
   const im = dlg.querySelector('.lamina img');
