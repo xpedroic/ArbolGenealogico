@@ -774,17 +774,17 @@
     "fecha": "~1863",
     "documento": "2026-fechas-cementerios"
    },
-   "padre": null,
-   "madre": null,
+   "padre": "benito-lucendo",
+   "madre": "paula-carmona",
    "certeza": "confirmado",
    "pendientes": [
-    "Pedir su partida de defunción (11 de noviembre de 1944): suele decir el pueblo donde nació y los padres. Falta saber en qué pueblo murió."
+    "Pedir su partida de defunción (11 de noviembre de 1944): suele decir los padres. Si pone Benito y Paula, quedan confirmados ellos y los cuatro abuelos. Falta saber en qué pueblo murió."
    ],
    "defuncion": {
     "fecha": "1944-11-11",
     "documento": "2026-fechas-cementerios"
    },
-   "biografia": "Ella y Francisco tuvieron diez hijos, según cuenta la familia. Se conocen cinco."
+   "biografia": "Ella y Francisco tuvieron diez hijos, según cuenta la familia. Se conocen cinco. Un árbol de 1945 da los padres de un Tomás Lucendo Carmona, de Argamasilla de Alba, que podría ser su hermano. Por eso sus padres salen aquí como hipótesis."
   },
   {
    "id": "eusebia",
@@ -1766,10 +1766,7 @@
    "madre": "luciana",
    "certeza": "confirmado",
    "oficio": "guardia municipal",
-   "biografia": "Hermano de Miguel, confirmado por la familia. Un Tomás Noblejas Lucendo fue guardia municipal de Tomelloso desde el 25 de enero de 1930: los dos apellidos son muy poco frecuentes, así que lo más probable es que sea él.",
-   "pendientes": [
-    "Preguntar si fue guardia municipal."
-   ]
+   "biografia": "Hermano de Miguel. La familia confirma que era guardia municipal de Tomelloso. Un boletín de 1939 dice que lo nombraron el 25 de enero de 1930."
   },
   {
    "id": "isabel-noblejas",
@@ -2047,6 +2044,126 @@
    "pendientes": [
     "Averiguar cuándo nació y murió, y si tuvo hijos."
    ]
+  },
+  {
+   "id": "severiano-lucendo",
+   "nombre": "Severiano",
+   "apellidos": "Lucendo",
+   "sexo": "H",
+   "nacimiento": {
+    "lugar": "argamasilla",
+    "documento": "1945-arbol-lucendo-carmona"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "hipotesis"
+  },
+  {
+   "id": "paula-moya",
+   "nombre": "Paula",
+   "apellidos": "Moya",
+   "sexo": "M",
+   "nacimiento": {
+    "lugar": "argamasilla",
+    "documento": "1945-arbol-lucendo-carmona"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "hipotesis"
+  },
+  {
+   "id": "tomas-carmona",
+   "nombre": "Tomás",
+   "apellidos": "Carmona",
+   "sexo": "H",
+   "nacimiento": {
+    "lugar": "argamasilla",
+    "documento": "1945-arbol-lucendo-carmona"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "hipotesis"
+  },
+  {
+   "id": "anastasia-fides",
+   "nombre": "Anastasia",
+   "apellidos": "Fides",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "hipotesis"
+  },
+  {
+   "id": "benito-lucendo",
+   "nombre": "Benito",
+   "apellidos": "Lucendo Moya",
+   "sexo": "H",
+   "nacimiento": {
+    "lugar": "argamasilla",
+    "documento": "1945-arbol-lucendo-carmona"
+   },
+   "padre": "severiano-lucendo",
+   "madre": "paula-moya",
+   "certeza": "hipotesis",
+   "biografia": "Sale con sus padres en un árbol de 1945 de la familia Lucendo, de Argamasilla de Alba. Era el padre de un Tomás Lucendo Carmona, con los mismos dos apellidos que Luciana.",
+   "pendientes": [
+    "Solo es antepasado si Luciana y Tomás eran hermanos. Lo diría la partida de defunción de Luciana, de 1944."
+   ]
+  },
+  {
+   "id": "paula-carmona",
+   "nombre": "Paula",
+   "apellidos": "Carmona Fides",
+   "sexo": "M",
+   "nacimiento": {
+    "lugar": "argamasilla",
+    "documento": "1945-arbol-lucendo-carmona"
+   },
+   "padre": "tomas-carmona",
+   "madre": "anastasia-fides",
+   "certeza": "hipotesis",
+   "biografia": "Sale con sus padres en un árbol de 1945 de la familia Lucendo, de Argamasilla de Alba. Era la madre de un Tomás Lucendo Carmona, con los mismos dos apellidos que Luciana.",
+   "pendientes": [
+    "Solo es antepasada si Luciana y Tomás eran hermanos. Lo diría la partida de defunción de Luciana, de 1944."
+   ]
+  },
+  {
+   "id": "tomas-lucendo",
+   "nombre": "Tomás",
+   "apellidos": "Lucendo Carmona",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1868",
+    "lugar": "argamasilla",
+    "documento": "1945-arbol-lucendo-carmona"
+   },
+   "padre": "benito-lucendo",
+   "madre": "paula-carmona",
+   "certeza": "hipotesis",
+   "biografia": "Podría ser hermano de Luciana: mismos apellidos, cinco años menor y del pueblo donde nació Miguel. Se fue a Madrid. Un hijo suyo, Tomás Lucendo Muñoz, fue profesor de la Escuela-Fábrica de Cerámica de Madrid.",
+   "hechos": [
+    {
+     "fecha": "1868-10-17",
+     "titulo": "Lo bautizan",
+     "lugar": "argamasilla",
+     "documento": "1945-arbol-lucendo-carmona"
+    },
+    {
+     "fecha": "1895-08-14",
+     "titulo": "Se casa con Hilaria Muñoz Cantador",
+     "texto": "En la parroquia de San Lorenzo, en Madrid.",
+     "documento": "1945-arbol-lucendo-carmona"
+    },
+    {
+     "fecha": "1914-07-01",
+     "titulo": "Hace testamento en Madrid",
+     "documento": "1945-arbol-lucendo-carmona"
+    }
+   ],
+   "pendientes": [
+    "Preguntar si alguien recuerda a un hermano de Luciana que se fue a Madrid."
+   ]
   }
  ],
  "uniones": [
@@ -2267,6 +2384,10 @@
     "nombre": "Gaceta de Madrid",
     "url": "https://www.boe.es/datos/pdfs/BOE//1869/102/A00003-00004.pdf",
     "signatura": "núm. 102, p. 4"
+   },
+   "descartado": {
+    "persona": "emiliana",
+    "motivo": "Solo coincide el apellido Culebras. No hay nada que lo una a la familia."
    }
   },
   {
@@ -2283,6 +2404,10 @@
     "nombre": "Gaceta de Madrid",
     "url": "https://www.boe.es/datos/pdfs/BOE//1932/077/A01938-01942.pdf",
     "signatura": "núm. 77, p. 1938"
+   },
+   "descartado": {
+    "persona": "emiliana",
+    "motivo": "Lleva los apellidos al revés, Pérez Culebras. No hay nada que lo una a la familia."
    }
   },
   {
@@ -2336,6 +2461,10 @@
     "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive",
     "url": "https://archive.org/details/ElPuebloManchego_XII_3378_19220417",
     "signatura": "núm. 3378"
+   },
+   "descartado": {
+    "persona": "miguel",
+    "motivo": "Era juez en Manzanares. Miguel nació en Argamasilla y vivió en Tomelloso."
    }
   },
   {
@@ -2352,6 +2481,10 @@
     "nombre": "Mapas de Memoria, listado de todas las fosas de Ciudad Real",
     "url": "https://www.mapasdememoria.com/wp-content/uploads/2020/12/Listado-de-Todas-Las-Fosas.pdf",
     "signatura": "p. 212"
+   },
+   "descartado": {
+    "persona": "miguel",
+    "motivo": "Era de Manzanares y solo coincide el segundo apellido."
    }
   },
   {
@@ -2404,6 +2537,10 @@
     "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive",
     "url": "https://archive.org/details/ElPuebloManchego_VI_1532_19160226",
     "signatura": "núm. 1532"
+   },
+   "descartado": {
+    "persona": "luciana",
+    "motivo": "Solo coincide el apellido Lucendo, que en Argamasilla de Alba lo llevaban varias familias."
    }
   },
   {
@@ -2415,12 +2552,15 @@
    "certeza": "hipotesis",
    "titulo": "Francisco Castellanos Navarro y su molino",
    "lugar": "corvera",
-   "posible": "francisco",
    "contexto": "Pide legalizar la ampliación de su molino maquilero en Corvera (Murcia): tres pares de piedras y un motor eléctrico de 70 caballos en lugar del de 20. Capital: 90.000 pesetas. El bisabuelo se llamaba en realidad Juan Francisco, así que tiene menos fuerza: falta que la familia lo confirme.",
    "fuente": {
     "nombre": "Boletín Oficial del Estado",
     "url": "https://www.boe.es/datos/pdfs/BOE//1957/192/B03510-03513.pdf",
     "signatura": "núm. 192, p. 3510"
+   },
+   "descartado": {
+    "persona": "francisco",
+    "motivo": "La familia confirma que Juan Francisco no tuvo ningún molino ni era de Murcia."
    }
   },
   {
@@ -2450,12 +2590,15 @@
    "imagen": "documentos/recortes/1938-garcia-ortiz.jpg",
    "certeza": "hipotesis",
    "titulo": "Santiago García Ortiz, soldado",
-   "posible": "santiago",
    "contexto": "Soldado del Parque de Automovilismo de Córdoba, destinado al Arma de Aviación en plena guerra. Se llama igual que el bisabuelo, pero la orden no dice de dónde era.",
    "fuente": {
     "nombre": "Boletín Oficial del Estado",
     "url": "https://www.boe.es/datos/pdfs/BOE//1938/514/A06331-06332.pdf",
     "signatura": "núm. 514, p. 6331"
+   },
+   "descartado": {
+    "persona": "santiago",
+    "motivo": "Era soldado del ejército franquista en Córdoba, y Tomelloso estaba en la zona republicana. Solo coincide el nombre."
    }
   },
   {
@@ -2466,12 +2609,15 @@
    "imagen": "documentos/recortes/1941-garcia-ortiz.jpg",
    "certeza": "hipotesis",
    "titulo": "Santiago García Ortiz, de Cádiz",
-   "posible": "santiago",
    "contexto": "Figura entre los vecinos de Cádiz a los que se abre expediente de responsabilidades políticas. Se llama igual que el bisabuelo, pero vivía en Cádiz: lo más probable es que sea otra persona.",
    "fuente": {
     "nombre": "Boletín Oficial del Estado",
     "url": "https://www.boe.es/datos/pdfs/BOE//1941/168/C02492-02502.pdf",
     "signatura": "núm. 168, p. 10 del anexo"
+   },
+   "descartado": {
+    "persona": "santiago",
+    "motivo": "Vivía en Cádiz. Solo coincide el nombre."
    }
   },
   {
@@ -2506,6 +2652,10 @@
     "nombre": "Gaceta de la República",
     "url": "https://www.boe.es/datos/pdfs/BOE//1937/287/B00164-00166.pdf",
     "signatura": "núm. 287, p. 165"
+   },
+   "descartado": {
+    "persona": "miguel",
+    "motivo": "Su segundo apellido es Sánchez. No es ninguno de los hermanos de Miguel."
    }
   },
   {
@@ -2616,6 +2766,10 @@
     "nombre": "Boletín Oficial del Estado",
     "url": "https://www.boe.es/datos/pdfs/BOE//1942/027/C00559-00574.pdf",
     "signatura": "núm. 27, p. 564"
+   },
+   "descartado": {
+    "persona": "carmen-garcia",
+    "motivo": "Vivía en Benejúzar (Alicante) y no está entre los hermanos de Carmen."
    }
   },
   {
@@ -2631,6 +2785,10 @@
     "nombre": "Boletín Oficial del Estado",
     "url": "https://www.boe.es/datos/pdfs/BOE//1945/135/A03962-03963.pdf",
     "signatura": "núm. 135, p. 3963"
+   },
+   "descartado": {
+    "persona": "carmen-garcia",
+    "motivo": "Vivía en Albacete y no está entre los hermanos de Carmen."
    }
   },
   {
@@ -2646,6 +2804,10 @@
    "fuente": {
     "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
     "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
+   },
+   "descartado": {
+    "persona": "eugenia",
+    "motivo": "Solo coincide el apellido Picazo. No hay nada que lo una a la familia."
    }
   },
   {
@@ -2661,6 +2823,10 @@
    "fuente": {
     "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
     "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
+   },
+   "descartado": {
+    "persona": "francisco",
+    "motivo": "Solo coinciden dos apellidos muy corrientes. No hay nada que lo una a la familia."
    }
   },
   {
@@ -2676,6 +2842,10 @@
    "fuente": {
     "nombre": "Mapas de Memoria, víctimas en Alcázar de San Juan",
     "url": "https://www.mapasdememoria.com/wp-content/uploads/2019/01/Alcazar-de-San-Juan-victimas.pdf"
+   },
+   "descartado": {
+    "persona": "francisco",
+    "motivo": "Su segundo apellido es Díaz. No es ninguno de los hermanos de Juan Francisco."
    }
   },
   {
@@ -2691,6 +2861,10 @@
    "fuente": {
     "nombre": "La Voz de Tomelloso, «Altercados y disputas (1)»",
     "url": "https://lavozdetomelloso.com/32008/altercados_disputas"
+   },
+   "descartado": {
+    "persona": "juan-jose",
+    "motivo": "Es de 1664 y solo coincide el apellido Izquierdo."
    }
   },
   {
@@ -2706,6 +2880,10 @@
    "fuente": {
     "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso XXV: Carretero»",
     "url": "https://lavozdetomelloso.com/56432/apellidos_tomelloso_xxv_carretero"
+   },
+   "descartado": {
+    "persona": "juan-jose",
+    "motivo": "Es de 1771 y solo coincide el apellido Izquierdo."
    }
   },
   {
@@ -2721,6 +2899,10 @@
    "fuente": {
     "nombre": "La Voz de Tomelloso, «Altercados y disputas (1)»",
     "url": "https://lavozdetomelloso.com/32008/altercados_disputas"
+   },
+   "descartado": {
+    "persona": "juan-jose",
+    "motivo": "Es de hacia 1774 y solo coinciden los apellidos."
    }
   },
   {
@@ -2736,6 +2918,10 @@
    "fuente": {
     "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
     "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
+   },
+   "descartado": {
+    "persona": "santiago",
+    "motivo": "Es de 1526 y solo coincide el apellido Ortiz."
    }
   },
   {
@@ -2751,6 +2937,10 @@
    "fuente": {
     "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (XII). Navarro»",
     "url": "https://lavozdetomelloso.com/45069/www.saboresdelquijote.es"
+   },
+   "descartado": {
+    "persona": "francisco",
+    "motivo": "Es de 1530 y solo coincide el apellido Navarro."
    }
   },
   {
@@ -3019,8 +3209,8 @@
    ],
    "imagen": "documentos/recortes/1933-tomas-noblejas-lucendo.jpg",
    "transcripcion": "318. Tomelloso. Tomás Noblejas Lucendo. 12 [julio]. Guardia municipal.",
-   "contexto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. La familia confirma que Miguel tenía un hermano llamado Tomás; falta que confirme que era guardia municipal.",
-   "certeza": "probable",
+   "contexto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. La familia confirma que Tomás, hermano de Miguel, era guardia municipal.",
+   "certeza": "confirmado",
    "fuente": {
     "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha",
     "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001177308&page=3",
@@ -3040,7 +3230,7 @@
    "imagen": "documentos/recortes/1939-tomas-noblejas-lucendo.jpg",
    "transcripcion": "Tomás Noblejas Lucendo, Ídem íd. [guardia municipal]. 25 enero 1930. 2.750. 9-10-20.",
    "contexto": "Sigue de guardia municipal en Tomelloso. Lo nombraron el 25 de enero de 1930 y cobra 2.750 pesetas.",
-   "certeza": "probable",
+   "certeza": "confirmado",
    "fuente": {
     "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha",
     "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001252889&page=7",
@@ -3201,6 +3391,48 @@
     "signatura": "núm. 185, p. 85"
    },
    "foco": "10% 55%"
+  },
+  {
+   "id": "1945-arbol-lucendo-carmona",
+   "tipo": "otro",
+   "titulo": "Árbol de Tomás Lucendo Carmona, de Argamasilla de Alba",
+   "fecha": "1945-01-02",
+   "lugar": "argamasilla",
+   "personas": [
+    "tomas-lucendo",
+    "benito-lucendo",
+    "paula-carmona",
+    "severiano-lucendo",
+    "paula-moya",
+    "tomas-carmona",
+    "anastasia-fides"
+   ],
+   "transcripcion": "Don Tomás Lucendo y Carmona. Bautizado Argamasilla en 17-10-1868. Testó en Madrid en 1-7-1914. Casan en San Lorenzo, de Madrid, en 14 agosto de 1895, libro 31, folio 301, con doña Hilaria Muñoz y Cantador.\n\nDon Benito Lucendo y Moya, natural de Argamasilla de Alba (se justifica con testamento del hijo). Doña Paula Carmona y Fides, natural de Argamasilla de Alba (se justifica con testamento del hijo). Matrimonio se justifica en testamento de su hijo.\n\nDon Severiano Lucendo, natural de Argamasilla. Doña Paula Moya, natural de Argamasilla. Don Tomás Carmona, natural de Argamasilla. Doña Anastasia Fides.\n\nDon Tomás Lucendo, Muñoz, Carmona y Cantador. Bautizado en Madrid, 11-XII-1912.\n\n«Destruidos por los rojos los Archivos de la Parroquia y del Ayuntamiento de Argamasilla, impide continuar la línea.»\n\n2 de enero de 1945. Julio de Yepes, Rey de Armas.",
+   "contexto": "Este árbol se hizo en 1945 para probar los orígenes de un nieto de Benito y Paula. Tomás lleva los mismos dos apellidos que la tatarabuela Luciana, que nació unos cinco años antes, y es de Argamasilla de Alba, el pueblo donde nació Miguel, hijo de ella. Podrían ser hermanos. Si lo son, los padres y los abuelos de Luciana son estos. Lo aclararía la partida de defunción de Luciana. El propio documento dice que los archivos de la parroquia y del Ayuntamiento de Argamasilla se perdieron en la guerra. El archivo vasco no deja publicar la imagen sin permiso: se ve en su web, en el enlace de la fuente.",
+   "certeza": "hipotesis",
+   "pariente": "luciana",
+   "fuente": {
+    "nombre": "Archivo Histórico de Euskadi, Instituto Genealógico Guipuzcoano (Dokuklik)",
+    "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/306/0052",
+    "signatura": "legajo 04, n.º 06, registro 3069887"
+   }
+  },
+  {
+   "id": "1943-andres-lucendo-carmona",
+   "tipo": "prensa",
+   "titulo": "Andrés Lucendo Carmona sale de prisión",
+   "fecha": "1943-08-12",
+   "personas": [],
+   "imagen": "documentos/recortes/1943-andres-lucendo-carmona.jpg",
+   "transcripcion": "De la Prisión Provincial de Ciudad Real: […] Andrés Lucendo Carmona […].",
+   "contexto": "Preso en la Prisión Provincial de Ciudad Real, sale en libertad condicional en agosto de 1943. Lleva los mismos dos apellidos que la tatarabuela Luciana, una combinación muy rara. La lista no dice de qué pueblo era ni qué edad tenía.",
+   "certeza": "hipotesis",
+   "foco": "50% 85%",
+   "fuente": {
+    "nombre": "Boletín Oficial del Estado",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1943/224/A07878-07882.pdf",
+    "signatura": "núm. 224, p. 7880"
+   }
   }
  ],
  "apellidos": [
@@ -3331,15 +3563,6 @@
    "persona": "santiago",
    "menciones": [
     {
-     "anio": 1740,
-     "titulo": "Diego García Castellanos, alcalde",
-     "texto": "Es uno de los dos alcaldes de Tomelloso que revisan los papeles de un nuevo regidor perpetuo.",
-     "fuente": {
-      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
-      "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
-     }
-    },
-    {
      "anio": 1902,
      "titulo": "Santiago García Ortiz, de Burguillos",
      "texto": "Aparece en una lista de reclamaciones pendientes en la Delegación de Hacienda de Toledo. Se llama igual que el bisabuelo, pero es de Burguillos: lo más probable es que sea otra persona.",
@@ -3459,15 +3682,6 @@
    "nombre": "Castellanos",
    "persona": "francisco",
    "menciones": [
-    {
-     "anio": 1740,
-     "titulo": "Diego García Castellanos, alcalde",
-     "texto": "Es uno de los dos alcaldes de Tomelloso que revisan los papeles de un nuevo regidor perpetuo.",
-     "fuente": {
-      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
-      "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
-     }
-    },
     {
      "anio": 1774,
      "dudoso": true,
@@ -3654,7 +3868,7 @@
     {
      "anio": 1933,
      "titulo": "Tomás Noblejas Lucendo, guardia municipal",
-     "texto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. La familia confirma que Miguel tenía un hermano llamado Tomás; falta que confirme que era guardia municipal.",
+     "texto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. La familia confirma que Tomás, hermano de Miguel, era guardia municipal.",
      "fuente": {
       "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 99, p. 3",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001177308&page=3",
@@ -3747,33 +3961,6 @@
      "documento": "lavoz-ortiz"
     },
     {
-     "anio": 1531,
-     "titulo": "Blas Ortiz, entre los fundadores",
-     "texto": "Es uno de los que piden que la iglesia de Tomelloso pueda administrar los sacramentos, para no depender de Socuéllamos. La fecha es aproximada.",
-     "fuente": {
-      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
-      "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
-     }
-    },
-    {
-     "anio": 1592,
-     "titulo": "García Ortiz, uno de los primeros alcaldes",
-     "texto": "Es testigo de cómo Socuéllamos toma posesión de la villa de Tomelloso el 14 de diciembre.",
-     "fuente": {
-      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
-      "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
-     }
-    },
-    {
-     "anio": 1604,
-     "titulo": "Catalina Ortiz, acusada de blasfemia",
-     "texto": "La Inquisición la acusa a ella, como ya había hecho con María Ortiz en 1582. Los expedientes las relacionan con Socuéllamos y Tomelloso.",
-     "fuente": {
-      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (VI). Ortiz»",
-      "url": "https://lavozdetomelloso.com/43014/apellidos_tomelloso_vi._ortiz_primera_parte"
-     }
-    },
-    {
      "anio": 1902,
      "titulo": "Santiago García Ortiz, de Burguillos",
      "texto": "Aparece en una lista de reclamaciones pendientes en la Delegación de Hacienda de Toledo. Se llama igual que el bisabuelo, pero es de Burguillos: lo más probable es que sea otra persona.",
@@ -3845,15 +4032,6 @@
      "documento": "lavoz-navarro"
     },
     {
-     "anio": 1771,
-     "titulo": "Testigos en la causa de Josefa Izquierdo",
-     "texto": "Francisco Navarro y su mujer, Ramona López, declaran ante el Santo Oficio por las «sanaciones increíbles» que hacía Josefa Izquierdo.",
-     "fuente": {
-      "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (XII). Navarro»",
-      "url": "https://lavozdetomelloso.com/45069/www.saboresdelquijote.es"
-     }
-    },
-    {
      "anio": 1937,
      "titulo": "Eustaquio Castellanos Navarro, carabinero",
      "texto": "Entra en el cuerpo de Carabineros de la República en plena guerra. Se llama igual que un hermano de Juan Francisco y lleva los dos apellidos. La lista no dice de qué pueblo era: falta comprobarlo.",
@@ -3919,7 +4097,7 @@
   {
    "nombre": "Lucendo",
    "persona": "luciana",
-   "origen": "De origen incierto y muy poco frecuente: aparece sobre todo en Madrid y en la provincia de Ciudad Real. Al ser tan raro, es una buena pista para buscar. En esta familia apunta a Argamasilla de Alba: allí nació el bisabuelo Miguel, y en 1916 había un Pedro Lucendo en su ayuntamiento.",
+   "origen": "De origen incierto y muy poco frecuente: aparece sobre todo en Madrid y en la provincia de Ciudad Real. Al ser tan raro, es una buena pista para buscar. En esta familia apunta a Argamasilla de Alba: allí nació el bisabuelo Miguel, y allí bautizaron en 1868 a un Tomás Lucendo Carmona.",
    "fuente": {
     "nombre": "Instituto de Historia Familiar, «Lucendo»",
     "url": "https://www.heraldicafamiliar.com/lucendo/"
@@ -3959,7 +4137,7 @@
     {
      "anio": 1933,
      "titulo": "Tomás Noblejas Lucendo, guardia municipal",
-     "texto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. La familia confirma que Miguel tenía un hermano llamado Tomás; falta que confirme que era guardia municipal.",
+     "texto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. La familia confirma que Tomás, hermano de Miguel, era guardia municipal.",
      "fuente": {
       "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 99, p. 3",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001177308&page=3",
@@ -3979,6 +4157,16 @@
      "documento": "1939-tomas-noblejas-lucendo"
     },
     {
+     "anio": 1943,
+     "titulo": "Andrés Lucendo Carmona sale de prisión",
+     "texto": "Preso en la Prisión Provincial de Ciudad Real, sale en libertad condicional en agosto de 1943. Lleva los mismos dos apellidos que la tatarabuela Luciana, una combinación muy rara. La lista no dice de qué pueblo era ni qué edad tenía.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 224, p. 7880",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1943/224/A07878-07882.pdf"
+     },
+     "documento": "1943-andres-lucendo-carmona"
+    },
+    {
      "anio": 1944,
      "titulo": "Tomás Noblejas Lucendo, expulsado de Falange",
      "texto": "El boletín publica su expulsión como afiliado de la Jefatura Local de Tomelloso, sin decir el motivo.",
@@ -3990,6 +4178,16 @@
      "documento": "1944-tomas-noblejas-lucendo"
     },
     {
+     "anio": 1945,
+     "titulo": "Árbol de Tomás Lucendo Carmona, de Argamasilla de Alba",
+     "texto": "Este árbol se hizo en 1945 para probar los orígenes de un nieto de Benito y Paula. Tomás lleva los mismos dos apellidos que la tatarabuela Luciana, que nació unos cinco años antes, y es de Argamasilla de Alba, el pueblo donde nació Miguel, hijo de ella. Podrían ser hermanos. Si lo son, los padres y los abuelos de Luciana son estos. Lo aclararía la partida de defunción de Luciana. El propio documento dice que los archivos de la parroquia y del Ayuntamiento de Argamasilla se perdieron en la guerra. El archivo vasco no deja publicar la imagen sin permiso: se ve en su web, en el enlace de la fuente.",
+     "fuente": {
+      "nombre": "Archivo Histórico de Euskadi, Instituto Genealógico Guipuzcoano (Dokuklik), legajo 04, n.º 06, registro 3069887",
+      "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/306/0052"
+     },
+     "documento": "1945-arbol-lucendo-carmona"
+    },
+    {
      "anio": 1995,
      "titulo": "Isabel Noblejas Lucendo, 95 años",
      "texto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. La familia confirma que Miguel tenía una hermana llamada Isabel. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
@@ -3999,6 +4197,32 @@
       "signatura": "núm. 55, 6-19 de enero de 1995, p. 2"
      },
      "documento": "1994-isabel-noblejas-lucendo"
+    }
+   ]
+  },
+  {
+   "nombre": "Carmona",
+   "persona": "luciana",
+   "menciones": [
+    {
+     "anio": 1943,
+     "titulo": "Andrés Lucendo Carmona sale de prisión",
+     "texto": "Preso en la Prisión Provincial de Ciudad Real, sale en libertad condicional en agosto de 1943. Lleva los mismos dos apellidos que la tatarabuela Luciana, una combinación muy rara. La lista no dice de qué pueblo era ni qué edad tenía.",
+     "fuente": {
+      "nombre": "Boletín Oficial del Estado, núm. 224, p. 7880",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1943/224/A07878-07882.pdf"
+     },
+     "documento": "1943-andres-lucendo-carmona"
+    },
+    {
+     "anio": 1945,
+     "titulo": "Árbol de Tomás Lucendo Carmona, de Argamasilla de Alba",
+     "texto": "Este árbol se hizo en 1945 para probar los orígenes de un nieto de Benito y Paula. Tomás lleva los mismos dos apellidos que la tatarabuela Luciana, que nació unos cinco años antes, y es de Argamasilla de Alba, el pueblo donde nació Miguel, hijo de ella. Podrían ser hermanos. Si lo son, los padres y los abuelos de Luciana son estos. Lo aclararía la partida de defunción de Luciana. El propio documento dice que los archivos de la parroquia y del Ayuntamiento de Argamasilla se perdieron en la guerra. El archivo vasco no deja publicar la imagen sin permiso: se ve en su web, en el enlace de la fuente.",
+     "fuente": {
+      "nombre": "Archivo Histórico de Euskadi, Instituto Genealógico Guipuzcoano (Dokuklik), legajo 04, n.º 06, registro 3069887",
+      "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/306/0052"
+     },
+     "documento": "1945-arbol-lucendo-carmona"
     }
    ]
   },
@@ -4110,10 +4334,6 @@
    "texto": "Miguel Noblejas y sus hermanos eran diez. Además de Antonio, Tomás, Isabel y Antonia, ¿cómo se llamaban los otros cinco? ¿Con quién se casaron y qué hijos tuvieron?"
   },
   {
-   "persona": "tomas-noblejas",
-   "texto": "¿Tomás Noblejas, el hermano de Miguel, fue guardia municipal de Tomelloso?"
-  },
-  {
    "persona": "francisco",
    "texto": "¿Cómo se llamaban los padres de Juan Francisco Castellanos Navarro y de sus siete hermanos?"
   },
@@ -4130,12 +4350,12 @@
    "texto": "¿Vive alguno de los hermanos de Juan Francisco? ¿Dónde están enterrados los demás?"
   },
   {
-   "persona": "francisco",
-   "texto": "¿Juan Francisco tuvo un molino o vivió en Murcia?"
-  },
-  {
    "persona": "francisco-noblejas",
    "texto": "¿En qué cementerio están Francisco Noblejas Serrano y Luciana Lucendo Carmona? ¿De qué pueblo eran?"
+  },
+  {
+   "persona": "luciana",
+   "texto": "¿Los padres de Luciana Lucendo Carmona se llamaban Benito y Paula? ¿Tenía un hermano Tomás que se fue a Madrid, o uno Andrés que estuvo preso?"
   },
   {
    "persona": "josefa",
@@ -4148,6 +4368,10 @@
   {
    "persona": "luis",
    "texto": "¿Cuándo se fue a Francia Luis Algaba, el padre de Josefa? ¿A qué pueblo? ¿Volvió o murió allí?"
+  },
+  {
+   "persona": "luis",
+   "texto": "¿Luis Algaba tenía un hermano Quintín, panadero en Tomelloso, que murió fusilado en 1939?"
   },
   {
    "persona": "miguel",

@@ -17,7 +17,7 @@ export function dudas(caja, { ir }) {
     ${grupo('Probables', 'Coinciden varios datos. Falta ver la partida.', pr.filter(p => !lejos(p)), true)}
     ${grupo('Probables, más atrás', 'Antepasados de Emiliana en Barrax, según FamilySearch.', pr.filter(lejos), false)}
     ${grupo('Confirmadas, con algo por averiguar', 'Son de la familia. Falta algún dato.', de('confirmado').filter(p => p.pendientes?.length || !nace(p)), false)}
-    ${DESCARTADOS.length ? `<h2>Recortes descartados</h2><details><summary>No son de la familia <small>${DESCARTADOS.length}</small></summary><p>Se llamaban igual, pero los datos no cuadran. Ya no salen en las fichas.</p><ul>${DESCARTADOS.map(d => `<li style="--c:${rama(d.descartado.persona)}"><button data-d="${d.id}"><strong>${esc(d.titulo)}</strong> <small>${parseInt(d.fecha)}</small></button><p>${esc(d.descartado.motivo)}</p></li>`).join('')}</ul></details>` : ''}</div>`;
+    ${DESCARTADOS.length ? `<h2>Recortes descartados</h2><details><summary>No son de la familia <small>${DESCARTADOS.length}</small></summary><p>Solo coincidía un apellido, o los datos no cuadraban. Ya no salen en el resto de la web.</p><ul>${DESCARTADOS.map(d => `<li style="--c:${rama(d.descartado.persona)}"><button data-d="${d.id}"><strong>${esc(d.titulo)}</strong> <small>${String(d.fecha).match(/\d{4}/)}</small></button><p>${esc(d.descartado.motivo)}</p></li>`).join('')}</ul></details>` : ''}</div>`;
   caja.firstElementChild.addEventListener('click', async e => {
     const d = e.target.closest('[data-d]'); if (d) return ir({ doc: d.dataset.d });
     const b = e.target.closest('[data-p]'); if (b) return ir({ persona: b.dataset.p });

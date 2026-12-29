@@ -123,7 +123,7 @@ export function parentesco(id) {
     if (!b) return g(ASC[a] ?? `antepasado|antepasada`) + (ASC[a] ? '' : ` de hace ${a} generaciones`);
     if (!a) return g(DESC[b] ?? `descendiente de ${b}.ª generación`);
     if (a === 1 && b === 1) { const r = P.get(D.meta.raiz); return g(r.padre === p.padre && r.madre === p.madre ? 'hermano|hermana' : 'medio hermano|media hermana'); }
-    if (b === 1) return g(['tío|tía', 'tío abuelo|tía abuela', 'tío bisabuelo|tía bisabuela'][a - 2] ?? 'pariente colateral');
+    if (b === 1) return g(['tío|tía', 'tío abuelo|tía abuela', 'tío bisabuelo|tía bisabuela', 'tío tatarabuelo|tía tatarabuela'][a - 2] ?? 'pariente colateral');
     if (a === 1) return g(['sobrino|sobrina', 'sobrino nieto|sobrina nieta'][b - 2] ?? 'pariente colateral');
     if (a === b) return g(['primo hermano|prima hermana', 'primo segundo|prima segunda', 'primo tercero|prima tercera'][a - 2] ?? 'pariente colateral');
     // Hijos de los hermanos de un antepasado: se dice de quién son primos.
