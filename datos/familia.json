@@ -459,10 +459,9 @@
     "lugar": "tomelloso",
     "documento": "familysearch-miguel-noblejas"
    },
-   "biografia": "La familia confirma que nació en Argamasilla de Alba y que murió en 1987. Por la edad de su madre, tuvo que nacer antes de 1915.",
+   "biografia": "La familia confirma que nació en Argamasilla de Alba y que murió en 1987. Por la edad de su madre, tuvo que nacer antes de 1915. Fueron diez hermanos.",
    "pendientes": [
-    "Pedir su partida de defunción en Tomelloso, 1987: suele decir la fecha de nacimiento y los padres.",
-    "Preguntar si tenía dos hermanos llamados Tomás, guardia municipal de Tomelloso, e Isabel, que murió en diciembre de 1994 con 95 años."
+    "Pedir su partida de defunción en Tomelloso, 1987: suele decir la fecha de nacimiento y los padres."
    ],
    "familysearch": "PDRT-D3L"
   },
@@ -763,7 +762,8 @@
    "defuncion": {
     "fecha": "1922-04-23",
     "documento": "2026-fechas-cementerios"
-   }
+   },
+   "biografia": "Él y Luciana tuvieron diez hijos, según cuenta la familia. Se conocen cinco: Miguel, Antonio, Tomás, Isabel y Antonia."
   },
   {
    "id": "luciana",
@@ -783,7 +783,8 @@
    "defuncion": {
     "fecha": "1944-11-11",
     "documento": "2026-fechas-cementerios"
-   }
+   },
+   "biografia": "Ella y Francisco tuvieron diez hijos, según cuenta la familia. Se conocen cinco."
   },
   {
    "id": "eusebia",
@@ -1763,11 +1764,11 @@
    "nacimiento": {},
    "padre": "francisco-noblejas",
    "madre": "luciana",
-   "certeza": "hipotesis",
+   "certeza": "confirmado",
    "oficio": "guardia municipal",
-   "biografia": "Fue guardia municipal de Tomelloso desde el 25 de enero de 1930. Se le pone como hermano de Miguel porque coinciden los dos apellidos, muy poco frecuentes, y el pueblo.",
+   "biografia": "Hermano de Miguel, confirmado por la familia. Un Tomás Noblejas Lucendo fue guardia municipal de Tomelloso desde el 25 de enero de 1930: los dos apellidos son muy poco frecuentes, así que lo más probable es que sea él.",
    "pendientes": [
-    "Confirmar con la familia que era hermano de Miguel."
+    "Preguntar si fue guardia municipal."
    ]
   },
   {
@@ -1781,13 +1782,13 @@
    },
    "padre": "francisco-noblejas",
    "madre": "luciana",
-   "certeza": "probable",
+   "certeza": "confirmado",
    "defuncion": {
     "fecha": "1994-12-19",
     "lugar": "tomelloso",
     "documento": "1994-isabel-noblejas-lucendo"
    },
-   "biografia": "Murió con 95 años. Se la pone como hermana de Miguel porque coinciden los dos apellidos, muy poco frecuentes, y el pueblo. Las fechas también cuadran: nació un año después que Antonia.",
+   "biografia": "Hermana de Miguel, confirmada por la familia. La fecha sale de un periódico de Tomelloso: murió con 95 años.",
    "pendientes": [
     "Pedir su partida de defunción en Tomelloso, 19 de diciembre de 1994: suele decir los padres y el pueblo donde nació."
    ]
@@ -2032,6 +2033,20 @@
    "madre": "madre-navarro",
    "certeza": "confirmado",
    "vivo": true
+  },
+  {
+   "id": "antonio-noblejas",
+   "nombre": "Antonio",
+   "apellidos": "Noblejas Lucendo",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": "francisco-noblejas",
+   "madre": "luciana",
+   "certeza": "confirmado",
+   "biografia": "Hermano de Miguel, según cuenta la familia.",
+   "pendientes": [
+    "Averiguar cuándo nació y murió, y si tuvo hijos."
+   ]
   }
  ],
  "uniones": [
@@ -3004,9 +3019,8 @@
    ],
    "imagen": "documentos/recortes/1933-tomas-noblejas-lucendo.jpg",
    "transcripcion": "318. Tomelloso. Tomás Noblejas Lucendo. 12 [julio]. Guardia municipal.",
-   "contexto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. Lleva los mismos dos apellidos que Miguel y vive en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
-   "certeza": "hipotesis",
-   "pariente": "miguel",
+   "contexto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. La familia confirma que Miguel tenía un hermano llamado Tomás; falta que confirme que era guardia municipal.",
+   "certeza": "probable",
    "fuente": {
     "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha",
     "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001177308&page=3",
@@ -3026,8 +3040,7 @@
    "imagen": "documentos/recortes/1939-tomas-noblejas-lucendo.jpg",
    "transcripcion": "Tomás Noblejas Lucendo, Ídem íd. [guardia municipal]. 25 enero 1930. 2.750. 9-10-20.",
    "contexto": "Sigue de guardia municipal en Tomelloso. Lo nombraron el 25 de enero de 1930 y cobra 2.750 pesetas.",
-   "certeza": "hipotesis",
-   "pariente": "miguel",
+   "certeza": "probable",
    "fuente": {
     "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha",
     "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001252889&page=7",
@@ -3047,8 +3060,7 @@
    "imagen": "documentos/recortes/1944-tomas-noblejas-lucendo.jpg",
    "transcripcion": "16. Expulsión del afiliado Tomás Noblejas Lucendo, de la Jefatura Local de Tomelloso.",
    "contexto": "El boletín publica su expulsión como afiliado de la Jefatura Local de Tomelloso, sin decir el motivo.",
-   "certeza": "hipotesis",
-   "pariente": "miguel",
+   "certeza": "probable",
    "fuente": {
     "nombre": "Boletín del Movimiento de Falange Española Tradicionalista y de las J.O.N.S., en la Biblioteca Virtual de Prensa Histórica",
     "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=8279359&posicion=13&presentacion=pagina",
@@ -3066,9 +3078,8 @@
    ],
    "imagen": "documentos/recortes/1994-isabel-noblejas-lucendo.jpg",
    "transcripcion": "El 19 de diciembre, Isabel Noblejas Lucendo de 95 años.",
-   "contexto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Por edad encaja: nació un año después que Antonia, la hermana de Miguel que la familia sí conoce. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
-   "certeza": "hipotesis",
-   "pariente": "miguel",
+   "contexto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. La familia confirma que Miguel tenía una hermana llamada Isabel. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
+   "certeza": "probable",
    "fuente": {
     "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha",
     "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001821285&page=2",
@@ -3643,7 +3654,7 @@
     {
      "anio": 1933,
      "titulo": "Tomás Noblejas Lucendo, guardia municipal",
-     "texto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. Lleva los mismos dos apellidos que Miguel y vive en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
+     "texto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. La familia confirma que Miguel tenía un hermano llamado Tomás; falta que confirme que era guardia municipal.",
      "fuente": {
       "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 99, p. 3",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001177308&page=3",
@@ -3696,7 +3707,7 @@
     {
      "anio": 1995,
      "titulo": "Isabel Noblejas Lucendo, 95 años",
-     "texto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Por edad encaja: nació un año después que Antonia, la hermana de Miguel que la familia sí conoce. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
+     "texto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. La familia confirma que Miguel tenía una hermana llamada Isabel. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
      "fuente": {
       "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha, núm. 55, 6-19 de enero de 1995, p. 2",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001821285&page=2",
@@ -3948,7 +3959,7 @@
     {
      "anio": 1933,
      "titulo": "Tomás Noblejas Lucendo, guardia municipal",
-     "texto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. Lleva los mismos dos apellidos que Miguel y vive en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
+     "texto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. La familia confirma que Miguel tenía un hermano llamado Tomás; falta que confirme que era guardia municipal.",
      "fuente": {
       "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 99, p. 3",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001177308&page=3",
@@ -3981,7 +3992,7 @@
     {
      "anio": 1995,
      "titulo": "Isabel Noblejas Lucendo, 95 años",
-     "texto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Por edad encaja: nació un año después que Antonia, la hermana de Miguel que la familia sí conoce. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
+     "texto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. La familia confirma que Miguel tenía una hermana llamada Isabel. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
      "fuente": {
       "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha, núm. 55, 6-19 de enero de 1995, p. 2",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001821285&page=2",
@@ -4095,6 +4106,14 @@
  ],
  "preguntas": [
   {
+   "persona": "francisco-noblejas",
+   "texto": "Miguel Noblejas y sus hermanos eran diez. Además de Antonio, Tomás, Isabel y Antonia, ¿cómo se llamaban los otros cinco? ¿Con quién se casaron y qué hijos tuvieron?"
+  },
+  {
+   "persona": "tomas-noblejas",
+   "texto": "¿Tomás Noblejas, el hermano de Miguel, fue guardia municipal de Tomelloso?"
+  },
+  {
    "persona": "francisco",
    "texto": "¿Cómo se llamaban los padres de Juan Francisco Castellanos Navarro y de sus siete hermanos?"
   },
@@ -4129,10 +4148,6 @@
   {
    "persona": "luis",
    "texto": "¿Cuándo se fue a Francia Luis Algaba, el padre de Josefa? ¿A qué pueblo? ¿Volvió o murió allí?"
-  },
-  {
-   "persona": "miguel",
-   "texto": "Además de Antonia, ¿Miguel Noblejas Lucendo tenía dos hermanos, Tomás, guardia municipal, e Isabel, que murió en 1994 con 95 años?"
   },
   {
    "persona": "miguel",

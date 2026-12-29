@@ -126,7 +126,9 @@ export function parentesco(id) {
     if (b === 1) return g(['tío|tía', 'tío abuelo|tía abuela', 'tío bisabuelo|tía bisabuela'][a - 2] ?? 'pariente colateral');
     if (a === 1) return g(['sobrino|sobrina', 'sobrino nieto|sobrina nieta'][b - 2] ?? 'pariente colateral');
     if (a === b) return g(['primo hermano|prima hermana', 'primo segundo|prima segunda', 'primo tercero|prima tercera'][a - 2] ?? 'pariente colateral');
-    return `pariente de ${a + b}.º grado`;
+    // Hijos de los hermanos de un antepasado: se dice de quién son primos.
+    const x = b === 2 && [...suyos].find(([k, [h]]) => h === 2 && deRaiz.get(k)?.[0] === a), y = x && [...deRaiz].find(([, [h, i]]) => h === a - 2 && i === deRaiz.get(x[0])[1] >> 2);
+    return y ? `${g('primo hermano|prima hermana')} de ${P.get(y[0]).nombre}` : `pariente de ${a + b}.º grado`;
   }
   const q = parejas(id).find(x => ascendientes(x.id).size && [...ascendientes(x.id).keys()].some(y => deRaiz.has(y)));
   return q ? `pareja de ${q.nombre}` : 'familiar';
