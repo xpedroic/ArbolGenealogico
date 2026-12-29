@@ -378,13 +378,36 @@
    "nombre": "Miguel",
    "apellidos": "Noblejas Lucendo",
    "sexo": "H",
-   "nacimiento": {},
+   "nacimiento": {
+    "lugar": "argamasilla",
+    "certeza": "probable"
+   },
    "padre": "francisco-noblejas",
    "madre": "luciana",
    "certeza": "confirmado",
+   "defuncion": {
+    "fecha": "1987",
+    "lugar": "tomelloso"
+   },
+   "biografia": "El pueblo donde nació y el año de su muerte salen de FamilySearch, en una ficha sin documentos: son probables. Encaja porque su hija Emilia se apellidaba Noblejas Lozano, y la familia recuerda a Emilia.",
    "pendientes": [
-    "Averiguar si su familia venía de Manzanares."
+    "Pedir su partida de defunción en Tomelloso, 1987: suele decir la fecha y el lugar de nacimiento y los padres.",
+    "Confirmar que nació en Argamasilla de Alba."
    ]
+  },
+  {
+   "id": "emilia-hija",
+   "nombre": "Emilia",
+   "apellidos": "Noblejas Lozano",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": "miguel",
+   "madre": "emilia",
+   "certeza": "confirmado",
+   "defuncion": {
+    "fecha": "2018"
+   },
+   "biografia": "La familia la recuerda como hermana de la abuela Carmen. El año de su muerte sale de FamilySearch y es probable."
   },
   {
    "id": "emilia",
@@ -1162,6 +1185,25 @@
     "url": "https://www.familysearch.org/tree/person/details/KGLN-RXC",
     "signatura": "KGLN-RXC"
    }
+  },
+  {
+   "id": "familysearch-miguel-noblejas",
+   "tipo": "otro",
+   "titulo": "Miguel Noblejas Lucendo en FamilySearch",
+   "fecha": "1987",
+   "lugar": "tomelloso",
+   "personas": [
+    "miguel",
+    "emilia-hija"
+   ],
+   "certeza": "probable",
+   "transcripcion": "Miguel Noblejas Lucendo, PDRT-D3L. Nacimiento: Argamasilla de Alba, Ciudad Real. Defunción: 1987, Tomelloso, Ciudad Real. Hijos: Emilia Noblejas Lozano (–2018), PDRT-8FR.",
+   "contexto": "Es una ficha hecha por un usuario, sin ninguna fuente, y por error pone que Miguel era mujer. Coinciden los dos apellidos, el pueblo y la hija.",
+   "fuente": {
+    "nombre": "FamilySearch, ficha de Miguel Noblejas Lucendo",
+    "url": "https://www.familysearch.org/es/tree/person/details/PDRT-D3L",
+    "signatura": "PDRT-D3L"
+   }
   }
  ],
  "apellidos": [
@@ -1707,7 +1749,7 @@
   {
    "nombre": "Lucendo",
    "persona": "luciana",
-   "origen": "De origen incierto y muy poco frecuente: aparece sobre todo en Madrid y en la provincia de Ciudad Real. Al ser tan raro, es una buena pista para buscar.",
+   "origen": "De origen incierto y muy poco frecuente: aparece sobre todo en Madrid y en la provincia de Ciudad Real. Al ser tan raro, es una buena pista para buscar. En esta familia apunta a Argamasilla de Alba: allí pudo nacer el bisabuelo Miguel, y en 1916 había un Pedro Lucendo en su ayuntamiento.",
    "fuente": {
     "nombre": "Instituto de Historia Familiar, «Lucendo»",
     "url": "https://www.heraldicafamiliar.com/lucendo/"

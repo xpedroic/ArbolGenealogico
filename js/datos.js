@@ -34,7 +34,7 @@ export function fecha(f) {
 }
 const corto = f => f ? (/^[~<>]/.test(f) ? 'h. ' : '') + anio(f) : '?';
 export const vida = p => p.vivo ? (p.nacimiento?.fecha ? `años ${anio(p.nacimiento.fecha)}` : '') :
-  !p.nacimiento?.fecha && !p.defuncion?.fecha ? 'sin fechas' : `${p.nacimiento?.certeza ? `¿${anio(p.nacimiento.fecha)}?` : corto(p.nacimiento?.fecha)} – ${corto(p.defuncion?.fecha)}`;
+  !p.nacimiento?.fecha && !p.defuncion?.fecha ? 'sin fechas' : `${p.nacimiento?.certeza && p.nacimiento.fecha ? `¿${anio(p.nacimiento.fecha)}?` : corto(p.nacimiento?.fecha)} – ${corto(p.defuncion?.fecha)}`;
 
 export const nace = p => anio(p.nacimiento?.fecha);
 export const muere = p => anio(p.defuncion?.fecha);
