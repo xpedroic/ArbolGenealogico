@@ -60,6 +60,30 @@ export function parejas(id) {
 export const union = (a, b) => D.uniones.find(u => (u.a === a && u.b === b) || (u.a === b && u.b === a));
 export const documentosDe = id => D.documentos.filter(d => d.personas.includes(id));
 
+// Rastros de apellidos: cada mención aparece una vez, con todos los apellidos a los que pertenece.
+const RASTROS = new Map();
+for (const a of D.apellidos ?? []) for (const m of a.menciones) {
+  const k = m.documento ?? m.titulo;
+  if (!RASTROS.has(k)) RASTROS.set(k, { ...m, apellidos: [], personas: [] });
+  RASTROS.get(k).apellidos.push(a.nombre); RASTROS.get(k).personas.push(a.persona);
+}
+const suyos = (p, r) => r.apellidos.filter(a => p.apellidos.split(' ').includes(a)).length;
+/** Menciones de gente que comparte los dos apellidos («dos») o solo uno («uno») con una persona fallecida. */
+export function rastrosDe(p) {
+  const r = { dos: [], uno: [] };
+  if (!p.vivo) for (const x of RASTROS.values()) {
+    const d = DOC.get(x.documento), n = suyos(p, x);
+    if (n && !(d && (d.posible === p.id || d.pariente === p.id || d.personas.includes(p.id)))) r[n > 1 ? 'dos' : 'uno'].push(x);
+  }
+  return r;
+}
+/** Personas del árbol con las que puede tener que ver un recorte sin confirmar. */
+export function relacionadas(d) {
+  const x = RASTROS.get(d.id), s = new Set([d.posible, d.pariente].filter(Boolean));
+  if (x) { for (const p of D.personas) if (!p.vivo && suyos(p, x) > 1) s.add(p.id); if (!s.size) for (const i of x.personas) s.add(i); }
+  return [...s].filter(i => !d.personas.includes(i)).map(i => P.get(i));
+}
+
 /** Mapa de ascendientes: id → [distancia, posición en su generación]. Incluye a la propia persona. */
 export function ascendientes(id) {
   const m = new Map(), cola = [[id, 0, 0]];

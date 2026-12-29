@@ -35,6 +35,7 @@ for (const p of D.personas) {
     const a = +P.get(p[k])?.nacimiento?.fecha?.match(/\d{4}/)?.[0];
     if (a && n && !P.get(p[k]).vivo && (n - a < 12 || n - a > 75)) e(`${p.id}: diferencia de edad improbable con ${p[k]}`);
   }
+  for (const k of ['nacimiento', 'defuncion']) if (p[k]?.documento && !docs.has(p[k].documento)) e(`${p.id}: documento de ${k} no existe`);
   // Privacidad: de las personas vivas solo se publica el nombre de pila y el parentesco.
   if (p.vivo) {
     if (p.defuncion) e(`${p.id}: está marcada como viva y tiene defunción`);
@@ -54,6 +55,7 @@ for (const p of D.personas) { // ciclos
 for (const u of D.uniones) {
   for (const x of [u.a, u.b]) if (!P.has(x)) e(`Unión: «${x}» no existe`);
   if (u.fecha && (P.get(u.a)?.vivo || P.get(u.b)?.vivo)) e(`Unión ${u.a}–${u.b}: no se publica la fecha de boda de personas vivas`);
+  if (u.documento && !docs.has(u.documento)) e(`Unión ${u.a}–${u.b}: documento no existe`);
   fecha(u.fecha, 'Unión'); lugar(u.lugar, 'Unión');
 }
 for (const d of D.documentos) {

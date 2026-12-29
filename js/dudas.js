@@ -1,10 +1,11 @@
 // Todo lo que falta por confirmar, para repasarlo con la familia.
-import { D, P, CERTEZA, esc, nombre, vida, rama, parentesco, generacion } from './datos.js';
+import { D, P, CERTEZA, esc, nombre, vida, rama, nace, parentesco, generacion, documentosDe, rastrosDe } from './datos.js';
 
 export function dudas(caja, { ir }) {
   const muertos = D.personas.filter(p => !p.vivo), de = c => muertos.filter(p => p.certeza === c), preguntas = D.preguntas ?? [];
   const lejos = p => (generacion(p.id) ?? 0) > 5;
-  const fila = p => `<li style="--c:${rama(p.id)}"><button data-p="${p.id}"><strong>${esc(nombre(p))}</strong> <small>${esc(`${parentesco(p.id)}, ${vida(p)}`)}</small></button>${p.pendientes?.length ? `<p>${p.pendientes.map(esc).join('<br>')}</p>` : ''}</li>`;
+  const papeles = p => { const n = documentosDe(p.id).length, r = rastrosDe(p), k = r.dos.length + D.documentos.filter(d => d.posible === p.id || d.pariente === p.id).length; return [n ? `${n} ${n === 1 ? 'documento' : 'documentos'}` : 'sin documentos', k && `${k} ${k === 1 ? 'pista' : 'pistas'} por confirmar`].filter(Boolean).join(', '); };
+  const fila = p => `<li style="--c:${rama(p.id)}"><button data-p="${p.id}"><strong>${esc(nombre(p))}</strong> <small>${esc(`${parentesco(p.id)}, ${vida(p)}`)}</small></button><small class="papeles">${papeles(p)}</small>${p.pendientes?.length ? `<p>${p.pendientes.map(esc).join('<br>')}</p>` : ''}</li>`;
   const grupo = (t, x, v, abierto) => v.length ? `<details ${abierto ? 'open' : ''}><summary>${t} <small>${v.length}</small></summary><p>${x}</p><ul>${v.map(fila).join('')}</ul></details>` : '';
   const pr = de('probable').sort((a, b) => (generacion(a.id) ?? 4) - (generacion(b.id) ?? 4));
   caja.innerHTML = `<div class="dudas"><h1>Por confirmar</h1>
@@ -15,7 +16,7 @@ export function dudas(caja, { ir }) {
     ${grupo('Hipótesis', 'Encajan, pero falta algo que los una a la familia.', de('hipotesis'), true)}
     ${grupo('Probables', 'Coinciden varios datos. Falta ver la partida.', pr.filter(p => !lejos(p)), true)}
     ${grupo('Probables, más atrás', 'Antepasados de Emiliana en Barrax, según FamilySearch.', pr.filter(lejos), false)}
-    ${grupo('Confirmadas, con algo por averiguar', 'Son de la familia. Falta algún dato.', de('confirmado').filter(p => p.pendientes?.length), false)}</div>`;
+    ${grupo('Confirmadas, con algo por averiguar', 'Son de la familia. Falta algún dato.', de('confirmado').filter(p => p.pendientes?.length || !nace(p)), false)}</div>`;
   caja.firstElementChild.addEventListener('click', async e => {
     const b = e.target.closest('[data-p]'); if (b) return ir({ persona: b.dataset.p });
     const c = e.target.closest('[data-copiar]'); if (!c) return;

@@ -9,6 +9,7 @@ Web estática en español, sin compilación. Los datos viven en `datos/familia.j
 - `nacimiento.certeza` (probable o hipotesis) solo se pone si la persona es segura pero la fecha no: se muestra «¿1884?».
 - `lugar` es una clave de `lugares`. `certeza`: confirmado, probable o hipotesis.
 - Documento: `id, tipo, titulo, fecha, lugar, personas[], imagen, transcripcion, fuente{nombre,url,signatura}, certeza, posible, pariente`. `pariente` (id de una persona fallecida) lo muestra en su ficha como posible pariente: mismos dos apellidos y mismo pueblo. `posible` (id de una persona fallecida) muestra el recorte en su ficha como coincidencia de nombre sin confirmar.
+- `nacimiento`, `defuncion` y `uniones[]` llevan `documento` (id) con el papel del que sale el dato. Los recortes de `apellidos` se enlazan solos a la ficha de cada fallecido que comparte uno o los dos apellidos (`rastrosDe`), y al revés en el visor (`relacionadas`).
 - `apellidos`: rastros de gente con el mismo apellido, `{nombre, persona, lugar, origen, fuente, menciones[{anio,titulo,texto,fuente,documento}]}`. Nunca se presentan como antepasados.
 - La vista Tiempo y el control de año aparecen solos cuando se sabe cuándo nació el 60 % de los fallecidos hasta los bisabuelos (`hayTiempo`).
 - `familysearch` (en persona): código de su ficha, se enlaza solo. `preguntas[{persona,texto}]`: lo que hay que preguntar a la familia. La vista Dudas junta las preguntas y todo lo que no está `confirmado`; al confirmar algo, cambiar la `certeza` y quitar la pregunta.

@@ -1,5 +1,5 @@
 // Documentos: galería con filtro y visor ampliable.
-import { D, P, DOC, TIPOS, CERTEZA, esc, nombre, fecha, lugar, anio } from './datos.js';
+import { relacionadas, D, P, DOC, TIPOS, CERTEZA, esc, nombre, fecha, lugar, anio } from './datos.js';
 import { lienzo } from './lienzo.js';
 
 export const tarjeta = d => `<button class="doc" data-d="${d.id}">${d.imagen ? `<img src="${esc(d.imagen)}" alt="" loading="lazy">` : `<span class="sinimg">${esc((d.transcripcion || d.contexto || 'Sin imagen').slice(0, 90))}</span>`}<strong>${esc(d.titulo)}</strong><small>${esc([TIPOS[d.tipo], fecha(d.fecha)].filter(Boolean).join(', '))}</small></button>`;
@@ -25,6 +25,7 @@ export function visor(dlg, id, ir) {
     ${d.transcripcion ? `<h3>Transcripción</h3><blockquote>${esc(d.transcripcion)}</blockquote>` : ''}
     ${d.contexto ? `<h3>Contexto</h3><p>${esc(d.contexto)}</p>` : ''}
     ${!d.personas.length ? '' : `<h3>Personas</h3><ul class="gente">${d.personas.map(x => `<li><button data-p="${x}">${esc(nombre(P.get(x)))}</button></li>`).join('')}</ul>`}
+    ${(r => r.length ? `<h3>Puede tener que ver con</h3><ul class="gente">${r.map(p => `<li><button data-p="${p.id}">${esc(nombre(p))}</button></li>`).join('')}</ul>` : '')(d.certeza === 'hipotesis' ? relacionadas(d) : [])}
     <h3>Fuente</h3><p>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(d.fuente.nombre)}</a>` : esc(d.fuente.nombre)}${d.fuente.signatura ? `, ${esc(d.fuente.signatura)}` : ''}</p><p class="sello ${d.certeza}">${CERTEZA[d.certeza]}</p></div>`;
   if (!dlg.open) dlg.showModal();
   const im = dlg.querySelector('.lamina img');

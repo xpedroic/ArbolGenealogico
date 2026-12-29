@@ -321,7 +321,8 @@
    "sexo": "M",
    "nacimiento": {
     "fecha": "1884-05-03",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "1884-bautismo-emiliana"
    },
    "padre": "jose-culebras",
    "madre": "guillerma",
@@ -351,7 +352,8 @@
     "Preguntar si tenía una hermana llamada Isabel que vivía en la calle Joaquín Costa."
    ],
    "defuncion": {
-    "lugar": "tomelloso"
+    "lugar": "tomelloso",
+    "documento": "familysearch-garcia-pertusa"
    },
    "familysearch": "G7G4-9N7"
   },
@@ -365,7 +367,8 @@
    "madre": null,
    "certeza": "confirmado",
    "defuncion": {
-    "lugar": "tomelloso"
+    "lugar": "tomelloso",
+    "documento": "familysearch-garcia-pertusa"
    },
    "familysearch": "G7GW-51Z"
   },
@@ -399,14 +402,16 @@
    "sexo": "H",
    "nacimiento": {
     "lugar": "argamasilla",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-miguel-noblejas"
    },
    "padre": "francisco-noblejas",
    "madre": "luciana",
    "certeza": "confirmado",
    "defuncion": {
     "fecha": "1987",
-    "lugar": "tomelloso"
+    "lugar": "tomelloso",
+    "documento": "familysearch-miguel-noblejas"
    },
    "biografia": "El pueblo donde nació y el año de su muerte salen de FamilySearch, en una ficha sin documentos: son probables. Encaja porque su hija Emilia se apellidaba Noblejas Lozano, y la familia recuerda a Emilia.",
    "pendientes": [
@@ -425,7 +430,8 @@
    "madre": "emilia",
    "certeza": "confirmado",
    "defuncion": {
-    "fecha": "2018"
+    "fecha": "2018",
+    "documento": "familysearch-miguel-noblejas"
    },
    "biografia": "La familia la recuerda como hermana de la abuela Carmen. El año de su muerte sale de FamilySearch y es probable.",
    "familysearch": "PDRT-8FR"
@@ -448,7 +454,8 @@
    "nacimiento": {
     "fecha": "~1821",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "francisco-culebras",
    "madre": "elvira-villanueva",
@@ -467,7 +474,8 @@
    "nacimiento": {
     "fecha": "1819-03-21",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "jose-escribano",
    "madre": "andrea-toledo",
@@ -492,14 +500,16 @@
    "nacimiento": {
     "fecha": "~1803",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "miguel-perez",
    "madre": "maria-josefa-cerro",
    "certeza": "confirmado",
    "defuncion": {
     "fecha": "1868-12",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables.",
    "pendientes": [
@@ -515,14 +525,16 @@
    "nacimiento": {
     "fecha": "1807-04-13",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "francisco-andres",
    "madre": "hipolita-sanchez",
    "certeza": "confirmado",
    "defuncion": {
     "fecha": "1868-11",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables.",
    "hechos": [
@@ -547,7 +559,8 @@
    "nacimiento": {
     "fecha": "~1845",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-culebras-perez"
    },
    "padre": "juan-culebras",
    "madre": "maria-escribano",
@@ -566,7 +579,8 @@
    "nacimiento": {
     "fecha": "1847-01-28",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "juan-perez",
    "madre": "francisca-andres",
@@ -594,7 +608,8 @@
    "nacimiento": {
     "fecha": "1874-02-18",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-hermanos-culebras"
    },
    "padre": "jose-culebras",
    "madre": "guillerma",
@@ -617,7 +632,8 @@
    "nacimiento": {
     "fecha": "1879-12-20",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-hermanos-culebras"
    },
    "padre": "jose-culebras",
    "madre": "guillerma",
@@ -639,7 +655,8 @@
    "sexo": "H",
    "nacimiento": {
     "fecha": "~1880",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "1920-culebras-perez-tomelloso"
    },
    "padre": "jose-culebras",
    "madre": "guillerma",
@@ -652,13 +669,15 @@
    "apellidos": "Culebras Pérez",
    "sexo": "H",
    "nacimiento": {
-    "fecha": "1883-01-09"
+    "fecha": "1883-01-09",
+    "documento": "familysearch-culebras-perez"
    },
    "padre": "jose-culebras",
    "madre": "guillerma",
    "certeza": "probable",
    "defuncion": {
-    "fecha": "1883"
+    "fecha": "1883",
+    "documento": "familysearch-culebras-perez"
    },
    "familysearch": "LQYY-H6Z"
   },
@@ -722,7 +741,8 @@
    "nacimiento": {
     "fecha": "1871-09-25",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-maria-fermina"
    },
    "padre": "jose-culebras",
    "madre": "guillerma",
@@ -747,7 +767,8 @@
    "nacimiento": {
     "fecha": "1876-11-26",
     "lugar": "lezuza",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-ramona"
    },
    "padre": "jose-culebras",
    "madre": "guillerma",
@@ -786,13 +807,15 @@
    "sexo": "H",
    "nacimiento": {
     "lugar": "tomelloso",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-lozano-chaparro"
    },
    "padre": "benancio",
    "madre": "eusebia",
    "certeza": "hipotesis",
    "defuncion": {
-    "lugar": "valencia"
+    "lugar": "valencia",
+    "documento": "familysearch-lozano-chaparro"
    },
    "biografia": "Según FamilySearch nació en Tomelloso y murió en Valencia. Ficha sin documentos.",
    "familysearch": "GFV3-X54"
@@ -828,14 +851,16 @@
    "sexo": "H",
    "nacimiento": {
     "fecha": "~1727",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
    "certeza": "probable",
    "defuncion": {
     "fecha": "1786",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
    "familysearch": "M8H4-CJK"
@@ -847,14 +872,16 @@
    "sexo": "M",
    "nacimiento": {
     "fecha": "~1731",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
    "certeza": "probable",
    "defuncion": {
     "fecha": "1801",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
    "familysearch": "MGYD-8V8"
@@ -866,14 +893,16 @@
    "sexo": "H",
    "nacimiento": {
     "fecha": "~1712",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
    "certeza": "probable",
    "defuncion": {
     "fecha": "1804",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
    "familysearch": "MRPH-PNY"
@@ -885,14 +914,16 @@
    "sexo": "M",
    "nacimiento": {
     "fecha": "~1728",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
    "certeza": "probable",
    "defuncion": {
     "fecha": "1799",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
    "familysearch": "9DYG-M4R"
@@ -904,14 +935,16 @@
    "sexo": "H",
    "nacimiento": {
     "fecha": "~1744",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
    "certeza": "probable",
    "defuncion": {
     "fecha": "1821",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
    "familysearch": "9692-XR9"
@@ -923,14 +956,16 @@
    "sexo": "M",
    "nacimiento": {
     "fecha": "~1750",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
    "certeza": "probable",
    "defuncion": {
     "fecha": "1823",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
    "familysearch": "9692-NYY"
@@ -942,14 +977,16 @@
    "sexo": "H",
    "nacimiento": {
     "fecha": "~1723",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
    "certeza": "probable",
    "defuncion": {
     "fecha": "1791",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
    "familysearch": "G8SN-W3T"
@@ -961,7 +998,8 @@
    "sexo": "M",
    "nacimiento": {
     "fecha": "~1725",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
@@ -976,7 +1014,8 @@
    "sexo": "H",
    "nacimiento": {
     "fecha": "~1725",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
@@ -994,7 +1033,8 @@
    "sexo": "M",
    "nacimiento": {
     "fecha": "~1725",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
@@ -1009,14 +1049,16 @@
    "sexo": "H",
    "nacimiento": {
     "fecha": "~1727",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
    "certeza": "probable",
    "defuncion": {
     "fecha": "1802",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
    "familysearch": "M841-1LT"
@@ -1028,7 +1070,8 @@
    "sexo": "M",
    "nacimiento": {
     "fecha": "~1726",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
@@ -1043,7 +1086,8 @@
    "sexo": "H",
    "nacimiento": {
     "fecha": "~1700",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
@@ -1058,14 +1102,16 @@
    "sexo": "M",
    "nacimiento": {
     "fecha": "~1717",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
    "certeza": "probable",
    "defuncion": {
     "fecha": "1800",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
    "familysearch": "9692-HXL"
@@ -1077,7 +1123,8 @@
    "sexo": "H",
    "nacimiento": {
     "fecha": "~1715",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
@@ -1116,7 +1163,8 @@
    "sexo": "M",
    "nacimiento": {
     "fecha": "~1707",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
@@ -1144,7 +1192,8 @@
    "nacimiento": {
     "fecha": "1762-08-09",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "alonso-escribano",
    "madre": "ana-moreno",
@@ -1168,14 +1217,16 @@
    "nacimiento": {
     "fecha": "1769-08-30",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "juan-villanueva-abuelo",
    "madre": "ignacia-bobadilla",
    "certeza": "probable",
    "defuncion": {
     "fecha": "1803-12",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "hechos": [
     {
@@ -1200,7 +1251,8 @@
    "nacimiento": {
     "fecha": "1770-10-23",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "pedro-ximenez",
    "madre": "elvira-lopez-poveda",
@@ -1239,7 +1291,8 @@
    "nacimiento": {
     "fecha": "~1750",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
@@ -1254,7 +1307,8 @@
    "nacimiento": {
     "fecha": "~1750",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "francisco-toledo",
    "madre": "ana-maria-pena",
@@ -1270,7 +1324,8 @@
    "nacimiento": {
     "fecha": "~1752",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "esteban-poveda",
    "madre": "andrea-ruiz",
@@ -1284,14 +1339,16 @@
    "sexo": "H",
    "nacimiento": {
     "fecha": "~1747",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
    "certeza": "probable",
    "defuncion": {
     "fecha": "1815",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
    "familysearch": "M84B-GTL"
@@ -1303,7 +1360,8 @@
    "sexo": "M",
    "nacimiento": {
     "fecha": "~1752",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
@@ -1319,14 +1377,16 @@
    "nacimiento": {
     "fecha": "1754-04-16",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "juan-andres-quintanilla",
    "madre": "isabel-poveda",
    "certeza": "probable",
    "defuncion": {
     "fecha": "1845-05",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "hechos": [
     {
@@ -1348,14 +1408,16 @@
    "nacimiento": {
     "fecha": "1754-01-28",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "francisco-garcia-pastor",
    "madre": "isabel-garcia-lozano",
    "certeza": "probable",
    "defuncion": {
     "fecha": "1805-11",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "hechos": [
     {
@@ -1377,14 +1439,16 @@
    "nacimiento": {
     "fecha": "1745-05-14",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "juan-ambrosio-sanchez",
    "madre": "isabel-garcia-chacon",
    "certeza": "probable",
    "defuncion": {
     "fecha": "1802-08",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "hechos": [
     {
@@ -1406,7 +1470,8 @@
    "nacimiento": {
     "fecha": "1743-04",
     "lugar": "lezuza",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "ignacio-garijo",
    "madre": "isabel-collado",
@@ -1430,14 +1495,16 @@
    "sexo": "H",
    "nacimiento": {
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "francisco-culebras-abuelo",
    "madre": "lorenza-escribano",
    "certeza": "probable",
    "defuncion": {
     "fecha": "1870-03",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "biografia": "La fecha de la muerte es la de su entierro.",
    "familysearch": "LHCL-KTH"
@@ -1450,14 +1517,16 @@
    "nacimiento": {
     "fecha": "1795-04-18",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "juan-villanueva",
    "madre": "josefa-ximenez",
    "certeza": "probable",
    "defuncion": {
     "fecha": "~1875",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "hechos": [
     {
@@ -1479,7 +1548,8 @@
    "nacimiento": {
     "fecha": "~1777",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "jose-escribano-abuelo",
    "madre": "isabel-de-la-torre",
@@ -1498,7 +1568,8 @@
    "nacimiento": {
     "fecha": "~1779",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "juan-jose-toledo",
    "madre": "francisca-poveda",
@@ -1513,14 +1584,16 @@
    "nacimiento": {
     "fecha": "1772-03-14",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": null,
    "madre": null,
    "certeza": "probable",
    "defuncion": {
     "fecha": "1812-09",
-    "lugar": "barrax"
+    "lugar": "barrax",
+    "documento": "familysearch-barrax-antepasados"
    },
    "hechos": [
     {
@@ -1542,7 +1615,8 @@
    "nacimiento": {
     "fecha": "~1785",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "francisco-cerro",
    "madre": "catalina-garcia-martinez",
@@ -1560,7 +1634,8 @@
    "nacimiento": {
     "fecha": "1775-11-09",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "pedro-andres",
    "madre": "josefa-garcia-pastor",
@@ -1584,7 +1659,8 @@
    "nacimiento": {
     "fecha": "1776-10-04",
     "lugar": "barrax",
-    "certeza": "probable"
+    "certeza": "probable",
+    "documento": "familysearch-barrax-antepasados"
    },
    "padre": "domingo-sanchez",
    "madre": "francisca-garijo",
@@ -1606,7 +1682,8 @@
    "a": "juan-jose",
    "b": "emiliana",
    "fecha": "1914-02-16",
-   "lugar": "tomelloso"
+   "lugar": "tomelloso",
+   "documento": "1884-bautismo-emiliana"
   },
   {
    "a": "marta",
@@ -1628,114 +1705,133 @@
    "a": "juan-culebras",
    "b": "maria-escribano",
    "fecha": "1845-11-05",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "juan-perez",
    "b": "francisca-andres",
    "fecha": "1826-02-17",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "alonso-escribano",
    "b": "ana-moreno",
    "fecha": "1749-10-20",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "juan-villanueva-abuelo",
    "b": "ignacia-bobadilla",
    "fecha": "1768-11-21",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "pedro-ximenez",
    "b": "elvira-lopez-poveda",
    "fecha": "1770-01-08",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "esteban-poveda",
    "b": "andrea-ruiz",
-   "fecha": "~1761"
+   "fecha": "~1761",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "juan-andres-quintanilla",
    "b": "isabel-poveda",
    "fecha": "1748-03-26",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "francisco-garcia-pastor",
    "b": "isabel-garcia-lozano",
    "fecha": "1746-08-10",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "juan-ambrosio-sanchez",
    "b": "isabel-garcia-chacon",
    "fecha": "1737-10-07",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "ignacio-garijo",
    "b": "isabel-collado",
    "fecha": "1727-03-30",
-   "lugar": "lezuza"
+   "lugar": "lezuza",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "isabel-de-la-torre",
    "b": "jose-escribano-abuelo",
    "fecha": "1769-03-05",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "juan-jose-toledo",
    "b": "francisca-poveda",
    "fecha": "1774-09-26",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "francisco-cerro",
    "b": "catalina-garcia-martinez",
    "fecha": "1774-09-09",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "pedro-andres",
    "b": "josefa-garcia-pastor",
    "fecha": "1772-12-25",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "domingo-sanchez",
    "b": "francisca-garijo",
    "fecha": "1768",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "francisco-culebras",
    "b": "elvira-villanueva",
    "fecha": "1814-05-11",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "jose-escribano",
    "b": "andrea-toledo",
    "fecha": "1801",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "miguel-perez",
    "b": "maria-josefa-cerro",
    "fecha": "1801-10-21",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   },
   {
    "a": "francisco-andres",
    "b": "hipolita-sanchez",
    "fecha": "1801-03-22",
-   "lugar": "barrax"
+   "lugar": "barrax",
+   "documento": "familysearch-barrax-antepasados"
   }
  ],
  "documentos": [
@@ -2426,7 +2522,8 @@
     "nombre": "FamilySearch, ficha de Benancio Lozano",
     "url": "https://www.familysearch.org/es/tree/person/details/GFV3-PJ7",
     "signatura": "GFV3-PJ7"
-   }
+   },
+   "pariente": "emilia"
   },
   {
    "id": "familysearch-garcia-pertusa",
