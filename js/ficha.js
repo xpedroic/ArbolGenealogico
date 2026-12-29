@@ -13,7 +13,7 @@ export function ficha(el, id, { centro, ir }) {
     for (const x of p.hechos ?? []) dato(x.fecha, x.titulo, x.lugar, x.texto, x.documento);
     if (p.defuncion?.fecha || p.defuncion?.lugar) dato(p.defuncion.fecha, 'Defunción', p.defuncion.lugar, nace(p) && muere(p) ? `Con ${/^\d{4}-\d\d-\d\d$/.test(p.nacimiento.fecha) && /^\d{4}-\d\d-\d\d$/.test(p.defuncion.fecha) ? '' : 'unos '}${muere(p) - nace(p) - (/-/.test(p.defuncion.fecha) && /-/.test(p.nacimiento.fecha) && p.defuncion.fecha.slice(5) < p.nacimiento.fecha.slice(5) ? 1 : 0)} años.` : '');
   }
-  const orden = x => x.t === 'Defunción' ? '9999' : (x.f ?? '9998').replace(/^[~<>]/, '');
+  const orden = x => x.t === 'Defunción' ? '9999' : !x.f && x.t === 'Nacimiento' ? '0' : (x.f ?? '9998').replace(/^[~<>]/, '');
   h.sort((a, b) => orden(a) < orden(b) ? -1 : 1);
   const gente = (t, v) => v.length ? `<div><dt>${t}</dt><dd>${v.map(q => `<button data-p="${q.id}" style="--c:${rama(q.id)}">${esc(nombre(q))} <small>${esc(vida(q))}</small></button>`).join('')}</dd></div>` : '';
   const docs = documentosDe(id), pend = [...(p.pendientes ?? [])], posibles = p.vivo ? [] : D.documentos.filter(d => d.posible === id), parientes = p.vivo ? [] : D.documentos.filter(d => d.pariente === id);

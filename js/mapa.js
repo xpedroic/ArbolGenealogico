@@ -14,6 +14,7 @@ export async function mapa(caja, { ir }) {
     add(p.defuncion?.lugar, p, p.sexo === 'M' ? 'fallecida' : 'fallecido', p.defuncion?.fecha);
     for (const h of p.hechos ?? []) add(h.lugar, p, h.titulo.toLowerCase(), h.fecha);
   }
+  for (const u of D.uniones) if (u.lugar) for (const x of [u.a, u.b]) { const p = P.get(x); add(u.lugar, p, p.sexo === 'M' ? 'casada' : 'casado', u.fecha); }
   const cuna = (D.apellidos ?? []).filter(a => D.lugares[a.lugar]);
   const gente = v => new Set(v.map(x => x.p.id)).size;
   const orden = [...sitios].sort((a, b) => gente(b[1]) - gente(a[1]));
