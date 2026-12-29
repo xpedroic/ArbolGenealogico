@@ -269,21 +269,30 @@
    "madre": "emiliana",
    "certeza": "confirmado",
    "pendientes": [
-    "Preguntar si fue donante de sangre en Tomelloso."
-   ]
+    "Averiguar cuándo nació y murió, y si tuvo hermanos."
+   ],
+   "biografia": "Era donante de sangre. En 1988 la Hermandad de Donantes de Tomelloso le hizo un homenaje junto a otros donantes."
   },
   {
    "id": "carmen-garcia",
    "nombre": "Carmen",
    "apellidos": "García Pertusa",
    "sexo": "M",
-   "nacimiento": {},
+   "nacimiento": {
+    "fecha": "~1934",
+    "documento": "1993-carmen-garcia-pertusa"
+   },
    "padre": "santiago",
    "madre": "eugenia",
    "certeza": "confirmado",
    "pendientes": [
-    "Preguntar si murió el 16 de octubre de 1993 con 59 años."
-   ]
+    "Averiguar el día y el pueblo donde nació."
+   ],
+   "defuncion": {
+    "fecha": "1993-10-16",
+    "documento": "1993-carmen-garcia-pertusa"
+   },
+   "biografia": "Murió con 59 años. La familia ha confirmado el día."
   },
   {
    "id": "eustaquio",
@@ -388,8 +397,10 @@
    "madre": null,
    "certeza": "confirmado",
    "pendientes": [
-    "Preguntar si nació hacia 1908 y si lo juzgaron en Alcázar de San Juan en 1941."
-   ]
+    "Averiguar dónde estuvo preso, cuánto tiempo y quién lo detuvo.",
+    "Saber en qué año nació: si fue hacia 1908, podría ser el hombre juzgado en Alcázar de San Juan en 1941."
+   ],
+   "biografia": "La familia cuenta que estuvo preso durante la guerra."
   },
   {
    "id": "josefa",
@@ -402,7 +413,8 @@
    "certeza": "confirmado",
    "pendientes": [
     "Averiguar si su familia venía de Almedina o de otro pueblo del Campo de Montiel.",
-    "Pedir su partida: comprobar si su madre se llamaba Antonia Sierra y si Anselmo Algaba Sierra, mozo de Tomelloso en 1943, era su hermano."
+    "Pedir su partida: comprobar si su madre se llamaba Antonia Sierra y si Anselmo Algaba Sierra, mozo de Tomelloso en 1943, era su hermano.",
+    "En casa suena un tío Luis, pero no se ha dicho nada de Anselmo: aclarar qué hermanos tuvo."
    ]
   },
   {
@@ -412,7 +424,6 @@
    "sexo": "H",
    "nacimiento": {
     "lugar": "argamasilla",
-    "certeza": "probable",
     "documento": "familysearch-miguel-noblejas"
    },
    "padre": "francisco-noblejas",
@@ -423,10 +434,9 @@
     "lugar": "tomelloso",
     "documento": "familysearch-miguel-noblejas"
    },
-   "biografia": "El pueblo donde nació y el año de su muerte salen de FamilySearch, en una ficha sin documentos: son probables. Encaja porque su hija Emilia se apellidaba Noblejas Lozano, y la familia recuerda a Emilia.",
+   "biografia": "La familia confirma que nació en Argamasilla de Alba y que murió en 1987.",
    "pendientes": [
-    "Pedir su partida de defunción en Tomelloso, 1987: suele decir la fecha y el lugar de nacimiento y los padres.",
-    "Confirmar que nació en Argamasilla de Alba.",
+    "Pedir su partida de defunción en Tomelloso, 1987: suele decir la fecha de nacimiento y los padres.",
     "Preguntar si tenía dos hermanos llamados Tomás, guardia municipal de Tomelloso, e Isabel, que murió en diciembre de 1994 con 95 años."
    ],
    "familysearch": "PDRT-D3L"
@@ -444,7 +454,7 @@
     "fecha": "2018",
     "documento": "familysearch-miguel-noblejas"
    },
-   "biografia": "La familia la recuerda como hermana de la abuela Carmen. El año de su muerte sale de FamilySearch y es probable.",
+   "biografia": "Hermana de la abuela Carmen. Se casó y tuvo hijos. La familia confirma que murió en 2018.",
    "familysearch": "PDRT-8FR"
   },
   {
@@ -705,8 +715,10 @@
    "madre": null,
    "certeza": "confirmado",
    "pendientes": [
-    "Averiguar su segundo apellido."
-   ]
+    "Averiguar su segundo apellido.",
+    "Averiguar cuándo se fue a Francia, a qué pueblo y si murió allí."
+   ],
+   "biografia": "Su hija Josefa contaba que se fue a Francia."
   },
   {
    "id": "francisco-noblejas",
@@ -2444,9 +2456,9 @@
     "miguel",
     "emilia-hija"
    ],
-   "certeza": "probable",
+   "certeza": "confirmado",
    "transcripcion": "Miguel Noblejas Lucendo, PDRT-D3L. Nacimiento: Argamasilla de Alba, Ciudad Real. Defunción: 1987, Tomelloso, Ciudad Real. Hijos: Emilia Noblejas Lozano (–2018), PDRT-8FR.",
-   "contexto": "Es una ficha hecha por un usuario, sin ninguna fuente, y por error pone que Miguel era mujer. Coinciden los dos apellidos, el pueblo y la hija.",
+   "contexto": "Es una ficha hecha por un usuario, sin ninguna fuente, y por error pone que Miguel era mujer. La familia ha confirmado el pueblo donde nació y los años en que murieron él y su hija Emilia.",
    "fuente": {
     "nombre": "FamilySearch, ficha de Miguel Noblejas Lucendo",
     "url": "https://www.familysearch.org/es/tree/person/details/PDRT-D3L",
@@ -2751,12 +2763,13 @@
    "titulo": "Mª Carmen García Pertusa, 59 años",
    "fecha": "1993-11",
    "lugar": "tomelloso",
-   "personas": [],
+   "personas": [
+    "carmen-garcia"
+   ],
    "imagen": "documentos/recortes/1993-carmen-garcia-pertusa.jpg",
    "transcripcion": "El día 16 de octubre, Mª Carmen García Pertusa, de 59 años.",
-   "contexto": "Murió el 16 de octubre de 1993, así que nació hacia 1934. Se llama igual que Carmen y el periódico es de Tomelloso, pero falta que la familia confirme que es ella.",
-   "certeza": "hipotesis",
-   "posible": "carmen-garcia",
+   "contexto": "Murió el 16 de octubre de 1993 con 59 años, así que nació hacia 1934. La familia ha confirmado que es ella.",
+   "certeza": "confirmado",
    "fuente": {
     "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha",
     "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001824426&page=2",
@@ -2769,12 +2782,13 @@
    "titulo": "Juan Antonio Izquierdo Culebras, donante de sangre",
    "fecha": "1988-07-01",
    "lugar": "tomelloso",
-   "personas": [],
+   "personas": [
+    "juan-antonio"
+   ],
    "imagen": "documentos/recortes/1988-juan-antonio-izquierdo.jpg",
    "transcripcion": "Juan Antonio Izquierdo Culebras",
-   "contexto": "Su nombre está en la lista de 123 donantes homenajeados por la Hermandad de Donantes de Sangre de Tomelloso. Coinciden el nombre y los dos apellidos; falta que la familia lo confirme.",
-   "certeza": "hipotesis",
-   "posible": "juan-antonio",
+   "contexto": "Su nombre está en la lista de 123 donantes homenajeados por la Hermandad de Donantes de Sangre de Tomelloso. La familia confirma que donaba sangre.",
+   "certeza": "confirmado",
    "fuente": {
     "nombre": "Pasos, en la Biblioteca Virtual de Castilla-La Mancha",
     "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0002901522&page=20",
@@ -2808,7 +2822,7 @@
    "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
    "fecha": "1941-11-14",
    "personas": [],
-   "contexto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La ficha no dice de qué pueblo era: es solo una pista.",
+   "contexto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació.",
    "certeza": "hipotesis",
    "posible": "francisco",
    "fuente": {
@@ -2857,7 +2871,7 @@
     {
      "anio": 1988,
      "titulo": "Juan Antonio Izquierdo Culebras, donante de sangre",
-     "texto": "Su nombre está en la lista de 123 donantes homenajeados por la Hermandad de Donantes de Sangre de Tomelloso. Coinciden el nombre y los dos apellidos; falta que la familia lo confirme.",
+     "texto": "Su nombre está en la lista de 123 donantes homenajeados por la Hermandad de Donantes de Sangre de Tomelloso. La familia confirma que donaba sangre.",
      "fuente": {
       "nombre": "Pasos, en la Biblioteca Virtual de Castilla-La Mancha, núm. 53, p. 20",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0002901522&page=20",
@@ -2931,7 +2945,7 @@
     {
      "anio": 1988,
      "titulo": "Juan Antonio Izquierdo Culebras, donante de sangre",
-     "texto": "Su nombre está en la lista de 123 donantes homenajeados por la Hermandad de Donantes de Sangre de Tomelloso. Coinciden el nombre y los dos apellidos; falta que la familia lo confirme.",
+     "texto": "Su nombre está en la lista de 123 donantes homenajeados por la Hermandad de Donantes de Sangre de Tomelloso. La familia confirma que donaba sangre.",
      "fuente": {
       "nombre": "Pasos, en la Biblioteca Virtual de Castilla-La Mancha, núm. 53, p. 20",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0002901522&page=20",
@@ -3017,7 +3031,7 @@
     {
      "anio": 1993,
      "titulo": "Mª Carmen García Pertusa, 59 años",
-     "texto": "Murió el 16 de octubre de 1993, así que nació hacia 1934. Se llama igual que Carmen y el periódico es de Tomelloso, pero falta que la familia confirme que es ella.",
+     "texto": "Murió el 16 de octubre de 1993 con 59 años, así que nació hacia 1934. La familia ha confirmado que es ella.",
      "fuente": {
       "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha, núm. 27, noviembre de 1993, p. 2",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001824426&page=2",
@@ -3060,7 +3074,7 @@
     {
      "anio": 1993,
      "titulo": "Mª Carmen García Pertusa, 59 años",
-     "texto": "Murió el 16 de octubre de 1993, así que nació hacia 1934. Se llama igual que Carmen y el periódico es de Tomelloso, pero falta que la familia confirme que es ella.",
+     "texto": "Murió el 16 de octubre de 1993 con 59 años, así que nació hacia 1934. La familia ha confirmado que es ella.",
      "fuente": {
       "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha, núm. 27, noviembre de 1993, p. 2",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001824426&page=2",
@@ -3117,7 +3131,7 @@
     {
      "anio": 1941,
      "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
-     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La ficha no dice de qué pueblo era: es solo una pista.",
+     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació.",
      "fuente": {
       "nombre": "Buscar Combatientes, causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960",
       "url": "https://buscar.combatientes.es/resultados/Francisco/Castellanos/Navarro",
@@ -3481,7 +3495,7 @@
     {
      "anio": 1941,
      "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
-     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La ficha no dice de qué pueblo era: es solo una pista.",
+     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació.",
      "fuente": {
       "nombre": "Buscar Combatientes, causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960",
       "url": "https://buscar.combatientes.es/resultados/Francisco/Castellanos/Navarro",
@@ -3701,36 +3715,40 @@
  ],
  "preguntas": [
   {
-   "persona": "carmen-garcia",
-   "texto": "¿La abuela Carmen García Pertusa murió el 16 de octubre de 1993, con 59 años? ¿Dónde nació?"
+   "persona": "josefa",
+   "texto": "¿Cómo se llamaba la madre de Josefa Algaba Sierra? ¿El tío Luis era hermano de Josefa? ¿Tuvo más hermanos?"
   },
   {
-   "persona": "miguel",
-   "texto": "¿Miguel Noblejas nació en Argamasilla de Alba? ¿Murió en 1987, y con qué edad?"
+   "persona": "luis",
+   "texto": "¿Cuándo se fue a Francia Luis Algaba, el padre de Josefa? ¿A qué pueblo? ¿Volvió o murió allí?"
+  },
+  {
+   "persona": "francisco",
+   "texto": "¿En qué año nació Francisco Castellanos Navarro? ¿Dónde estuvo preso, y quién lo detuvo?"
+  },
+  {
+   "persona": "francisco",
+   "texto": "¿Francisco Castellanos tuvo un molino o vivió en Murcia?"
   },
   {
    "persona": "miguel",
    "texto": "¿Miguel Noblejas Lucendo tenía dos hermanos, Tomás, guardia municipal, e Isabel, que murió en 1994 con 95 años?"
   },
   {
-   "persona": "josefa",
-   "texto": "¿La madre de Josefa Algaba Sierra se llamaba Antonia? ¿Tenía un hermano Anselmo? ¿De qué pueblo eran?"
+   "persona": "miguel",
+   "texto": "¿A Miguel Noblejas le gustaba cazar? ¿Con qué edad murió?"
   },
   {
-   "persona": "francisco",
-   "texto": "¿Francisco Castellanos Navarro nació hacia 1908? ¿Lo juzgaron o estuvo preso después de la guerra? ¿Tuvo un molino en Corvera (Murcia)?"
+   "persona": "carmen-garcia",
+   "texto": "¿Dónde nació la abuela Carmen García Pertusa? ¿Qué día?"
   },
   {
    "persona": "juan-antonio",
-   "texto": "¿El abuelo Juan Antonio Izquierdo Culebras era donante de sangre? ¿En qué año nació? ¿Tuvo hermanos?"
+   "texto": "¿En qué años nació y murió el abuelo Juan Antonio Izquierdo Culebras? ¿Tuvo hermanos?"
   },
   {
    "persona": "emilia",
    "texto": "¿El padre de Emilia Lozano Chaparro se llamaba Venancio (o Benancio)? ¿Tenía ella un hermano Antonio que murió en Valencia?"
-  },
-  {
-   "persona": "emilia-hija",
-   "texto": "¿Emilia, la hermana de la yaya Carmen, murió en 2018? ¿Se casó y tuvo hijos?"
   },
   {
    "persona": "juan-jose",
