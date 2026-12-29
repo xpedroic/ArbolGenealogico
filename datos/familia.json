@@ -59,6 +59,11 @@
    "nombre": "Valencia",
    "lat": 39.4699,
    "lon": -0.3763
+  },
+  "irun": {
+   "nombre": "Irún (Guipúzcoa)",
+   "lat": 43.3381,
+   "lon": -1.789
   }
  },
  "personas": [
@@ -396,18 +401,26 @@
   },
   {
    "id": "francisco",
-   "nombre": "Francisco",
+   "nombre": "Juan Francisco",
    "apellidos": "Castellanos Navarro",
    "sexo": "H",
    "nacimiento": {},
-   "padre": null,
-   "madre": null,
+   "padre": "padre-castellanos",
+   "madre": "madre-navarro",
    "certeza": "confirmado",
    "pendientes": [
-    "Averiguar dónde estuvo preso, cuánto tiempo y quién lo detuvo.",
-    "Saber en qué año nació: si fue hacia 1908, podría ser el hombre juzgado en Alcázar de San Juan en 1941."
+    "Pedir al Archivo General Militar de Guadalajara la causa 3288/41 (caja 302391, expediente 34960), a nombre de Francisco Castellanos Navarro: dirá los padres y el pueblo, y si pasó por Irún.",
+    "Saber en qué año nació: si fue hacia 1908, podría ser el hombre juzgado en Alcázar de San Juan en 1941.",
+    "Averiguar en qué años estuvo preso en Irún."
    ],
-   "biografia": "La familia cuenta que estuvo preso durante la guerra."
+   "biografia": "La familia cuenta que estuvo preso en Irún. Tenía siete hermanos.",
+   "hechos": [
+    {
+     "titulo": "Estuvo preso",
+     "lugar": "irun",
+     "texto": "Lo cuenta la familia; falta el papel. En Irún hubo, de 1937 a 1942, un campo de concentración franquista por el que pasaban muchos de los que volvían de Francia."
+    }
+   ]
   },
   {
    "id": "josefa",
@@ -1914,6 +1927,111 @@
    "padre": "santiago",
    "madre": "eugenia",
    "certeza": "confirmado"
+  },
+  {
+   "id": "padre-castellanos",
+   "nombre": "(sin nombre)",
+   "apellidos": "Castellanos",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado",
+   "biografia": "Padre de Juan Francisco y de sus siete hermanos. Solo se conoce su primer apellido.",
+   "pendientes": [
+    "Averiguar cómo se llamaba."
+   ]
+  },
+  {
+   "id": "madre-navarro",
+   "nombre": "(sin nombre)",
+   "apellidos": "Navarro",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado",
+   "biografia": "Madre de Juan Francisco y de sus siete hermanos. Solo se conoce su primer apellido.",
+   "pendientes": [
+    "Averiguar cómo se llamaba."
+   ]
+  },
+  {
+   "id": "pedro-ramon-tio",
+   "nombre": "Pedro Ramón",
+   "apellidos": "",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": "padre-castellanos",
+   "madre": "madre-navarro",
+   "certeza": "confirmado",
+   "vivo": true
+  },
+  {
+   "id": "eustaquio-tio",
+   "nombre": "Eustaquio",
+   "apellidos": "",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": "padre-castellanos",
+   "madre": "madre-navarro",
+   "certeza": "confirmado",
+   "vivo": true
+  },
+  {
+   "id": "catalina-tia",
+   "nombre": "Catalina",
+   "apellidos": "",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": "padre-castellanos",
+   "madre": "madre-navarro",
+   "certeza": "confirmado",
+   "vivo": true
+  },
+  {
+   "id": "petra-tia",
+   "nombre": "Petra",
+   "apellidos": "",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": "padre-castellanos",
+   "madre": "madre-navarro",
+   "certeza": "confirmado",
+   "vivo": true
+  },
+  {
+   "id": "maria-tia",
+   "nombre": "María",
+   "apellidos": "",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": "padre-castellanos",
+   "madre": "madre-navarro",
+   "certeza": "confirmado",
+   "vivo": true
+  },
+  {
+   "id": "juana-tia",
+   "nombre": "Juana",
+   "apellidos": "",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": "padre-castellanos",
+   "madre": "madre-navarro",
+   "certeza": "confirmado",
+   "vivo": true
+  },
+  {
+   "id": "ramona-tia",
+   "nombre": "Ramona",
+   "apellidos": "",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": "padre-castellanos",
+   "madre": "madre-navarro",
+   "certeza": "confirmado",
+   "vivo": true
   }
  ],
  "uniones": [
@@ -2283,7 +2401,7 @@
    "titulo": "Francisco Castellanos Navarro y su molino",
    "lugar": "corvera",
    "posible": "francisco",
-   "contexto": "Pide legalizar la ampliación de su molino maquilero en Corvera (Murcia): tres pares de piedras y un motor eléctrico de 70 caballos en lugar del de 20. Capital: 90.000 pesetas. Se llama exactamente igual que el bisabuelo, pero puede ser otra persona: falta que la familia lo confirme.",
+   "contexto": "Pide legalizar la ampliación de su molino maquilero en Corvera (Murcia): tres pares de piedras y un motor eléctrico de 70 caballos en lugar del de 20. Capital: 90.000 pesetas. El bisabuelo se llamaba en realidad Juan Francisco, así que tiene menos fuerza: falta que la familia lo confirme.",
    "fuente": {
     "nombre": "Boletín Oficial del Estado",
     "url": "https://www.boe.es/datos/pdfs/BOE//1957/192/B03510-03513.pdf",
@@ -2445,6 +2563,10 @@
     "nombre": "Boletín Oficial del Estado",
     "url": "https://www.boe.es/datos/pdfs/BOE//1940/143/A03512-03513.pdf",
     "signatura": "núm. 143, p. 3513"
+   },
+   "descartado": {
+    "persona": "francisco",
+    "motivo": "Rafael no está entre los siete hermanos de Juan Francisco que recuerda la familia."
    }
   },
   {
@@ -2460,6 +2582,10 @@
     "nombre": "Boletín Oficial del Estado",
     "url": "https://www.boe.es/datos/pdfs/BOE//1943/113/A03659-03681.pdf",
     "signatura": "núm. 113, p. 3672"
+   },
+   "descartado": {
+    "persona": "francisco",
+    "motivo": "Juan era guardia civil, y quien cobra la pensión es otra familia. No está entre los hermanos de Juan Francisco que recuerda la familia."
    }
   },
   {
@@ -3014,7 +3140,7 @@
    "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
    "fecha": "1941-11-14",
    "personas": [],
-   "contexto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació. Por edad encajaría como marido de Josefa, que murió en 2009.",
+   "contexto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores. Encaja con lo que cuenta la familia: el bisabuelo estuvo preso en Irún, y a los que pasaban por allí los mandaban a menudo a esos batallones o a su tierra para juzgarlos. Pero la ficha no dice de qué pueblo era y pone solo Francisco, no Juan Francisco: falta ver el expediente.",
    "certeza": "hipotesis",
    "posible": "francisco",
    "fuente": {
@@ -3047,6 +3173,23 @@
    "fuente": {
     "nombre": "Recogido por la familia, diciembre de 2026"
    }
+  },
+  {
+   "id": "1937-eustaquio-castellanos-navarro",
+   "tipo": "prensa",
+   "titulo": "Eustaquio Castellanos Navarro, carabinero",
+   "fecha": "1937-07-04",
+   "personas": [],
+   "imagen": "documentos/recortes/1937-eustaquio-castellanos-navarro.jpg",
+   "transcripcion": "Eustaquio Castellanos Navarro",
+   "contexto": "Entra en el cuerpo de Carabineros de la República en plena guerra. Se llama igual que un hermano de Juan Francisco y lleva los dos apellidos. La lista no dice de qué pueblo era: falta comprobarlo.",
+   "certeza": "hipotesis",
+   "fuente": {
+    "nombre": "Gaceta de la República",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1937/185/B00084-00087.pdf",
+    "signatura": "núm. 185, p. 85"
+   },
+   "foco": "10% 55%"
   }
  ],
  "apellidos": [
@@ -3326,6 +3469,16 @@
      "documento": "lavoz-galeras"
     },
     {
+     "anio": 1937,
+     "titulo": "Eustaquio Castellanos Navarro, carabinero",
+     "texto": "Entra en el cuerpo de Carabineros de la República en plena guerra. Se llama igual que un hermano de Juan Francisco y lleva los dos apellidos. La lista no dice de qué pueblo era: falta comprobarlo.",
+     "fuente": {
+      "nombre": "Gaceta de la República, núm. 185, p. 85",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1937/185/B00084-00087.pdf"
+     },
+     "documento": "1937-eustaquio-castellanos-navarro"
+    },
+    {
      "anio": 1940,
      "titulo": "José Castellanos Díaz, jornalero",
      "texto": "Vecino de Tomelloso, de 46 años. Muere fusilado en Alcázar de San Juan el 15 de mayo.",
@@ -3348,7 +3501,7 @@
     {
      "anio": 1941,
      "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
-     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació. Por edad encajaría como marido de Josefa, que murió en 2009.",
+     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores. Encaja con lo que cuenta la familia: el bisabuelo estuvo preso en Irún, y a los que pasaban por allí los mandaban a menudo a esos batallones o a su tierra para juzgarlos. Pero la ficha no dice de qué pueblo era y pone solo Francisco, no Juan Francisco: falta ver el expediente.",
      "fuente": {
       "nombre": "Buscar Combatientes, causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960",
       "url": "https://buscar.combatientes.es/resultados/Francisco/Castellanos/Navarro",
@@ -3369,7 +3522,7 @@
     {
      "anio": 1957,
      "titulo": "Francisco Castellanos Navarro y su molino",
-     "texto": "Pide legalizar la ampliación de su molino maquilero en Corvera (Murcia): tres pares de piedras y un motor eléctrico de 70 caballos en lugar del de 20. Capital: 90.000 pesetas. Se llama exactamente igual que el bisabuelo, pero puede ser otra persona: falta que la familia lo confirme.",
+     "texto": "Pide legalizar la ampliación de su molino maquilero en Corvera (Murcia): tres pares de piedras y un motor eléctrico de 70 caballos en lugar del de 20. Capital: 90.000 pesetas. El bisabuelo se llamaba en realidad Juan Francisco, así que tiene menos fuerza: falta que la familia lo confirme.",
      "fuente": {
       "nombre": "Boletín Oficial del Estado, núm. 192, p. 3510",
       "url": "https://www.boe.es/datos/pdfs/BOE//1957/192/B03510-03513.pdf"
@@ -3690,6 +3843,16 @@
      }
     },
     {
+     "anio": 1937,
+     "titulo": "Eustaquio Castellanos Navarro, carabinero",
+     "texto": "Entra en el cuerpo de Carabineros de la República en plena guerra. Se llama igual que un hermano de Juan Francisco y lleva los dos apellidos. La lista no dice de qué pueblo era: falta comprobarlo.",
+     "fuente": {
+      "nombre": "Gaceta de la República, núm. 185, p. 85",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1937/185/B00084-00087.pdf"
+     },
+     "documento": "1937-eustaquio-castellanos-navarro"
+    },
+    {
      "anio": 1939,
      "titulo": "José María Navarro Ortiz, jornalero",
      "texto": "Vecino de Tomelloso, de 36 años. Muere fusilado en Alcázar de San Juan el 8 de octubre, en la posguerra. Llevaba juntos los apellidos Navarro y Ortiz.",
@@ -3712,7 +3875,7 @@
     {
      "anio": 1941,
      "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
-     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació. Por edad encajaría como marido de Josefa, que murió en 2009.",
+     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores. Encaja con lo que cuenta la familia: el bisabuelo estuvo preso en Irún, y a los que pasaban por allí los mandaban a menudo a esos batallones o a su tierra para juzgarlos. Pero la ficha no dice de qué pueblo era y pone solo Francisco, no Juan Francisco: falta ver el expediente.",
      "fuente": {
       "nombre": "Buscar Combatientes, causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960",
       "url": "https://buscar.combatientes.es/resultados/Francisco/Castellanos/Navarro",
@@ -3733,7 +3896,7 @@
     {
      "anio": 1957,
      "titulo": "Francisco Castellanos Navarro y su molino",
-     "texto": "Pide legalizar la ampliación de su molino maquilero en Corvera (Murcia): tres pares de piedras y un motor eléctrico de 70 caballos en lugar del de 20. Capital: 90.000 pesetas. Se llama exactamente igual que el bisabuelo, pero puede ser otra persona: falta que la familia lo confirme.",
+     "texto": "Pide legalizar la ampliación de su molino maquilero en Corvera (Murcia): tres pares de piedras y un motor eléctrico de 70 caballos en lugar del de 20. Capital: 90.000 pesetas. El bisabuelo se llamaba en realidad Juan Francisco, así que tiene menos fuerza: falta que la familia lo confirme.",
      "fuente": {
       "nombre": "Boletín Oficial del Estado, núm. 192, p. 3510",
       "url": "https://www.boe.es/datos/pdfs/BOE//1957/192/B03510-03513.pdf"
@@ -3932,6 +4095,26 @@
  ],
  "preguntas": [
   {
+   "persona": "francisco",
+   "texto": "¿Cómo se llamaban los padres de Juan Francisco Castellanos Navarro y de sus siete hermanos?"
+  },
+  {
+   "persona": "francisco",
+   "texto": "¿En qué año nació Juan Francisco? ¿En qué años estuvo preso en Irún? ¿Antes estuvo en Francia?"
+  },
+  {
+   "persona": "francisco",
+   "texto": "¿Eustaquio, el hermano de Juan Francisco, fue carabinero en la guerra?"
+  },
+  {
+   "persona": "francisco",
+   "texto": "¿Vive alguno de los hermanos de Juan Francisco? ¿Dónde están enterrados los demás?"
+  },
+  {
+   "persona": "francisco",
+   "texto": "¿Juan Francisco tuvo un molino o vivió en Murcia?"
+  },
+  {
    "persona": "francisco-noblejas",
    "texto": "¿En qué cementerio están Francisco Noblejas Serrano y Luciana Lucendo Carmona? ¿De qué pueblo eran?"
   },
@@ -3946,14 +4129,6 @@
   {
    "persona": "luis",
    "texto": "¿Cuándo se fue a Francia Luis Algaba, el padre de Josefa? ¿A qué pueblo? ¿Volvió o murió allí?"
-  },
-  {
-   "persona": "francisco",
-   "texto": "¿Qué fecha y qué edad pone en la lápida de Francisco Castellanos Navarro? ¿Dónde estuvo preso, y quién lo detuvo?"
-  },
-  {
-   "persona": "francisco",
-   "texto": "¿Francisco Castellanos tuvo un molino o vivió en Murcia?"
   },
   {
    "persona": "miguel",
