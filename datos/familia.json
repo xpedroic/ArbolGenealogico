@@ -267,7 +267,10 @@
    "nacimiento": {},
    "padre": "juan-jose",
    "madre": "emiliana",
-   "certeza": "confirmado"
+   "certeza": "confirmado",
+   "pendientes": [
+    "Preguntar si fue donante de sangre en Tomelloso."
+   ]
   },
   {
    "id": "carmen-garcia",
@@ -277,7 +280,10 @@
    "nacimiento": {},
    "padre": "santiago",
    "madre": "eugenia",
-   "certeza": "confirmado"
+   "certeza": "confirmado",
+   "pendientes": [
+    "Preguntar si murió el 16 de octubre de 1993 con 59 años."
+   ]
   },
   {
    "id": "eustaquio",
@@ -380,7 +386,10 @@
    "nacimiento": {},
    "padre": null,
    "madre": null,
-   "certeza": "confirmado"
+   "certeza": "confirmado",
+   "pendientes": [
+    "Preguntar si nació hacia 1908 y si lo juzgaron en Alcázar de San Juan en 1941."
+   ]
   },
   {
    "id": "josefa",
@@ -389,10 +398,11 @@
    "sexo": "M",
    "nacimiento": {},
    "padre": "luis",
-   "madre": null,
+   "madre": "antonia",
    "certeza": "confirmado",
    "pendientes": [
-    "Averiguar si su familia venía de Almedina o de otro pueblo del Campo de Montiel."
+    "Averiguar si su familia venía de Almedina o de otro pueblo del Campo de Montiel.",
+    "Pedir su partida: comprobar si su madre se llamaba Antonia Sierra y si Anselmo Algaba Sierra, mozo de Tomelloso en 1943, era su hermano."
    ]
   },
   {
@@ -416,7 +426,8 @@
    "biografia": "El pueblo donde nació y el año de su muerte salen de FamilySearch, en una ficha sin documentos: son probables. Encaja porque su hija Emilia se apellidaba Noblejas Lozano, y la familia recuerda a Emilia.",
    "pendientes": [
     "Pedir su partida de defunción en Tomelloso, 1987: suele decir la fecha y el lugar de nacimiento y los padres.",
-    "Confirmar que nació en Argamasilla de Alba."
+    "Confirmar que nació en Argamasilla de Alba.",
+    "Preguntar si tenía dos hermanos llamados Tomás, guardia municipal de Tomelloso, e Isabel, que murió en diciembre de 1994 con 95 años."
    ],
    "familysearch": "PDRT-D3L"
   },
@@ -661,7 +672,10 @@
    "padre": "jose-culebras",
    "madre": "guillerma",
    "certeza": "probable",
-   "oficio": "herrero"
+   "oficio": "herrero",
+   "pendientes": [
+    "Aclarar su edad: en febrero de 1920 un periódico le pone 39 años y el Boletín Oficial 30."
+   ]
   },
   {
    "id": "benjamin",
@@ -1675,6 +1689,57 @@
     }
    ],
    "familysearch": "969L-S6D"
+  },
+  {
+   "id": "antonia",
+   "nombre": "Antonia",
+   "apellidos": "Sierra",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "hipotesis",
+   "biografia": "En 1943 un mozo de Tomelloso, Anselmo Algaba Sierra, era hijo de Luis y Antonia. Josefa lleva los mismos apellidos y su padre también se llamaba Luis: si eran hermanos, Antonia era la madre de los dos.",
+   "pendientes": [
+    "Pedir la partida de nacimiento o de defunción de Josefa Algaba Sierra: dirá cómo se llamaba su madre."
+   ]
+  },
+  {
+   "id": "tomas-noblejas",
+   "nombre": "Tomás",
+   "apellidos": "Noblejas Lucendo",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": "francisco-noblejas",
+   "madre": "luciana",
+   "certeza": "hipotesis",
+   "oficio": "guardia municipal",
+   "biografia": "Fue guardia municipal de Tomelloso desde el 25 de enero de 1930. Se le pone como hermano de Miguel porque coinciden los dos apellidos, muy poco frecuentes, y el pueblo.",
+   "pendientes": [
+    "Confirmar con la familia que era hermano de Miguel."
+   ]
+  },
+  {
+   "id": "isabel-noblejas",
+   "nombre": "Isabel",
+   "apellidos": "Noblejas Lucendo",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1899",
+    "documento": "1994-isabel-noblejas-lucendo"
+   },
+   "padre": "francisco-noblejas",
+   "madre": "luciana",
+   "certeza": "hipotesis",
+   "defuncion": {
+    "fecha": "1994-12-19",
+    "lugar": "tomelloso",
+    "documento": "1994-isabel-noblejas-lucendo"
+   },
+   "biografia": "Murió con 95 años. Se la pone como hermana de Miguel porque coinciden los dos apellidos, muy poco frecuentes, y el pueblo.",
+   "pendientes": [
+    "Pedir su partida de defunción en Tomelloso, 19 de diciembre de 1994: suele decir los padres y el pueblo donde nació."
+   ]
   }
  ],
  "uniones": [
@@ -2000,7 +2065,7 @@
    "certeza": "hipotesis",
    "titulo": "Quintín Algaba Gagarriga, panadero de Tomelloso",
    "lugar": "tomelloso",
-   "contexto": "Nacido y vecino de Tomelloso, casado, de 35 años. Murió fusilado en Alcázar de San Juan. Es el único Algaba de Tomelloso encontrado hasta ahora. Coincide el apellido, pero no hay prueba de parentesco.",
+   "contexto": "Nacido y vecino de Tomelloso, casado, de 35 años. Murió fusilado en Alcázar de San Juan. Coincide el apellido, pero no hay prueba de parentesco.",
    "fuente": {
     "nombre": "Mapas de Memoria, listado de todas las fosas de Ciudad Real",
     "url": "https://www.mapasdememoria.com/wp-content/uploads/2020/12/Listado-de-Todas-Las-Fosas.pdf",
@@ -2556,6 +2621,201 @@
     "url": "https://www.boe.es/datos/pdfs/BOE//1910/054/A00398-00399.pdf",
     "signatura": "núm. 54, p. 399"
    }
+  },
+  {
+   "id": "1943-anselmo-algaba-sierra",
+   "tipo": "prensa",
+   "titulo": "Anselmo Algaba Sierra, mozo de Tomelloso",
+   "fecha": "1943-05-31",
+   "lugar": "tomelloso",
+   "personas": [
+    "antonia"
+   ],
+   "imagen": "documentos/recortes/1943-anselmo-algaba-sierra.jpg",
+   "transcripcion": "Anselmo Algaba Sierra, de Luis y Antonia.",
+   "contexto": "Está en la lista de mozos de Tomelloso citados para el alistamiento, porque no se conocía su domicilio. Lleva los mismos dos apellidos que Josefa, en el mismo pueblo, y su padre también se llama Luis: podría ser su hermano. Si lo es, la madre de los dos se llamaba Antonia Sierra. Falta comprobarlo con la partida de Josefa.",
+   "certeza": "hipotesis",
+   "pariente": "josefa",
+   "fuente": {
+    "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha",
+    "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001226980&page=6",
+    "signatura": "núm. 64, p. 6"
+   },
+   "foco": "10% 100%"
+  },
+  {
+   "id": "1932-miguel-noblejas-lucendo",
+   "tipo": "prensa",
+   "titulo": "Licencia de caza de Miguel Noblejas Lucendo",
+   "fecha": "1932-03-28",
+   "lugar": "tomelloso",
+   "personas": [
+    "miguel"
+   ],
+   "imagen": "documentos/recortes/1932-miguel-noblejas-lucendo.jpg",
+   "transcripcion": "2230. Miguel Noblejas Lucendo. Ídem [Tomelloso]. Caza: ídem [concedida]. 1 ídem [febrero de 1932].",
+   "contexto": "El Gobierno civil le concede una licencia de caza el 1 de febrero de 1932. Es vecino de Tomelloso y la casilla de la edad está en blanco. Coinciden los dos apellidos y el pueblo.",
+   "certeza": "probable",
+   "fuente": {
+    "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha",
+    "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001287080&page=5",
+    "signatura": "núm. 40, p. 5, registro 2230"
+   },
+   "foco": "8% 100%"
+  },
+  {
+   "id": "1933-tomas-noblejas-lucendo",
+   "tipo": "prensa",
+   "titulo": "Tomás Noblejas Lucendo, guardia municipal",
+   "fecha": "1933-08-11",
+   "lugar": "tomelloso",
+   "personas": [
+    "tomas-noblejas"
+   ],
+   "imagen": "documentos/recortes/1933-tomas-noblejas-lucendo.jpg",
+   "transcripcion": "318. Tomelloso. Tomás Noblejas Lucendo. 12 [julio]. Guardia municipal.",
+   "contexto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. Lleva los mismos dos apellidos que Miguel y vive en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
+   "certeza": "hipotesis",
+   "pariente": "miguel",
+   "fuente": {
+    "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha",
+    "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001177308&page=3",
+    "signatura": "núm. 99, p. 3"
+   },
+   "foco": "34% 100%"
+  },
+  {
+   "id": "1939-tomas-noblejas-lucendo",
+   "tipo": "prensa",
+   "titulo": "Tomás Noblejas Lucendo en la plantilla del Ayuntamiento",
+   "fecha": "1939-12-18",
+   "lugar": "tomelloso",
+   "personas": [
+    "tomas-noblejas"
+   ],
+   "imagen": "documentos/recortes/1939-tomas-noblejas-lucendo.jpg",
+   "transcripcion": "Tomás Noblejas Lucendo, Ídem íd. [guardia municipal]. 25 enero 1930. 2.750. 9-10-20.",
+   "contexto": "Sigue de guardia municipal en Tomelloso. Lo nombraron el 25 de enero de 1930 y cobra 2.750 pesetas.",
+   "certeza": "hipotesis",
+   "pariente": "miguel",
+   "fuente": {
+    "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha",
+    "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001252889&page=7",
+    "signatura": "núm. 134, p. 7"
+   },
+   "foco": "5% 100%"
+  },
+  {
+   "id": "1944-tomas-noblejas-lucendo",
+   "tipo": "prensa",
+   "titulo": "Tomás Noblejas Lucendo, expulsado de Falange",
+   "fecha": "1944-01-20",
+   "lugar": "tomelloso",
+   "personas": [
+    "tomas-noblejas"
+   ],
+   "imagen": "documentos/recortes/1944-tomas-noblejas-lucendo.jpg",
+   "transcripcion": "16. Expulsión del afiliado Tomás Noblejas Lucendo, de la Jefatura Local de Tomelloso.",
+   "contexto": "El boletín publica su expulsión como afiliado de la Jefatura Local de Tomelloso, sin decir el motivo.",
+   "certeza": "hipotesis",
+   "pariente": "miguel",
+   "fuente": {
+    "nombre": "Boletín del Movimiento de Falange Española Tradicionalista y de las J.O.N.S., en la Biblioteca Virtual de Prensa Histórica",
+    "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=8279359&posicion=13&presentacion=pagina",
+    "signatura": "núm. 206, p. 13 (página impresa 2.435)"
+   }
+  },
+  {
+   "id": "1994-isabel-noblejas-lucendo",
+   "tipo": "prensa",
+   "titulo": "Isabel Noblejas Lucendo, 95 años",
+   "fecha": "1995-01",
+   "lugar": "tomelloso",
+   "personas": [
+    "isabel-noblejas"
+   ],
+   "imagen": "documentos/recortes/1994-isabel-noblejas-lucendo.jpg",
+   "transcripcion": "El 19 de diciembre, Isabel Noblejas Lucendo de 95 años.",
+   "contexto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
+   "certeza": "hipotesis",
+   "pariente": "miguel",
+   "fuente": {
+    "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha",
+    "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001821285&page=2",
+    "signatura": "núm. 55, 6-19 de enero de 1995, p. 2"
+   }
+  },
+  {
+   "id": "1993-carmen-garcia-pertusa",
+   "tipo": "prensa",
+   "titulo": "Mª Carmen García Pertusa, 59 años",
+   "fecha": "1993-11",
+   "lugar": "tomelloso",
+   "personas": [],
+   "imagen": "documentos/recortes/1993-carmen-garcia-pertusa.jpg",
+   "transcripcion": "El día 16 de octubre, Mª Carmen García Pertusa, de 59 años.",
+   "contexto": "Murió el 16 de octubre de 1993, así que nació hacia 1934. Se llama igual que Carmen y el periódico es de Tomelloso, pero falta que la familia confirme que es ella.",
+   "certeza": "hipotesis",
+   "posible": "carmen-garcia",
+   "fuente": {
+    "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha",
+    "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001824426&page=2",
+    "signatura": "núm. 27, noviembre de 1993, p. 2"
+   }
+  },
+  {
+   "id": "1988-juan-antonio-izquierdo",
+   "tipo": "prensa",
+   "titulo": "Juan Antonio Izquierdo Culebras, donante de sangre",
+   "fecha": "1988-07-01",
+   "lugar": "tomelloso",
+   "personas": [],
+   "imagen": "documentos/recortes/1988-juan-antonio-izquierdo.jpg",
+   "transcripcion": "Juan Antonio Izquierdo Culebras",
+   "contexto": "Su nombre está en la lista de 123 donantes homenajeados por la Hermandad de Donantes de Sangre de Tomelloso. Coinciden el nombre y los dos apellidos; falta que la familia lo confirme.",
+   "certeza": "hipotesis",
+   "posible": "juan-antonio",
+   "fuente": {
+    "nombre": "Pasos, en la Biblioteca Virtual de Castilla-La Mancha",
+    "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0002901522&page=20",
+    "signatura": "núm. 53, p. 20"
+   },
+   "foco": "0% 50%"
+  },
+  {
+   "id": "1920-culebras-perez-boletin",
+   "tipo": "prensa",
+   "titulo": "Perpetuo Honesto Culebras Pérez en el Boletín Oficial",
+   "fecha": "1920-02-23",
+   "lugar": "tomelloso",
+   "personas": [
+    "perpetuo"
+   ],
+   "imagen": "documentos/recortes/1920-culebras-perez-boletin.jpg",
+   "transcripcion": "Perpétuo Honesto Culebras Pérez, de 30 años de edad, hijo de José y de Guillerma, casado, herrero, natural de Barrás (Albacete), domiciliado últimamente en Tomelloso, cuyo actual paradero se ignora…",
+   "contexto": "Es el mismo aviso que salió cuatro días después en El Pueblo Manchego, pero aquí le ponen 30 años y no 39. Uno de los dos es una errata: su partida de bautismo lo aclararía.",
+   "certeza": "probable",
+   "fuente": {
+    "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha",
+    "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001373586&page=8",
+    "signatura": "23 de febrero de 1920, p. 8"
+   },
+   "foco": "0% 0%"
+  },
+  {
+   "id": "1941-francisco-castellanos-navarro",
+   "tipo": "militar",
+   "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
+   "fecha": "1941-11-14",
+   "personas": [],
+   "contexto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La ficha no dice de qué pueblo era: es solo una pista.",
+   "certeza": "hipotesis",
+   "posible": "francisco",
+   "fuente": {
+    "nombre": "Buscar Combatientes",
+    "url": "https://buscar.combatientes.es/resultados/Francisco/Castellanos/Navarro",
+    "signatura": "causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960"
+   }
   }
  ],
  "apellidos": [
@@ -2593,6 +2853,17 @@
       "url": "https://lavozdetomelloso.com/32008/altercados_disputas"
      },
      "documento": "lavoz-galeras"
+    },
+    {
+     "anio": 1988,
+     "titulo": "Juan Antonio Izquierdo Culebras, donante de sangre",
+     "texto": "Su nombre está en la lista de 123 donantes homenajeados por la Hermandad de Donantes de Sangre de Tomelloso. Coinciden el nombre y los dos apellidos; falta que la familia lo confirme.",
+     "fuente": {
+      "nombre": "Pasos, en la Biblioteca Virtual de Castilla-La Mancha, núm. 53, p. 20",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0002901522&page=20",
+      "signatura": "núm. 53, p. 20"
+     },
+     "documento": "1988-juan-antonio-izquierdo"
     }
    ]
   },
@@ -2637,6 +2908,17 @@
      "documento": "1920-culebras-perez-tomelloso"
     },
     {
+     "anio": 1920,
+     "titulo": "Perpetuo Honesto Culebras Pérez en el Boletín Oficial",
+     "texto": "Es el mismo aviso que salió cuatro días después en El Pueblo Manchego, pero aquí le ponen 30 años y no 39. Uno de los dos es una errata: su partida de bautismo lo aclararía.",
+     "fuente": {
+      "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, 23 de febrero de 1920, p. 8",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001373586&page=8",
+      "signatura": "23 de febrero de 1920, p. 8"
+     },
+     "documento": "1920-culebras-perez-boletin"
+    },
+    {
      "anio": 1932,
      "titulo": "Abraham Pérez Culebras, de Barrax",
      "texto": "Recibe la ayuda del Estado a las familias numerosas. Vivía en la calle Calvario de Barrax. Lleva los apellidos Pérez y Culebras, los mismos que la bisabuela Emiliana pero en otro orden. Coincide el apellido, pero no hay prueba de parentesco.",
@@ -2645,6 +2927,17 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1932/077/A01938-01942.pdf"
      },
      "documento": "1932-perez-culebras-barrax"
+    },
+    {
+     "anio": 1988,
+     "titulo": "Juan Antonio Izquierdo Culebras, donante de sangre",
+     "texto": "Su nombre está en la lista de 123 donantes homenajeados por la Hermandad de Donantes de Sangre de Tomelloso. Coinciden el nombre y los dos apellidos; falta que la familia lo confirme.",
+     "fuente": {
+      "nombre": "Pasos, en la Biblioteca Virtual de Castilla-La Mancha, núm. 53, p. 20",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0002901522&page=20",
+      "signatura": "núm. 53, p. 20"
+     },
+     "documento": "1988-juan-antonio-izquierdo"
     }
    ]
   },
@@ -2720,6 +3013,17 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1945/135/A03962-03963.pdf"
      },
      "documento": "1945-garcia-pertusa"
+    },
+    {
+     "anio": 1993,
+     "titulo": "Mª Carmen García Pertusa, 59 años",
+     "texto": "Murió el 16 de octubre de 1993, así que nació hacia 1934. Se llama igual que Carmen y el periódico es de Tomelloso, pero falta que la familia confirme que es ella.",
+     "fuente": {
+      "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha, núm. 27, noviembre de 1993, p. 2",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001824426&page=2",
+      "signatura": "núm. 27, noviembre de 1993, p. 2"
+     },
+     "documento": "1993-carmen-garcia-pertusa"
     }
    ]
   },
@@ -2752,6 +3056,17 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1945/135/A03962-03963.pdf"
      },
      "documento": "1945-garcia-pertusa"
+    },
+    {
+     "anio": 1993,
+     "titulo": "Mª Carmen García Pertusa, 59 años",
+     "texto": "Murió el 16 de octubre de 1993, así que nació hacia 1934. Se llama igual que Carmen y el periódico es de Tomelloso, pero falta que la familia confirme que es ella.",
+     "fuente": {
+      "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha, núm. 27, noviembre de 1993, p. 2",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001824426&page=2",
+      "signatura": "núm. 27, noviembre de 1993, p. 2"
+     },
+     "documento": "1993-carmen-garcia-pertusa"
     }
    ]
   },
@@ -2798,6 +3113,17 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1940/143/A03512-03513.pdf"
      },
      "documento": "1940-castellanos-navarro"
+    },
+    {
+     "anio": 1941,
+     "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
+     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La ficha no dice de qué pueblo era: es solo una pista.",
+     "fuente": {
+      "nombre": "Buscar Combatientes, causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960",
+      "url": "https://buscar.combatientes.es/resultados/Francisco/Castellanos/Navarro",
+      "signatura": "causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960"
+     },
+     "documento": "1941-francisco-castellanos-navarro"
     },
     {
      "anio": 1943,
@@ -2853,7 +3179,7 @@
     {
      "anio": 1939,
      "titulo": "Quintín Algaba Gagarriga, panadero de Tomelloso",
-     "texto": "Nacido y vecino de Tomelloso, casado, de 35 años. Murió fusilado en Alcázar de San Juan. Es el único Algaba de Tomelloso encontrado hasta ahora. Coincide el apellido, pero no hay prueba de parentesco.",
+     "texto": "Nacido y vecino de Tomelloso, casado, de 35 años. Murió fusilado en Alcázar de San Juan. Coincide el apellido, pero no hay prueba de parentesco.",
      "fuente": {
       "nombre": "Mapas de Memoria, listado de todas las fosas de Ciudad Real, p. 10",
       "url": "https://www.mapasdememoria.com/wp-content/uploads/2020/12/Listado-de-Todas-Las-Fosas.pdf"
@@ -2869,6 +3195,17 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1941/286/A07909-07920.pdf"
      },
      "documento": "1941-algaba-cordero"
+    },
+    {
+     "anio": 1943,
+     "titulo": "Anselmo Algaba Sierra, mozo de Tomelloso",
+     "texto": "Está en la lista de mozos de Tomelloso citados para el alistamiento, porque no se conocía su domicilio. Lleva los mismos dos apellidos que Josefa, en el mismo pueblo, y su padre también se llama Luis: podría ser su hermano. Si lo es, la madre de los dos se llamaba Antonia Sierra. Falta comprobarlo con la partida de Josefa.",
+     "fuente": {
+      "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 64, p. 6",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001226980&page=6",
+      "signatura": "núm. 64, p. 6"
+     },
+     "documento": "1943-anselmo-algaba-sierra"
     }
    ]
   },
@@ -2909,6 +3246,28 @@
      "documento": "1922-miguel-noblejas-juez"
     },
     {
+     "anio": 1932,
+     "titulo": "Licencia de caza de Miguel Noblejas Lucendo",
+     "texto": "El Gobierno civil le concede una licencia de caza el 1 de febrero de 1932. Es vecino de Tomelloso y la casilla de la edad está en blanco. Coinciden los dos apellidos y el pueblo.",
+     "fuente": {
+      "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 40, p. 5, registro 2230",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001287080&page=5",
+      "signatura": "núm. 40, p. 5, registro 2230"
+     },
+     "documento": "1932-miguel-noblejas-lucendo"
+    },
+    {
+     "anio": 1933,
+     "titulo": "Tomás Noblejas Lucendo, guardia municipal",
+     "texto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. Lleva los mismos dos apellidos que Miguel y vive en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
+     "fuente": {
+      "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 99, p. 3",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001177308&page=3",
+      "signatura": "núm. 99, p. 3"
+     },
+     "documento": "1933-tomas-noblejas-lucendo"
+    },
+    {
      "anio": 1937,
      "titulo": "Francisco Noblejas Sánchez, guardia de Seguridad y Asalto",
      "texto": "Está en la relación de ascensos del cuerpo durante la guerra. Coincide el apellido, pero no hay prueba de parentesco.",
@@ -2919,6 +3278,17 @@
      "documento": "1937-noblejas-sanchez"
     },
     {
+     "anio": 1939,
+     "titulo": "Tomás Noblejas Lucendo en la plantilla del Ayuntamiento",
+     "texto": "Sigue de guardia municipal en Tomelloso. Lo nombraron el 25 de enero de 1930 y cobra 2.750 pesetas.",
+     "fuente": {
+      "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 134, p. 7",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001252889&page=7",
+      "signatura": "núm. 134, p. 7"
+     },
+     "documento": "1939-tomas-noblejas-lucendo"
+    },
+    {
      "anio": 1940,
      "titulo": "Tomás Maeso Noblejas, jornalero de Manzanares",
      "texto": "Tenía 26 años y murió fusilado. En la misma lista hay otros dos vecinos de Manzanares con el apellido: Alfonso Noblejas Maeso (1939) y Manuel García-Moreno Noblejas (1940). Coincide el apellido, pero no hay prueba de parentesco.",
@@ -2927,6 +3297,28 @@
       "url": "https://www.mapasdememoria.com/wp-content/uploads/2020/12/Listado-de-Todas-Las-Fosas.pdf"
      },
      "documento": "1940-maeso-noblejas"
+    },
+    {
+     "anio": 1944,
+     "titulo": "Tomás Noblejas Lucendo, expulsado de Falange",
+     "texto": "El boletín publica su expulsión como afiliado de la Jefatura Local de Tomelloso, sin decir el motivo.",
+     "fuente": {
+      "nombre": "Boletín del Movimiento de Falange Española Tradicionalista y de las J.O.N.S., en la Biblioteca Virtual de Prensa Histórica, núm. 206, p. 13 (página impresa 2.435)",
+      "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=8279359&posicion=13&presentacion=pagina",
+      "signatura": "núm. 206, p. 13 (página impresa 2.435)"
+     },
+     "documento": "1944-tomas-noblejas-lucendo"
+    },
+    {
+     "anio": 1995,
+     "titulo": "Isabel Noblejas Lucendo, 95 años",
+     "texto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
+     "fuente": {
+      "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha, núm. 55, 6-19 de enero de 1995, p. 2",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001821285&page=2",
+      "signatura": "núm. 55, 6-19 de enero de 1995, p. 2"
+     },
+     "documento": "1994-isabel-noblejas-lucendo"
     }
    ]
   },
@@ -3087,6 +3479,17 @@
      "documento": "1940-castellanos-navarro"
     },
     {
+     "anio": 1941,
+     "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
+     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La ficha no dice de qué pueblo era: es solo una pista.",
+     "fuente": {
+      "nombre": "Buscar Combatientes, causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960",
+      "url": "https://buscar.combatientes.es/resultados/Francisco/Castellanos/Navarro",
+      "signatura": "causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960"
+     },
+     "documento": "1941-francisco-castellanos-navarro"
+    },
+    {
      "anio": 1943,
      "titulo": "Juan Castellanos Navarro, guardia civil",
      "texto": "Su nombre figura en una relación de pensiones para familiares de guardias y militares. Lleva los mismos dos apellidos que el bisabuelo Francisco, pero no hay prueba de parentesco.",
@@ -3136,6 +3539,61 @@
       "url": "https://archive.org/details/ElPuebloManchego_VI_1532_19160226"
      },
      "documento": "1916-pedro-lucendo"
+    },
+    {
+     "anio": 1932,
+     "titulo": "Licencia de caza de Miguel Noblejas Lucendo",
+     "texto": "El Gobierno civil le concede una licencia de caza el 1 de febrero de 1932. Es vecino de Tomelloso y la casilla de la edad está en blanco. Coinciden los dos apellidos y el pueblo.",
+     "fuente": {
+      "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 40, p. 5, registro 2230",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001287080&page=5",
+      "signatura": "núm. 40, p. 5, registro 2230"
+     },
+     "documento": "1932-miguel-noblejas-lucendo"
+    },
+    {
+     "anio": 1933,
+     "titulo": "Tomás Noblejas Lucendo, guardia municipal",
+     "texto": "Recibe una licencia gratuita de armas por su cargo en Tomelloso. Lleva los mismos dos apellidos que Miguel y vive en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
+     "fuente": {
+      "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 99, p. 3",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001177308&page=3",
+      "signatura": "núm. 99, p. 3"
+     },
+     "documento": "1933-tomas-noblejas-lucendo"
+    },
+    {
+     "anio": 1939,
+     "titulo": "Tomás Noblejas Lucendo en la plantilla del Ayuntamiento",
+     "texto": "Sigue de guardia municipal en Tomelloso. Lo nombraron el 25 de enero de 1930 y cobra 2.750 pesetas.",
+     "fuente": {
+      "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 134, p. 7",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001252889&page=7",
+      "signatura": "núm. 134, p. 7"
+     },
+     "documento": "1939-tomas-noblejas-lucendo"
+    },
+    {
+     "anio": 1944,
+     "titulo": "Tomás Noblejas Lucendo, expulsado de Falange",
+     "texto": "El boletín publica su expulsión como afiliado de la Jefatura Local de Tomelloso, sin decir el motivo.",
+     "fuente": {
+      "nombre": "Boletín del Movimiento de Falange Española Tradicionalista y de las J.O.N.S., en la Biblioteca Virtual de Prensa Histórica, núm. 206, p. 13 (página impresa 2.435)",
+      "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=8279359&posicion=13&presentacion=pagina",
+      "signatura": "núm. 206, p. 13 (página impresa 2.435)"
+     },
+     "documento": "1944-tomas-noblejas-lucendo"
+    },
+    {
+     "anio": 1995,
+     "titulo": "Isabel Noblejas Lucendo, 95 años",
+     "texto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
+     "fuente": {
+      "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha, núm. 55, 6-19 de enero de 1995, p. 2",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001821285&page=2",
+      "signatura": "núm. 55, 6-19 de enero de 1995, p. 2"
+     },
+     "documento": "1994-isabel-noblejas-lucendo"
     }
    ]
   },
@@ -3175,6 +3633,17 @@
      "documento": "1920-culebras-perez-tomelloso"
     },
     {
+     "anio": 1920,
+     "titulo": "Perpetuo Honesto Culebras Pérez en el Boletín Oficial",
+     "texto": "Es el mismo aviso que salió cuatro días después en El Pueblo Manchego, pero aquí le ponen 30 años y no 39. Uno de los dos es una errata: su partida de bautismo lo aclararía.",
+     "fuente": {
+      "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, 23 de febrero de 1920, p. 8",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001373586&page=8",
+      "signatura": "23 de febrero de 1920, p. 8"
+     },
+     "documento": "1920-culebras-perez-boletin"
+    },
+    {
      "anio": 1932,
      "titulo": "Abraham Pérez Culebras, de Barrax",
      "texto": "Recibe la ayuda del Estado a las familias numerosas. Vivía en la calle Calvario de Barrax. Lleva los apellidos Pérez y Culebras, los mismos que la bisabuela Emiliana pero en otro orden. Coincide el apellido, pero no hay prueba de parentesco.",
@@ -3189,7 +3658,19 @@
   {
    "nombre": "Sierra",
    "persona": "josefa",
-   "menciones": []
+   "menciones": [
+    {
+     "anio": 1943,
+     "titulo": "Anselmo Algaba Sierra, mozo de Tomelloso",
+     "texto": "Está en la lista de mozos de Tomelloso citados para el alistamiento, porque no se conocía su domicilio. Lleva los mismos dos apellidos que Josefa, en el mismo pueblo, y su padre también se llama Luis: podría ser su hermano. Si lo es, la madre de los dos se llamaba Antonia Sierra. Falta comprobarlo con la partida de Josefa.",
+     "fuente": {
+      "nombre": "Boletín Oficial de la Provincia de Ciudad Real, en la Biblioteca Virtual de Castilla-La Mancha, núm. 64, p. 6",
+      "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001226980&page=6",
+      "signatura": "núm. 64, p. 6"
+     },
+     "documento": "1943-anselmo-algaba-sierra"
+    }
+   ]
   },
   {
    "nombre": "Chaparro",
@@ -3220,24 +3701,36 @@
  ],
  "preguntas": [
   {
-   "persona": "emilia",
-   "texto": "¿El padre de Emilia Lozano Chaparro se llamaba Venancio (o Benancio)? ¿Tenía ella un hermano Antonio que murió en Valencia?"
+   "persona": "carmen-garcia",
+   "texto": "¿La abuela Carmen García Pertusa murió el 16 de octubre de 1993, con 59 años? ¿Dónde nació?"
   },
   {
    "persona": "miguel",
    "texto": "¿Miguel Noblejas nació en Argamasilla de Alba? ¿Murió en 1987, y con qué edad?"
   },
   {
-   "persona": "emilia-hija",
-   "texto": "¿Emilia, la hermana de la yaya Carmen, murió en 2018? ¿Se casó y tuvo hijos?"
+   "persona": "miguel",
+   "texto": "¿Miguel Noblejas Lucendo tenía dos hermanos, Tomás, guardia municipal, e Isabel, que murió en 1994 con 95 años?"
   },
   {
    "persona": "josefa",
-   "texto": "¿De qué pueblo era Josefa Algaba Sierra? ¿Cómo se llamaba su madre, la mujer de Luis Algaba?"
+   "texto": "¿La madre de Josefa Algaba Sierra se llamaba Antonia? ¿Tenía un hermano Anselmo? ¿De qué pueblo eran?"
   },
   {
    "persona": "francisco",
-   "texto": "¿Francisco Castellanos Navarro tuvo un molino en Corvera (Murcia)? ¿Tenía hermanos llamados Rafael o Juan?"
+   "texto": "¿Francisco Castellanos Navarro nació hacia 1908? ¿Lo juzgaron o estuvo preso después de la guerra? ¿Tuvo un molino en Corvera (Murcia)?"
+  },
+  {
+   "persona": "juan-antonio",
+   "texto": "¿El abuelo Juan Antonio Izquierdo Culebras era donante de sangre? ¿En qué año nació? ¿Tuvo hermanos?"
+  },
+  {
+   "persona": "emilia",
+   "texto": "¿El padre de Emilia Lozano Chaparro se llamaba Venancio (o Benancio)? ¿Tenía ella un hermano Antonio que murió en Valencia?"
+  },
+  {
+   "persona": "emilia-hija",
+   "texto": "¿Emilia, la hermana de la yaya Carmen, murió en 2018? ¿Se casó y tuvo hijos?"
   },
   {
    "persona": "juan-jose",
@@ -3254,14 +3747,6 @@
   {
    "persona": "eugenia",
    "texto": "¿De qué pueblo era Eugenia Pertusa Picazo? ¿En qué año murió?"
-  },
-  {
-   "persona": "carmen-garcia",
-   "texto": "¿En qué año y en qué pueblo nació la abuela Carmen García Pertusa?"
-  },
-  {
-   "persona": "juan-antonio",
-   "texto": "¿En qué año nació el abuelo Juan Antonio Izquierdo Culebras? ¿Tuvo hermanos?"
   }
  ]
 }
