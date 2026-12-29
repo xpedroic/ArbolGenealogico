@@ -322,7 +322,7 @@
    "apellidos": "Izquierdo García",
    "sexo": "H",
    "nacimiento": {},
-   "padre": null,
+   "padre": "juan-izquierdo",
    "madre": null,
    "certeza": "confirmado",
    "pendientes": [
@@ -352,7 +352,13 @@
     }
    ],
    "biografia": "Nació en Barrax, como sus padres y sus cuatro abuelos. Se casó en Tomelloso a los 29 años.",
-   "familysearch": "KGLN-RXC"
+   "familysearch": "KGLN-RXC",
+   "defuncion": {
+    "fecha": "1957-07-16"
+   },
+   "pendientes": [
+    "La familia tiene apuntado que murió con 74 años, pero por su partida de bautismo tenía 73."
+   ]
   },
   {
    "id": "santiago",
@@ -413,9 +419,12 @@
    "certeza": "confirmado",
    "pendientes": [
     "Averiguar si su familia venía de Almedina o de otro pueblo del Campo de Montiel.",
-    "Pedir su partida: comprobar si su madre se llamaba Antonia Sierra y si Anselmo Algaba Sierra, mozo de Tomelloso en 1943, era su hermano.",
+    "Pedir su certificado literal de defunción (enero de 2009): suele decir la fecha y el pueblo donde nació y los nombres de los padres. Aclararía si su madre era Antonia Sierra y si Anselmo Algaba Sierra, mozo de Tomelloso en 1943, era su hermano.",
     "En casa suena un tío Luis, pero no se ha dicho nada de Anselmo: aclarar qué hermanos tuvo."
-   ]
+   ],
+   "defuncion": {
+    "fecha": "2009-01"
+   }
   },
   {
    "id": "miguel",
@@ -723,28 +732,38 @@
   {
    "id": "francisco-noblejas",
    "nombre": "Francisco",
-   "apellidos": "Noblejas",
+   "apellidos": "Noblejas Serrano",
    "sexo": "H",
-   "nacimiento": {},
+   "nacimiento": {
+    "fecha": "~1861"
+   },
    "padre": null,
    "madre": null,
    "certeza": "confirmado",
    "pendientes": [
-    "Averiguar su segundo apellido."
-   ]
+    "Pedir su partida de defunción (23 de abril de 1922): suele decir el pueblo donde nació y los padres. Falta saber en qué pueblo murió."
+   ],
+   "defuncion": {
+    "fecha": "1922-04-23"
+   }
   },
   {
    "id": "luciana",
    "nombre": "Luciana",
-   "apellidos": "Lucendo",
+   "apellidos": "Lucendo Carmona",
    "sexo": "M",
-   "nacimiento": {},
+   "nacimiento": {
+    "fecha": "~1863"
+   },
    "padre": null,
    "madre": null,
    "certeza": "confirmado",
    "pendientes": [
-    "Averiguar su segundo apellido."
-   ]
+    "Pedir su partida de defunción (11 de noviembre de 1944): suele decir el pueblo donde nació y los padres. Falta saber en qué pueblo murió."
+   ],
+   "defuncion": {
+    "fecha": "1944-11-11"
+   }
   },
   {
    "id": "eusebia",
@@ -1752,6 +1771,130 @@
    "pendientes": [
     "Pedir su partida de defunción en Tomelloso, 19 de diciembre de 1994: suele decir los padres y el pueblo donde nació."
    ]
+  },
+  {
+   "id": "juan-izquierdo",
+   "nombre": "Juan",
+   "apellidos": "Izquierdo Parra",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1860"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado",
+   "defuncion": {
+    "fecha": "1918-03-29"
+   },
+   "pendientes": [
+    "Pedir su partida de defunción (29 de marzo de 1918): suele decir el pueblo donde nació, los padres y el nombre de su mujer, de apellido García."
+   ]
+  },
+  {
+   "id": "antonia-noblejas",
+   "nombre": "Antonia",
+   "apellidos": "Noblejas Lucendo",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1898"
+   },
+   "padre": "francisco-noblejas",
+   "madre": "luciana",
+   "certeza": "confirmado",
+   "defuncion": {
+    "fecha": "1976-08-04"
+   }
+  },
+  {
+   "id": "bernardino",
+   "nombre": "Bernardino",
+   "apellidos": "Jiménez Jiménez",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1899"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "confirmado",
+   "defuncion": {
+    "fecha": "1933-12-07"
+   },
+   "biografia": "Marido de Antonia Noblejas. Murió joven, con 34 años, y dejó dos hijas pequeñas."
+  },
+  {
+   "id": "luciana-jimenez",
+   "nombre": "Luciana",
+   "apellidos": "Jiménez Noblejas",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1928"
+   },
+   "padre": "bernardino",
+   "madre": "antonia-noblejas",
+   "certeza": "confirmado",
+   "defuncion": {
+    "fecha": "2009-08-07"
+   }
+  },
+  {
+   "id": "dolores-jimenez",
+   "nombre": "Dolores",
+   "apellidos": "Jiménez Noblejas",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1926"
+   },
+   "padre": "bernardino",
+   "madre": "antonia-noblejas",
+   "certeza": "confirmado",
+   "defuncion": {
+    "fecha": "2016-04-18"
+   }
+  },
+  {
+   "id": "eugenia-garcia",
+   "nombre": "Eugenia",
+   "apellidos": "García Pertusa",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": "santiago",
+   "madre": "eugenia",
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "~2022"
+   },
+   "biografia": "La familia la apuntó como «García Ortiz», que son los apellidos del padre. Aquí se pone García Pertusa, como su hermana Carmen.",
+   "pendientes": [
+    "Confirmar sus apellidos y el año de su muerte."
+   ]
+  },
+  {
+   "id": "santiago-garcia",
+   "nombre": "Santiago",
+   "apellidos": "García Pertusa",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": "santiago",
+   "madre": "eugenia",
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "2017"
+   },
+   "biografia": "La familia lo apuntó como «García Ortiz», que son los apellidos del padre. Aquí se pone García Pertusa, como su hermana Carmen.",
+   "pendientes": [
+    "Confirmar sus apellidos."
+   ]
+  },
+  {
+   "id": "pedro-tio",
+   "nombre": "Pedro",
+   "apellidos": "",
+   "sexo": "H",
+   "vivo": true,
+   "nacimiento": {},
+   "padre": "santiago",
+   "madre": "eugenia",
+   "certeza": "confirmado"
   }
  ],
  "uniones": [
@@ -1909,6 +2052,10 @@
    "fecha": "1801-03-22",
    "lugar": "barrax",
    "documento": "familysearch-barrax-antepasados"
+  },
+  {
+   "a": "bernardino",
+   "b": "antonia-noblejas"
   }
  ],
  "documentos": [
@@ -3715,6 +3862,18 @@
  ],
  "preguntas": [
   {
+   "persona": "santiago-garcia",
+   "texto": "Los hermanos de la abuela Carmen, Eugenia y Santiago, ¿se apellidaban García Pertusa, como ella?"
+  },
+  {
+   "persona": "francisco-noblejas",
+   "texto": "¿En qué cementerio están Francisco Noblejas Serrano y Luciana Lucendo Carmona? ¿De qué pueblo eran?"
+  },
+  {
+   "persona": "josefa",
+   "texto": "¿Con qué edad murió Josefa Algaba Sierra, en enero de 2009? ¿En qué pueblo?"
+  },
+  {
    "persona": "josefa",
    "texto": "¿Cómo se llamaba la madre de Josefa Algaba Sierra? ¿El tío Luis era hermano de Josefa? ¿Tuvo más hermanos?"
   },
@@ -3732,7 +3891,7 @@
   },
   {
    "persona": "miguel",
-   "texto": "¿Miguel Noblejas Lucendo tenía dos hermanos, Tomás, guardia municipal, e Isabel, que murió en 1994 con 95 años?"
+   "texto": "Además de Antonia, ¿Miguel Noblejas Lucendo tenía dos hermanos, Tomás, guardia municipal, e Isabel, que murió en 1994 con 95 años?"
   },
   {
    "persona": "miguel",
@@ -3752,7 +3911,7 @@
   },
   {
    "persona": "juan-jose",
-   "texto": "¿Quiénes eran los padres de Juan José Izquierdo García? ¿De qué pueblo venían?"
+   "texto": "¿Cómo se llamaba la mujer de Juan Izquierdo Parra, la madre de Juan José, de apellido García? ¿De qué pueblo venían?"
   },
   {
    "persona": "perpetuo",
