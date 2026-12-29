@@ -1859,13 +1859,13 @@
    "nacimiento": {},
    "padre": "santiago",
    "madre": "eugenia",
-   "certeza": "probable",
+   "certeza": "confirmado",
    "defuncion": {
     "fecha": "~2022"
    },
-   "biografia": "La familia la apuntó como «García Ortiz», que son los apellidos del padre. Aquí se pone García Pertusa, como su hermana Carmen.",
+   "biografia": "Hermana de la abuela Carmen, confirmado por la familia.",
    "pendientes": [
-    "Confirmar sus apellidos y el año de su muerte."
+    "Confirmar el año de su muerte: la familia cree que fue 2022."
    ]
   },
   {
@@ -1876,13 +1876,13 @@
    "nacimiento": {},
    "padre": "santiago",
    "madre": "eugenia",
-   "certeza": "probable",
+   "certeza": "confirmado",
    "defuncion": {
     "fecha": "2017"
    },
-   "biografia": "La familia lo apuntó como «García Ortiz», que son los apellidos del padre. Aquí se pone García Pertusa, como su hermana Carmen.",
+   "biografia": "Hermano de la abuela Carmen, confirmado por la familia.",
    "pendientes": [
-    "Confirmar sus apellidos."
+    "Averiguar el día en que murió, en 2017."
    ]
   },
   {
@@ -3861,10 +3861,6 @@
   }
  ],
  "preguntas": [
-  {
-   "persona": "santiago-garcia",
-   "texto": "Los hermanos de la abuela Carmen, Eugenia y Santiago, ¿se apellidaban García Pertusa, como ella?"
-  },
   {
    "persona": "francisco-noblejas",
    "texto": "¿En qué cementerio están Francisco Noblejas Serrano y Luciana Lucendo Carmona? ¿De qué pueblo eran?"
