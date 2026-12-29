@@ -354,7 +354,8 @@
    "biografia": "Nació en Barrax, como sus padres y sus cuatro abuelos. Se casó en Tomelloso a los 29 años.",
    "familysearch": "KGLN-RXC",
    "defuncion": {
-    "fecha": "1957-07-16"
+    "fecha": "1957-07-16",
+    "documento": "2026-fechas-cementerios"
    },
    "pendientes": [
     "La familia tiene apuntado que murió con 74 años, pero por su partida de bautismo tenía 73."
@@ -423,8 +424,10 @@
     "En casa suena un tío Luis, pero no se ha dicho nada de Anselmo: aclarar qué hermanos tuvo."
    ],
    "defuncion": {
-    "fecha": "2009-01"
-   }
+    "fecha": "2009-01",
+    "documento": "2026-fechas-cementerios"
+   },
+   "biografia": "Murió en enero de 2009, así que lo más probable es que naciera después de 1900."
   },
   {
    "id": "miguel",
@@ -443,7 +446,7 @@
     "lugar": "tomelloso",
     "documento": "familysearch-miguel-noblejas"
    },
-   "biografia": "La familia confirma que nació en Argamasilla de Alba y que murió en 1987.",
+   "biografia": "La familia confirma que nació en Argamasilla de Alba y que murió en 1987. Por la edad de su madre, tuvo que nacer antes de 1915.",
    "pendientes": [
     "Pedir su partida de defunción en Tomelloso, 1987: suele decir la fecha de nacimiento y los padres.",
     "Preguntar si tenía dos hermanos llamados Tomás, guardia municipal de Tomelloso, e Isabel, que murió en diciembre de 1994 con 95 años."
@@ -735,7 +738,8 @@
    "apellidos": "Noblejas Serrano",
    "sexo": "H",
    "nacimiento": {
-    "fecha": "~1861"
+    "fecha": "~1861",
+    "documento": "2026-fechas-cementerios"
    },
    "padre": null,
    "madre": null,
@@ -744,7 +748,8 @@
     "Pedir su partida de defunción (23 de abril de 1922): suele decir el pueblo donde nació y los padres. Falta saber en qué pueblo murió."
    ],
    "defuncion": {
-    "fecha": "1922-04-23"
+    "fecha": "1922-04-23",
+    "documento": "2026-fechas-cementerios"
    }
   },
   {
@@ -753,7 +758,8 @@
    "apellidos": "Lucendo Carmona",
    "sexo": "M",
    "nacimiento": {
-    "fecha": "~1863"
+    "fecha": "~1863",
+    "documento": "2026-fechas-cementerios"
    },
    "padre": null,
    "madre": null,
@@ -762,7 +768,8 @@
     "Pedir su partida de defunción (11 de noviembre de 1944): suele decir el pueblo donde nació y los padres. Falta saber en qué pueblo murió."
    ],
    "defuncion": {
-    "fecha": "1944-11-11"
+    "fecha": "1944-11-11",
+    "documento": "2026-fechas-cementerios"
    }
   },
   {
@@ -1761,13 +1768,13 @@
    },
    "padre": "francisco-noblejas",
    "madre": "luciana",
-   "certeza": "hipotesis",
+   "certeza": "probable",
    "defuncion": {
     "fecha": "1994-12-19",
     "lugar": "tomelloso",
     "documento": "1994-isabel-noblejas-lucendo"
    },
-   "biografia": "Murió con 95 años. Se la pone como hermana de Miguel porque coinciden los dos apellidos, muy poco frecuentes, y el pueblo.",
+   "biografia": "Murió con 95 años. Se la pone como hermana de Miguel porque coinciden los dos apellidos, muy poco frecuentes, y el pueblo. Las fechas también cuadran: nació un año después que Antonia.",
    "pendientes": [
     "Pedir su partida de defunción en Tomelloso, 19 de diciembre de 1994: suele decir los padres y el pueblo donde nació."
    ]
@@ -1778,13 +1785,15 @@
    "apellidos": "Izquierdo Parra",
    "sexo": "H",
    "nacimiento": {
-    "fecha": "~1860"
+    "fecha": "~1860",
+    "documento": "2026-fechas-cementerios"
    },
    "padre": null,
    "madre": null,
    "certeza": "confirmado",
    "defuncion": {
-    "fecha": "1918-03-29"
+    "fecha": "1918-03-29",
+    "documento": "2026-fechas-cementerios"
    },
    "pendientes": [
     "Pedir su partida de defunción (29 de marzo de 1918): suele decir el pueblo donde nació, los padres y el nombre de su mujer, de apellido García."
@@ -1796,13 +1805,15 @@
    "apellidos": "Noblejas Lucendo",
    "sexo": "M",
    "nacimiento": {
-    "fecha": "~1898"
+    "fecha": "~1898",
+    "documento": "2026-fechas-cementerios"
    },
    "padre": "francisco-noblejas",
    "madre": "luciana",
    "certeza": "confirmado",
    "defuncion": {
-    "fecha": "1976-08-04"
+    "fecha": "1976-08-04",
+    "documento": "2026-fechas-cementerios"
    }
   },
   {
@@ -1811,13 +1822,15 @@
    "apellidos": "Jiménez Jiménez",
    "sexo": "H",
    "nacimiento": {
-    "fecha": "~1899"
+    "fecha": "~1899",
+    "documento": "2026-fechas-cementerios"
    },
    "padre": null,
    "madre": null,
    "certeza": "confirmado",
    "defuncion": {
-    "fecha": "1933-12-07"
+    "fecha": "1933-12-07",
+    "documento": "2026-fechas-cementerios"
    },
    "biografia": "Marido de Antonia Noblejas. Murió joven, con 34 años, y dejó dos hijas pequeñas."
   },
@@ -1827,13 +1840,15 @@
    "apellidos": "Jiménez Noblejas",
    "sexo": "M",
    "nacimiento": {
-    "fecha": "~1928"
+    "fecha": "~1928",
+    "documento": "2026-fechas-cementerios"
    },
    "padre": "bernardino",
    "madre": "antonia-noblejas",
    "certeza": "confirmado",
    "defuncion": {
-    "fecha": "2009-08-07"
+    "fecha": "2009-08-07",
+    "documento": "2026-fechas-cementerios"
    }
   },
   {
@@ -1842,13 +1857,15 @@
    "apellidos": "Jiménez Noblejas",
    "sexo": "M",
    "nacimiento": {
-    "fecha": "~1926"
+    "fecha": "~1926",
+    "documento": "2026-fechas-cementerios"
    },
    "padre": "bernardino",
    "madre": "antonia-noblejas",
    "certeza": "confirmado",
    "defuncion": {
-    "fecha": "2016-04-18"
+    "fecha": "2016-04-18",
+    "documento": "2026-fechas-cementerios"
    }
   },
   {
@@ -1861,7 +1878,8 @@
    "madre": "eugenia",
    "certeza": "confirmado",
    "defuncion": {
-    "fecha": "~2022"
+    "fecha": "~2022",
+    "documento": "2026-fechas-cementerios"
    },
    "biografia": "Hermana de la abuela Carmen, confirmado por la familia.",
    "pendientes": [
@@ -1878,7 +1896,8 @@
    "madre": "eugenia",
    "certeza": "confirmado",
    "defuncion": {
-    "fecha": "2017"
+    "fecha": "2017",
+    "documento": "2026-fechas-cementerios"
    },
    "biografia": "Hermano de la abuela Carmen, confirmado por la familia.",
    "pendientes": [
@@ -2164,6 +2183,10 @@
     "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive",
     "url": "https://archive.org/details/ElPuebloManchego_XII_3409_19220523",
     "signatura": "núm. 3409"
+   },
+   "descartado": {
+    "persona": "miguel",
+    "motivo": "Este hombre llevaba treinta años de campaña en 1922, así que ya trabajaba en 1892. Los padres de Miguel nacieron hacia 1861 y 1863, y él murió en 1987: no cuadra."
    }
   },
   {
@@ -2207,12 +2230,15 @@
    "certeza": "hipotesis",
    "titulo": "Josefa Algaba firma por la neutralidad",
    "lugar": "almedina",
-   "posible": "josefa",
    "contexto": "Es una de las vecinas de Almedina que firman la campaña «Las manchegas y la neutralidad», para que España no entrara en la Primera Guerra Mundial. Se llama como la bisabuela Josefa, pero la lista no da el segundo apellido.",
    "fuente": {
     "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive",
     "url": "https://archive.org/details/ElPuebloManchego_VII_1909_19170525",
     "signatura": "núm. 1909"
+   },
+   "descartado": {
+    "persona": "josefa",
+    "motivo": "Josefa murió en 2009. Para firmar en 1917 como vecina adulta tendría que haber vivido unos 110 años."
    }
   },
   {
@@ -2272,12 +2298,15 @@
    "imagen": "documentos/recortes/1902-garcia-ortiz.jpg",
    "certeza": "hipotesis",
    "titulo": "Santiago García Ortiz, de Burguillos",
-   "posible": "santiago",
    "contexto": "Aparece en una lista de reclamaciones pendientes en la Delegación de Hacienda de Toledo. Se llama igual que el bisabuelo, pero es de Burguillos: lo más probable es que sea otra persona.",
    "fuente": {
     "nombre": "Gaceta de Madrid",
     "url": "https://www.boe.es/datos/pdfs/BOE//1902/112/A00329-00332.pdf",
     "signatura": "núm. 112, p. 330"
+   },
+   "descartado": {
+    "persona": "santiago",
+    "motivo": "Era de Burguillos (Toledo) y ya reclamaba a Hacienda en 1902. El bisabuelo Santiago tuvo a su hija Carmen hacia 1934: por edad y por lugar no cuadra."
    }
   },
   {
@@ -2325,6 +2354,10 @@
     "nombre": "Gaceta de Madrid",
     "url": "https://www.boe.es/datos/pdfs/BOE//1882/039/A00538-00538.pdf",
     "signatura": "núm. 39, p. 538"
+   },
+   "descartado": {
+    "persona": "miguel",
+    "motivo": "Miguel murió en 1987 y su madre nació hacia 1863. En 1882 no podía haber nacido o era un recién nacido."
    }
   },
   {
@@ -2355,6 +2388,10 @@
     "nombre": "Gaceta de Madrid",
     "url": "https://www.boe.es/datos/pdfs/BOE//1900/114/A00411-00411.pdf",
     "signatura": "núm. 114, p. 411"
+   },
+   "descartado": {
+    "persona": "luciana",
+    "motivo": "Era una niña de 3 años que murió en 1900. La tatarabuela Luciana nació hacia 1863 y murió en 1944."
    }
   },
   {
@@ -2370,6 +2407,10 @@
     "nombre": "Gaceta de Madrid",
     "url": "https://www.boe.es/datos/pdfs/BOE//1935/093/A00077-00080.pdf",
     "signatura": "núm. 93, p. 79"
+   },
+   "descartado": {
+    "persona": "josefa",
+    "motivo": "Su segundo apellido es Frías y ya era viuda en 1935 de otro hombre. La bisabuela era Algaba Sierra y su marido, Francisco Castellanos."
    }
   },
   {
@@ -2385,6 +2426,10 @@
     "nombre": "Boletín Oficial del Estado",
     "url": "https://www.boe.es/datos/pdfs/BOE//1941/286/A07909-07920.pdf",
     "signatura": "núm. 286, p. 7914"
+   },
+   "descartado": {
+    "persona": "josefa",
+    "motivo": "Su segundo apellido es Cordero, tenía otro marido y un hijo soldado en la guerra. La bisabuela era Algaba Sierra."
    }
   },
   {
@@ -2425,7 +2470,7 @@
    "imagen": "documentos/recortes/1942-garcia-pertusa.jpg",
    "certeza": "hipotesis",
    "titulo": "Francisco García Pertusa, albañil",
-   "contexto": "Casado y vecino de Benejúzar (Alicante). Sale en una lista de vecinos de la provincia, en la sección de Administración de Justicia. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+   "contexto": "Casado y vecino de Benejúzar (Alicante). Sale en una lista de vecinos de la provincia, en la sección de Administración de Justicia. Lleva los mismos dos apellidos que la abuela Carmen, pero no está entre los hermanos que recuerda la familia.",
    "fuente": {
     "nombre": "Boletín Oficial del Estado",
     "url": "https://www.boe.es/datos/pdfs/BOE//1942/027/C00559-00574.pdf",
@@ -2440,7 +2485,7 @@
    "imagen": "documentos/recortes/1945-garcia-pertusa.jpg",
    "certeza": "hipotesis",
    "titulo": "José García Pertusa, portero en Albacete",
-   "contexto": "Portero de la Delegación de Trabajo de Albacete, fallecido el 11 de enero de 1945. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+   "contexto": "Portero de la Delegación de Trabajo de Albacete, fallecido el 11 de enero de 1945. Lleva los mismos dos apellidos que la abuela Carmen, pero no está entre los hermanos que recuerda la familia.",
    "fuente": {
     "nombre": "Boletín Oficial del Estado",
     "url": "https://www.boe.es/datos/pdfs/BOE//1945/135/A03962-03963.pdf",
@@ -2895,7 +2940,7 @@
    ],
    "imagen": "documentos/recortes/1994-isabel-noblejas-lucendo.jpg",
    "transcripcion": "El 19 de diciembre, Isabel Noblejas Lucendo de 95 años.",
-   "contexto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
+   "contexto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Por edad encaja: nació un año después que Antonia, la hermana de Miguel que la familia sí conoce. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
    "certeza": "hipotesis",
    "pariente": "miguel",
    "fuente": {
@@ -2969,13 +3014,38 @@
    "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
    "fecha": "1941-11-14",
    "personas": [],
-   "contexto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació.",
+   "contexto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació. Por edad encajaría como marido de Josefa, que murió en 2009.",
    "certeza": "hipotesis",
    "posible": "francisco",
    "fuente": {
     "nombre": "Buscar Combatientes",
     "url": "https://buscar.combatientes.es/resultados/Francisco/Castellanos/Navarro",
     "signatura": "causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960"
+   }
+  },
+  {
+   "id": "2026-fechas-cementerios",
+   "tipo": "otro",
+   "titulo": "Fechas tomadas de cementerios y fotos",
+   "fecha": "2026-12",
+   "personas": [
+    "juan-izquierdo",
+    "francisco-noblejas",
+    "bernardino",
+    "luciana",
+    "emiliana",
+    "antonia-noblejas",
+    "josefa",
+    "luciana-jimenez",
+    "dolores-jimenez",
+    "santiago-garcia",
+    "eugenia-garcia"
+   ],
+   "certeza": "confirmado",
+   "transcripcion": "Juan Izquierdo Parra, 29-3-1918, 58 años. Francisco Noblejas Serrano, 23-4-1922, 61 años. Bernardino Jiménez Jiménez, 7-12-1933, 34 años. Luciana Lucendo Carmona, 11-11-1944, 81 años. Emiliana Culebras Pérez, 16-7-1957, 74 años. Antonia Noblejas Lucendo, 4-8-1976, 78 años. Josefa Algaba Sierra, enero de 2009. Luciana Jiménez Noblejas, 7-8-2009, 81 años. Dolores Jiménez Noblejas, 18-4-2016, 90 años. Santiago García Pertusa, 2017. Eugenia García Pertusa, 2022 (sin seguridad).",
+   "contexto": "La familia ha recogido estas fechas en cementerios y en fotos. Los años de nacimiento están calculados con la edad al morir, así que pueden bailar un año. Falta añadir las fotos de las lápidas.",
+   "fuente": {
+    "nombre": "Recogido por la familia, diciembre de 2026"
    }
   }
  ],
@@ -3158,7 +3228,7 @@
     {
      "anio": 1942,
      "titulo": "Francisco García Pertusa, albañil",
-     "texto": "Casado y vecino de Benejúzar (Alicante). Sale en una lista de vecinos de la provincia, en la sección de Administración de Justicia. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+     "texto": "Casado y vecino de Benejúzar (Alicante). Sale en una lista de vecinos de la provincia, en la sección de Administración de Justicia. Lleva los mismos dos apellidos que la abuela Carmen, pero no está entre los hermanos que recuerda la familia.",
      "fuente": {
       "nombre": "Boletín Oficial del Estado, núm. 27, p. 564",
       "url": "https://www.boe.es/datos/pdfs/BOE//1942/027/C00559-00574.pdf"
@@ -3168,7 +3238,7 @@
     {
      "anio": 1945,
      "titulo": "José García Pertusa, portero en Albacete",
-     "texto": "Portero de la Delegación de Trabajo de Albacete, fallecido el 11 de enero de 1945. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+     "texto": "Portero de la Delegación de Trabajo de Albacete, fallecido el 11 de enero de 1945. Lleva los mismos dos apellidos que la abuela Carmen, pero no está entre los hermanos que recuerda la familia.",
      "fuente": {
       "nombre": "Boletín Oficial del Estado, núm. 135, p. 3963",
       "url": "https://www.boe.es/datos/pdfs/BOE//1945/135/A03962-03963.pdf"
@@ -3201,7 +3271,7 @@
     {
      "anio": 1942,
      "titulo": "Francisco García Pertusa, albañil",
-     "texto": "Casado y vecino de Benejúzar (Alicante). Sale en una lista de vecinos de la provincia, en la sección de Administración de Justicia. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+     "texto": "Casado y vecino de Benejúzar (Alicante). Sale en una lista de vecinos de la provincia, en la sección de Administración de Justicia. Lleva los mismos dos apellidos que la abuela Carmen, pero no está entre los hermanos que recuerda la familia.",
      "fuente": {
       "nombre": "Boletín Oficial del Estado, núm. 27, p. 564",
       "url": "https://www.boe.es/datos/pdfs/BOE//1942/027/C00559-00574.pdf"
@@ -3211,7 +3281,7 @@
     {
      "anio": 1945,
      "titulo": "José García Pertusa, portero en Albacete",
-     "texto": "Portero de la Delegación de Trabajo de Albacete, fallecido el 11 de enero de 1945. Lleva los mismos dos apellidos que la abuela Carmen, pero no hay prueba de parentesco.",
+     "texto": "Portero de la Delegación de Trabajo de Albacete, fallecido el 11 de enero de 1945. Lleva los mismos dos apellidos que la abuela Carmen, pero no está entre los hermanos que recuerda la familia.",
      "fuente": {
       "nombre": "Boletín Oficial del Estado, núm. 135, p. 3963",
       "url": "https://www.boe.es/datos/pdfs/BOE//1945/135/A03962-03963.pdf"
@@ -3278,7 +3348,7 @@
     {
      "anio": 1941,
      "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
-     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació.",
+     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació. Por edad encajaría como marido de Josefa, que murió en 2009.",
      "fuente": {
       "nombre": "Buscar Combatientes, causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960",
       "url": "https://buscar.combatientes.es/resultados/Francisco/Castellanos/Navarro",
@@ -3473,7 +3543,7 @@
     {
      "anio": 1995,
      "titulo": "Isabel Noblejas Lucendo, 95 años",
-     "texto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
+     "texto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Por edad encaja: nació un año después que Antonia, la hermana de Miguel que la familia sí conoce. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
      "fuente": {
       "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha, núm. 55, 6-19 de enero de 1995, p. 2",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001821285&page=2",
@@ -3642,7 +3712,7 @@
     {
      "anio": 1941,
      "titulo": "Francisco Castellanos Navarro, juzgado en Alcázar de San Juan",
-     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació.",
+     "texto": "Un hombre de 33 años con este nombre fue juzgado en Alcázar de San Juan por auxilio a la rebelión, así que nació hacia 1908. Hay también un expediente a este nombre en los batallones disciplinarios de trabajadores, que puede ser de otra persona. La familia cuenta que Francisco estuvo preso durante la guerra, pero este juicio es posterior y la ficha no dice de qué pueblo era: falta saber en qué año nació. Por edad encajaría como marido de Josefa, que murió en 2009.",
      "fuente": {
       "nombre": "Buscar Combatientes, causa 3288/41; Archivo General Militar de Guadalajara, caja 302391, exp. 34960",
       "url": "https://buscar.combatientes.es/resultados/Francisco/Castellanos/Navarro",
@@ -3675,7 +3745,7 @@
   {
    "nombre": "Lucendo",
    "persona": "luciana",
-   "origen": "De origen incierto y muy poco frecuente: aparece sobre todo en Madrid y en la provincia de Ciudad Real. Al ser tan raro, es una buena pista para buscar. En esta familia apunta a Argamasilla de Alba: allí pudo nacer el bisabuelo Miguel, y en 1916 había un Pedro Lucendo en su ayuntamiento.",
+   "origen": "De origen incierto y muy poco frecuente: aparece sobre todo en Madrid y en la provincia de Ciudad Real. Al ser tan raro, es una buena pista para buscar. En esta familia apunta a Argamasilla de Alba: allí nació el bisabuelo Miguel, y en 1916 había un Pedro Lucendo en su ayuntamiento.",
    "fuente": {
     "nombre": "Instituto de Historia Familiar, «Lucendo»",
     "url": "https://www.heraldicafamiliar.com/lucendo/"
@@ -3748,7 +3818,7 @@
     {
      "anio": 1995,
      "titulo": "Isabel Noblejas Lucendo, 95 años",
-     "texto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
+     "texto": "Murió en Tomelloso el 19 de diciembre de 1994, así que nació hacia 1899. Lleva los mismos dos apellidos que Miguel: podría ser su hermana. Por edad encaja: nació un año después que Antonia, la hermana de Miguel que la familia sí conoce. Su partida de defunción diría el nombre de los padres y el pueblo donde nació.",
      "fuente": {
       "nombre": "El Periódico del Común de La Mancha, en la Biblioteca Virtual de Castilla-La Mancha, núm. 55, 6-19 de enero de 1995, p. 2",
       "url": "https://ceclmdigital.uclm.es/viewer.vm?id=0001821285&page=2",
@@ -3879,7 +3949,7 @@
   },
   {
    "persona": "francisco",
-   "texto": "¿En qué año nació Francisco Castellanos Navarro? ¿Dónde estuvo preso, y quién lo detuvo?"
+   "texto": "¿Qué fecha y qué edad pone en la lápida de Francisco Castellanos Navarro? ¿Dónde estuvo preso, y quién lo detuvo?"
   },
   {
    "persona": "francisco",
@@ -3891,7 +3961,7 @@
   },
   {
    "persona": "miguel",
-   "texto": "¿A Miguel Noblejas le gustaba cazar? ¿Con qué edad murió?"
+   "texto": "¿Qué edad pone en la lápida de Miguel Noblejas Lucendo, que murió en 1987? ¿Le gustaba cazar?"
   },
   {
    "persona": "carmen-garcia",

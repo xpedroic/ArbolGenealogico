@@ -68,6 +68,7 @@ for (const d of D.documentos) {
     else if (P.get(x).vivo) e(`${d.id}: documento de una persona viva (${x})`);
   }
   for (const x of [d.posible, d.pariente]) if (x && (!P.has(x) || P.get(x).vivo || d.certeza !== 'hipotesis')) e(`${d.id}: «posible» o «pariente» debe ser una persona fallecida y el documento, hipótesis`);
+  if (d.descartado && (!P.has(d.descartado.persona) || !d.descartado.motivo || d.personas.length || d.posible || d.pariente)) e(`${d.id}: un descartado lleva persona y motivo, y no se enlaza a nadie más`);
   fecha(d.fecha, d.id); lugar(d.lugar, d.id);
 }
 for (const q of D.preguntas ?? []) if (!P.has(q.persona) || !q.texto) e(`Pregunta sin persona o sin texto: ${q.persona}`);

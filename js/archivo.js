@@ -24,9 +24,10 @@ export function visor(dlg, id, ir) {
     <div class="datos"><button class="cerrar" aria-label="Cerrar">×</button><h2>${esc(d.titulo)}</h2><p>${esc([TIPOS[d.tipo], fecha(d.fecha), lugar(d.lugar)].filter(Boolean).join(', '))}</p>
     ${d.transcripcion ? `<h3>Transcripción</h3><blockquote>${esc(d.transcripcion)}</blockquote>` : ''}
     ${d.contexto ? `<h3>Contexto</h3><p>${esc(d.contexto)}</p>` : ''}
+    ${d.descartado ? `<h3>Descartado</h3><p>${esc(d.descartado.motivo)}</p><ul class="gente"><li><button data-p="${d.descartado.persona}">${esc(nombre(P.get(d.descartado.persona)))}</button></li></ul>` : ''}
     ${!d.personas.length ? '' : `<h3>Personas</h3><ul class="gente">${d.personas.map(x => `<li><button data-p="${x}">${esc(nombre(P.get(x)))}</button></li>`).join('')}</ul>`}
-    ${(r => r.length ? `<h3>Puede tener que ver con</h3><ul class="gente">${r.map(p => `<li><button data-p="${p.id}">${esc(nombre(p))}</button></li>`).join('')}</ul>` : '')(d.certeza === 'hipotesis' ? relacionadas(d) : [])}
-    <h3>Fuente</h3><p>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(d.fuente.nombre)}</a>` : esc(d.fuente.nombre)}${d.fuente.signatura ? `, ${esc(d.fuente.signatura)}` : ''}</p><p class="sello ${d.certeza}">${CERTEZA[d.certeza]}</p></div>`;
+    ${(r => r.length ? `<h3>Puede tener que ver con</h3><ul class="gente">${r.map(p => `<li><button data-p="${p.id}">${esc(nombre(p))}</button></li>`).join('')}</ul>` : '')(d.certeza === 'hipotesis' && !d.descartado ? relacionadas(d) : [])}
+    <h3>Fuente</h3><p>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(d.fuente.nombre)}</a>` : esc(d.fuente.nombre)}${d.fuente.signatura ? `, ${esc(d.fuente.signatura)}` : ''}</p><p class="sello ${d.certeza}">${d.descartado ? 'Descartado' : CERTEZA[d.certeza]}</p></div>`;
   if (!dlg.open) dlg.showModal();
   const im = dlg.querySelector('.lamina img');
   if (im) {

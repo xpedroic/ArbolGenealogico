@@ -5,6 +5,10 @@ export const D = await fetch('datos/familia.json', { cache: 'no-cache' }).then(r
 });
 export const P = new Map(D.personas.map(p => [p.id, p]));
 export const DOC = new Map(D.documentos.map(d => [d.id, d]));
+// Los recortes descartados solo salen en Dudas, con el motivo. En el resto de la web no cuentan.
+export const DESCARTADOS = D.documentos.filter(d => d.descartado);
+D.documentos = D.documentos.filter(d => !d.descartado);
+for (const a of D.apellidos ?? []) a.menciones = a.menciones.filter(m => !DOC.get(m.documento)?.descartado);
 export const HOY = new Date().getFullYear();
 
 export const TIPOS = { registro: 'Registro civil', parroquial: 'Libro parroquial', notarial: 'Notaría', prensa: 'Prensa', foto: 'Fotografía', libro: 'Libro', censo: 'Padrón o censo', militar: 'Militar', otro: 'Otros' };

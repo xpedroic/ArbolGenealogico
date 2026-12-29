@@ -1,5 +1,5 @@
 // Todo lo que falta por confirmar, para repasarlo con la familia.
-import { D, P, CERTEZA, esc, nombre, vida, rama, nace, parentesco, generacion, documentosDe, rastrosDe } from './datos.js';
+import { D, P, CERTEZA, esc, nombre, vida, rama, nace, parentesco, generacion, documentosDe, rastrosDe, DESCARTADOS } from './datos.js';
 
 export function dudas(caja, { ir }) {
   const muertos = D.personas.filter(p => !p.vivo), de = c => muertos.filter(p => p.certeza === c), preguntas = D.preguntas ?? [];
@@ -16,8 +16,10 @@ export function dudas(caja, { ir }) {
     ${grupo('Hipótesis', 'Encajan, pero falta algo que los una a la familia.', de('hipotesis'), true)}
     ${grupo('Probables', 'Coinciden varios datos. Falta ver la partida.', pr.filter(p => !lejos(p)), true)}
     ${grupo('Probables, más atrás', 'Antepasados de Emiliana en Barrax, según FamilySearch.', pr.filter(lejos), false)}
-    ${grupo('Confirmadas, con algo por averiguar', 'Son de la familia. Falta algún dato.', de('confirmado').filter(p => p.pendientes?.length || !nace(p)), false)}</div>`;
+    ${grupo('Confirmadas, con algo por averiguar', 'Son de la familia. Falta algún dato.', de('confirmado').filter(p => p.pendientes?.length || !nace(p)), false)}
+    ${DESCARTADOS.length ? `<h2>Recortes descartados</h2><details><summary>No son de la familia <small>${DESCARTADOS.length}</small></summary><p>Se llamaban igual, pero los datos no cuadran. Ya no salen en las fichas.</p><ul>${DESCARTADOS.map(d => `<li style="--c:${rama(d.descartado.persona)}"><button data-d="${d.id}"><strong>${esc(d.titulo)}</strong> <small>${parseInt(d.fecha)}</small></button><p>${esc(d.descartado.motivo)}</p></li>`).join('')}</ul></details>` : ''}</div>`;
   caja.firstElementChild.addEventListener('click', async e => {
+    const d = e.target.closest('[data-d]'); if (d) return ir({ doc: d.dataset.d });
     const b = e.target.closest('[data-p]'); if (b) return ir({ persona: b.dataset.p });
     const c = e.target.closest('[data-copiar]'); if (!c) return;
     try { await navigator.clipboard.writeText(preguntas.map((q, i) => `${i + 1}. ${q.texto}`).join('\n')); c.textContent = 'Copiadas: ya puedes pegarlas'; } catch { c.textContent = 'No se han podido copiar'; }
