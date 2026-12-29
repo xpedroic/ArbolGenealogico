@@ -64,7 +64,7 @@ for (const d of D.documentos) {
     if (!P.has(x)) e(`${d.id}: persona «${x}» no existe`);
     else if (P.get(x).vivo) e(`${d.id}: documento de una persona viva (${x})`);
   }
-  if (d.posible && (!P.has(d.posible) || P.get(d.posible).vivo || d.certeza !== 'hipotesis')) e(`${d.id}: «posible» debe ser una persona fallecida y el documento, hipótesis`);
+  for (const x of [d.posible, d.pariente]) if (x && (!P.has(x) || P.get(x).vivo || d.certeza !== 'hipotesis')) e(`${d.id}: «posible» o «pariente» debe ser una persona fallecida y el documento, hipótesis`);
   fecha(d.fecha, d.id); lugar(d.lugar, d.id);
 }
 for (const a of D.apellidos ?? []) {

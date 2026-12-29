@@ -29,6 +29,26 @@
    "nombre": "Corvera (Murcia)",
    "lat": 37.8421,
    "lon": -1.1711
+  },
+  "barrax": {
+   "nombre": "Barrax (Albacete)",
+   "lat": 39.046,
+   "lon": -2.2004
+  },
+  "manzanares": {
+   "nombre": "Manzanares",
+   "lat": 38.9962,
+   "lon": -3.3722
+  },
+  "almedina": {
+   "nombre": "Almedina",
+   "lat": 38.624,
+   "lon": -2.9544
+  },
+  "argamasilla": {
+   "nombre": "Argamasilla de Alba",
+   "lat": 39.1293,
+   "lon": -3.0893
   }
  },
  "personas": [
@@ -289,7 +309,10 @@
    "nacimiento": {},
    "padre": null,
    "madre": null,
-   "certeza": "confirmado"
+   "certeza": "confirmado",
+   "pendientes": [
+    "Comprobar si nació en Barrax (Albacete) y si sus padres fueron José Culebras y Guillerma Pérez."
+   ]
   },
   {
    "id": "santiago",
@@ -299,7 +322,10 @@
    "nacimiento": {},
    "padre": null,
    "madre": null,
-   "certeza": "confirmado"
+   "certeza": "confirmado",
+   "pendientes": [
+    "Preguntar si tenía una hermana llamada Isabel que vivía en la calle Joaquín Costa."
+   ]
   },
   {
    "id": "eugenia",
@@ -329,7 +355,10 @@
    "nacimiento": {},
    "padre": "luis",
    "madre": null,
-   "certeza": "confirmado"
+   "certeza": "confirmado",
+   "pendientes": [
+    "Averiguar si su familia venía de Almedina o de otro pueblo del Campo de Montiel."
+   ]
   },
   {
    "id": "miguel",
@@ -339,7 +368,10 @@
    "nacimiento": {},
    "padre": "francisco-noblejas",
    "madre": "luciana",
-   "certeza": "confirmado"
+   "certeza": "confirmado",
+   "pendientes": [
+    "Averiguar si su familia venía de Manzanares."
+   ]
   },
   {
    "id": "emilia",
@@ -423,6 +455,169 @@
   }
  ],
  "documentos": [
+  {
+   "id": "1920-culebras-perez-tomelloso",
+   "tipo": "prensa",
+   "fecha": "1920-02-27",
+   "personas": [],
+   "imagen": "documentos/recortes/1920-culebras-perez-tomelloso.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Perpetuo Honesto Culebras Pérez, herrero en Tomelloso",
+   "lugar": "barrax",
+   "pariente": "emiliana",
+   "contexto": "Tiene 39 años, está casado y es hijo de José y de Guillerma. Nació en Barrax (Albacete) y vivía en Tomelloso. El juzgado de Alcázar de San Juan lo cita por una causa judicial. Lleva los mismos dos apellidos que la bisabuela Emiliana y vivía en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
+   "fuente": {
+    "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive",
+    "url": "https://archive.org/details/ElPuebloManchego_X_2739_19200227",
+    "signatura": "núm. 2739"
+   }
+  },
+  {
+   "id": "1869-culebras-rubio-barrax",
+   "tipo": "prensa",
+   "fecha": "1869-04-12",
+   "personas": [],
+   "imagen": "documentos/recortes/1869-culebras-rubio-barrax.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Francisco Culebras Rubio, vecino de Barrax",
+   "lugar": "barrax",
+   "contexto": "El juez de La Roda lo cita por un hurto de esparto. Muestra que ya había gente apellidada Culebras en Barrax en esa época. Coincide el apellido, pero no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "Gaceta de Madrid",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1869/102/A00003-00004.pdf",
+    "signatura": "núm. 102, p. 4"
+   }
+  },
+  {
+   "id": "1932-perez-culebras-barrax",
+   "tipo": "prensa",
+   "fecha": "1932-03-17",
+   "personas": [],
+   "imagen": "documentos/recortes/1932-perez-culebras-barrax.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Abraham Pérez Culebras, de Barrax",
+   "lugar": "barrax",
+   "contexto": "Recibe la ayuda del Estado a las familias numerosas. Vivía en la calle Calvario de Barrax. Lleva los apellidos Pérez y Culebras, los mismos que la bisabuela Emiliana pero en otro orden. Coincide el apellido, pero no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "Gaceta de Madrid",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1932/077/A01938-01942.pdf",
+    "signatura": "núm. 77, p. 1938"
+   }
+  },
+  {
+   "id": "1933-isabel-garcia-ortiz",
+   "tipo": "prensa",
+   "fecha": "1933-04-21",
+   "personas": [],
+   "imagen": "documentos/recortes/1933-isabel-garcia-ortiz.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Isabel García Ortiz, de Tomelloso",
+   "lugar": "tomelloso",
+   "pariente": "santiago",
+   "contexto": "Recibe la ayuda del Estado a las familias numerosas. Vivía en la calle Joaquín Costa, 6. Lleva los mismos dos apellidos que el bisabuelo Santiago y vivía en el mismo pueblo: podría ser su hermana, pero son apellidos muy corrientes y falta comprobarlo.",
+   "fuente": {
+    "nombre": "Gaceta de Madrid",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1933/111/A00535-00559.pdf",
+    "signatura": "núm. 111, p. 544"
+   }
+  },
+  {
+   "id": "1922-miguel-noblejas-carrufs",
+   "tipo": "prensa",
+   "fecha": "1922-05-23",
+   "personas": [],
+   "imagen": "documentos/recortes/1922-miguel-noblejas-carrufs.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Miguel Noblejas, «Carrufs», contra la langosta",
+   "lugar": "manzanares",
+   "contexto": "Durante la plaga de langosta en Manzanares, el periódico lo elogia: «lleva treinta años de campaña y es uno de esos bravos héroes anónimos». Se llama como el bisabuelo Miguel, pero por la edad no parece él.",
+   "fuente": {
+    "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive",
+    "url": "https://archive.org/details/ElPuebloManchego_XII_3409_19220523",
+    "signatura": "núm. 3409"
+   }
+  },
+  {
+   "id": "1922-miguel-noblejas-juez",
+   "tipo": "prensa",
+   "fecha": "1922-04-17",
+   "personas": [],
+   "imagen": "documentos/recortes/1922-miguel-noblejas-juez.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Miguel Noblejas, juez municipal de Manzanares",
+   "lugar": "manzanares",
+   "contexto": "Visita la redacción del periódico con el juez de Instrucción. Muestra lo arraigado que estaba el apellido en Manzanares. Coincide el apellido, pero no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive",
+    "url": "https://archive.org/details/ElPuebloManchego_XII_3378_19220417",
+    "signatura": "núm. 3378"
+   }
+  },
+  {
+   "id": "1940-maeso-noblejas",
+   "tipo": "otro",
+   "fecha": "1940-06-25",
+   "personas": [],
+   "imagen": "documentos/recortes/1940-maeso-noblejas.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Tomás Maeso Noblejas, jornalero de Manzanares",
+   "lugar": "manzanares",
+   "contexto": "Tenía 26 años y murió fusilado. En la misma lista hay otros dos vecinos de Manzanares con el apellido: Alfonso Noblejas Maeso (1939) y Manuel García-Moreno Noblejas (1940). Coincide el apellido, pero no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "Mapas de Memoria, listado de todas las fosas de Ciudad Real",
+    "url": "https://www.mapasdememoria.com/wp-content/uploads/2020/12/Listado-de-Todas-Las-Fosas.pdf",
+    "signatura": "p. 212"
+   }
+  },
+  {
+   "id": "1917-josefa-algaba-almedina",
+   "tipo": "prensa",
+   "fecha": "1917-05-25",
+   "personas": [],
+   "imagen": "documentos/recortes/1917-josefa-algaba-almedina.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Josefa Algaba firma por la neutralidad",
+   "lugar": "almedina",
+   "posible": "josefa",
+   "contexto": "Es una de las vecinas de Almedina que firman la campaña «Las manchegas y la neutralidad», para que España no entrara en la Primera Guerra Mundial. Se llama como la bisabuela Josefa, pero la lista no da el segundo apellido.",
+   "fuente": {
+    "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive",
+    "url": "https://archive.org/details/ElPuebloManchego_VII_1909_19170525",
+    "signatura": "núm. 1909"
+   }
+  },
+  {
+   "id": "1939-quintin-algaba",
+   "tipo": "otro",
+   "fecha": "1939-10-08",
+   "personas": [],
+   "imagen": "documentos/recortes/1939-quintin-algaba.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Quintín Algaba Gagarriga, panadero de Tomelloso",
+   "lugar": "tomelloso",
+   "contexto": "Nacido y vecino de Tomelloso, casado, de 35 años. Murió fusilado en Alcázar de San Juan. Es el único Algaba de Tomelloso encontrado hasta ahora. Coincide el apellido, pero no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "Mapas de Memoria, listado de todas las fosas de Ciudad Real",
+    "url": "https://www.mapasdememoria.com/wp-content/uploads/2020/12/Listado-de-Todas-Las-Fosas.pdf",
+    "signatura": "p. 10"
+   }
+  },
+  {
+   "id": "1916-pedro-lucendo",
+   "tipo": "prensa",
+   "fecha": "1916-02-26",
+   "personas": [],
+   "imagen": "documentos/recortes/1916-pedro-lucendo.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Pedro Lucendo y el agua de Tomelloso",
+   "lugar": "argamasilla",
+   "contexto": "Es primer teniente de alcalde de Argamasilla de Alba. Va con el alcalde a hablar con el gobernador sobre el abastecimiento de agua de Tomelloso. Coincide el apellido, pero no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive",
+    "url": "https://archive.org/details/ElPuebloManchego_VI_1532_19160226",
+    "signatura": "núm. 1532"
+   }
+  },
   {
    "id": "1957-castellanos-navarro",
    "tipo": "prensa",
@@ -786,12 +981,43 @@
    "nombre": "Culebras",
    "persona": "emiliana",
    "lugar": "culebras",
-   "origen": "Coincide con el nombre de un pueblo de Cuenca. Un genealogista con antepasados Culebras lo sitúa en la Alcarria y dice que hoy es más frecuente en Cuenca y Ciudad Real.",
+   "origen": "Coincide con el nombre de un pueblo de Cuenca. Un genealogista con antepasados Culebras lo sitúa en la Alcarria y dice que hoy es más frecuente en Cuenca y Ciudad Real. La mejor pista para esta familia es Barrax (Albacete): allí salen Culebras en 1869, 1920 y 1932.",
    "fuente": {
     "nombre": "Viajeros del tiempo, «La familia Culebras»",
     "url": "https://www.verdesmontenegro.es/2019/06/la-familia-culebras.html"
    },
-   "menciones": []
+   "menciones": [
+    {
+     "anio": 1869,
+     "titulo": "Francisco Culebras Rubio, vecino de Barrax",
+     "texto": "El juez de La Roda lo cita por un hurto de esparto. Muestra que ya había gente apellidada Culebras en Barrax en esa época. Coincide el apellido, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 102, p. 4",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1869/102/A00003-00004.pdf"
+     },
+     "documento": "1869-culebras-rubio-barrax"
+    },
+    {
+     "anio": 1920,
+     "titulo": "Perpetuo Honesto Culebras Pérez, herrero en Tomelloso",
+     "texto": "Tiene 39 años, está casado y es hijo de José y de Guillerma. Nació en Barrax (Albacete) y vivía en Tomelloso. El juzgado de Alcázar de San Juan lo cita por una causa judicial. Lleva los mismos dos apellidos que la bisabuela Emiliana y vivía en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
+     "fuente": {
+      "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive, núm. 2739",
+      "url": "https://archive.org/details/ElPuebloManchego_X_2739_19200227"
+     },
+     "documento": "1920-culebras-perez-tomelloso"
+    },
+    {
+     "anio": 1932,
+     "titulo": "Abraham Pérez Culebras, de Barrax",
+     "texto": "Recibe la ayuda del Estado a las familias numerosas. Vivía en la calle Calvario de Barrax. Lleva los apellidos Pérez y Culebras, los mismos que la bisabuela Emiliana pero en otro orden. Coincide el apellido, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 77, p. 1938",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1932/077/A01938-01942.pdf"
+     },
+     "documento": "1932-perez-culebras-barrax"
+    }
+   ]
   },
   {
    "nombre": "García",
@@ -815,6 +1041,16 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1902/112/A00329-00332.pdf"
      },
      "documento": "1902-garcia-ortiz"
+    },
+    {
+     "anio": 1933,
+     "titulo": "Isabel García Ortiz, de Tomelloso",
+     "texto": "Recibe la ayuda del Estado a las familias numerosas. Vivía en la calle Joaquín Costa, 6. Lleva los mismos dos apellidos que el bisabuelo Santiago y vivía en el mismo pueblo: podría ser su hermana, pero son apellidos muy corrientes y falta comprobarlo.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 111, p. 544",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1933/111/A00535-00559.pdf"
+     },
+     "documento": "1933-isabel-garcia-ortiz"
     },
     {
      "anio": 1938,
@@ -862,7 +1098,7 @@
    "nombre": "Pertusa",
    "persona": "eugenia",
    "lugar": "pertusa",
-   "origen": "Los heraldistas lo hacen venir de la villa de Pertusa, en Huesca, aunque otros cronistas hablan del Rosellón. Es un apellido poco frecuente, así que es la mejor pista para buscar.",
+   "origen": "Los heraldistas lo hacen venir de la villa de Pertusa, en Huesca, aunque otros cronistas hablan del Rosellón. Es poco frecuente. En los papeles encontrados sale sobre todo en la Vega Baja de Alicante.",
    "fuente": {
     "nombre": "Blasonari, «Apellido Pertusa»",
     "url": "https://www.blasonari.net/apellidos/Pertusa.html"
@@ -959,7 +1195,22 @@
   {
    "nombre": "Algaba",
    "persona": "luis",
+   "origen": "Suele venir de La Algaba, un pueblo de Sevilla. Pero hay una pista más cercana: en 1575 y 1579 ya había hidalgos Algaba en Montiel (Ciudad Real), y en el siglo XX el apellido sale en Almedina, Albaladejo y Torre de Juan Abad. Puede que la familia venga del Campo de Montiel.",
+   "fuente": {
+    "nombre": "Instituto de Historia Familiar, «Algaba»",
+    "url": "https://www.heraldicafamiliar.com/algaba/"
+   },
    "menciones": [
+    {
+     "anio": 1917,
+     "titulo": "Josefa Algaba firma por la neutralidad",
+     "texto": "Es una de las vecinas de Almedina que firman la campaña «Las manchegas y la neutralidad», para que España no entrara en la Primera Guerra Mundial. Se llama como la bisabuela Josefa, pero la lista no da el segundo apellido.",
+     "fuente": {
+      "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive, núm. 1909",
+      "url": "https://archive.org/details/ElPuebloManchego_VII_1909_19170525"
+     },
+     "documento": "1917-josefa-algaba-almedina"
+    },
     {
      "anio": 1935,
      "titulo": "Josefa Algaba Frías, viuda",
@@ -969,6 +1220,16 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1935/093/A00077-00080.pdf"
      },
      "documento": "1935-algaba-frias"
+    },
+    {
+     "anio": 1939,
+     "titulo": "Quintín Algaba Gagarriga, panadero de Tomelloso",
+     "texto": "Nacido y vecino de Tomelloso, casado, de 35 años. Murió fusilado en Alcázar de San Juan. Es el único Algaba de Tomelloso encontrado hasta ahora. Coincide el apellido, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Mapas de Memoria, listado de todas las fosas de Ciudad Real, p. 10",
+      "url": "https://www.mapasdememoria.com/wp-content/uploads/2020/12/Listado-de-Todas-Las-Fosas.pdf"
+     },
+     "documento": "1939-quintin-algaba"
     },
     {
      "anio": 1941,
@@ -986,7 +1247,7 @@
    "nombre": "Noblejas",
    "persona": "francisco-noblejas",
    "lugar": "noblejas",
-   "origen": "Coincide con el nombre de un pueblo de Toledo. Que venga de allí es solo una suposición.",
+   "origen": "Coincide con el nombre de un pueblo de Toledo. Que venga de allí es solo una suposición. Los rastros encontrados llevan más bien a Manzanares, donde el apellido se repite entre 1882 y 1940.",
    "menciones": [
     {
      "anio": 1882,
@@ -999,6 +1260,26 @@
      "documento": "1882-telegrama-noblejas"
     },
     {
+     "anio": 1922,
+     "titulo": "Miguel Noblejas, «Carrufs», contra la langosta",
+     "texto": "Durante la plaga de langosta en Manzanares, el periódico lo elogia: «lleva treinta años de campaña y es uno de esos bravos héroes anónimos». Se llama como el bisabuelo Miguel, pero por la edad no parece él.",
+     "fuente": {
+      "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive, núm. 3409",
+      "url": "https://archive.org/details/ElPuebloManchego_XII_3409_19220523"
+     },
+     "documento": "1922-miguel-noblejas-carrufs"
+    },
+    {
+     "anio": 1922,
+     "titulo": "Miguel Noblejas, juez municipal de Manzanares",
+     "texto": "Visita la redacción del periódico con el juez de Instrucción. Muestra lo arraigado que estaba el apellido en Manzanares. Coincide el apellido, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive, núm. 3378",
+      "url": "https://archive.org/details/ElPuebloManchego_XII_3378_19220417"
+     },
+     "documento": "1922-miguel-noblejas-juez"
+    },
+    {
      "anio": 1937,
      "titulo": "Francisco Noblejas Sánchez, guardia de Seguridad y Asalto",
      "texto": "Está en la relación de ascensos del cuerpo durante la guerra. Coincide el apellido, pero no hay prueba de parentesco.",
@@ -1007,6 +1288,16 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1937/287/B00164-00166.pdf"
      },
      "documento": "1937-noblejas-sanchez"
+    },
+    {
+     "anio": 1940,
+     "titulo": "Tomás Maeso Noblejas, jornalero de Manzanares",
+     "texto": "Tenía 26 años y murió fusilado. En la misma lista hay otros dos vecinos de Manzanares con el apellido: Alfonso Noblejas Maeso (1939) y Manuel García-Moreno Noblejas (1940). Coincide el apellido, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Mapas de Memoria, listado de todas las fosas de Ciudad Real, p. 212",
+      "url": "https://www.mapasdememoria.com/wp-content/uploads/2020/12/Listado-de-Todas-Las-Fosas.pdf"
+     },
+     "documento": "1940-maeso-noblejas"
     }
    ]
   },
@@ -1075,6 +1366,16 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1902/112/A00329-00332.pdf"
      },
      "documento": "1902-garcia-ortiz"
+    },
+    {
+     "anio": 1933,
+     "titulo": "Isabel García Ortiz, de Tomelloso",
+     "texto": "Recibe la ayuda del Estado a las familias numerosas. Vivía en la calle Joaquín Costa, 6. Lleva los mismos dos apellidos que el bisabuelo Santiago y vivía en el mismo pueblo: podría ser su hermana, pero son apellidos muy corrientes y falta comprobarlo.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 111, p. 544",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1933/111/A00535-00559.pdf"
+     },
+     "documento": "1933-isabel-garcia-ortiz"
     },
     {
      "anio": 1938,
@@ -1196,12 +1497,27 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1900/114/A00411-00411.pdf"
      },
      "documento": "1900-luciana-lucendo"
+    },
+    {
+     "anio": 1916,
+     "titulo": "Pedro Lucendo y el agua de Tomelloso",
+     "texto": "Es primer teniente de alcalde de Argamasilla de Alba. Va con el alcalde a hablar con el gobernador sobre el abastecimiento de agua de Tomelloso. Coincide el apellido, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive, núm. 1532",
+      "url": "https://archive.org/details/ElPuebloManchego_VI_1532_19160226"
+     },
+     "documento": "1916-pedro-lucendo"
     }
    ]
   },
   {
    "nombre": "Picazo",
    "persona": "eugenia",
+   "origen": "Viene de alguno de los pueblos llamados Picazo o El Picazo, en Cuenca y Guadalajara. Abunda sobre todo en Albacete y Cuenca.",
+   "fuente": {
+    "nombre": "Instituto de Historia Familiar, «Picazo»",
+    "url": "https://www.heraldicafamiliar.com/picazo/"
+   },
    "menciones": [
     {
      "anio": 1939,
@@ -1218,7 +1534,28 @@
   {
    "nombre": "Pérez",
    "persona": "emiliana",
-   "menciones": []
+   "menciones": [
+    {
+     "anio": 1920,
+     "titulo": "Perpetuo Honesto Culebras Pérez, herrero en Tomelloso",
+     "texto": "Tiene 39 años, está casado y es hijo de José y de Guillerma. Nació en Barrax (Albacete) y vivía en Tomelloso. El juzgado de Alcázar de San Juan lo cita por una causa judicial. Lleva los mismos dos apellidos que la bisabuela Emiliana y vivía en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
+     "fuente": {
+      "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive, núm. 2739",
+      "url": "https://archive.org/details/ElPuebloManchego_X_2739_19200227"
+     },
+     "documento": "1920-culebras-perez-tomelloso"
+    },
+    {
+     "anio": 1932,
+     "titulo": "Abraham Pérez Culebras, de Barrax",
+     "texto": "Recibe la ayuda del Estado a las familias numerosas. Vivía en la calle Calvario de Barrax. Lleva los apellidos Pérez y Culebras, los mismos que la bisabuela Emiliana pero en otro orden. Coincide el apellido, pero no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 77, p. 1938",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1932/077/A01938-01942.pdf"
+     },
+     "documento": "1932-perez-culebras-barrax"
+    }
+   ]
   },
   {
    "nombre": "Sierra",
