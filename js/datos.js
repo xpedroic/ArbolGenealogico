@@ -46,9 +46,6 @@ export function estadoEn(p, a) {
   if (p.vivo) return 'vive';
   return a - n > 100 ? 'fue' : a - n > 80 ? 'quizas' : 'vive';
 }
-// El paso del tiempo solo se entiende si se sabe cuándo nació la mayoría: hasta entonces no se enseña.
-const difuntos = D.personas.filter(p => !p.vivo);
-export const hayTiempo = difuntos.filter(nace).length >= Math.max(3, difuntos.length * .6);
 export const vivosEn = a => D.personas.filter(p => estadoEn(p, a) === 'vive');
 export const primerAnio = Math.min(...D.personas.map(nace).filter(Boolean), HOY);
 
@@ -77,6 +74,11 @@ export function ascendientes(id) {
 const deRaiz = ascendientes(D.meta.raiz);
 export const generaciones = Math.max(...[...deRaiz.values()].map(v => v[0])) + 1;
 
+// El paso del tiempo solo se entiende si se sabe cuándo nacieron los más cercanos (hasta los bisabuelos).
+const cercanos = [...deRaiz].filter(([id, [g]]) => g <= 3 && !P.get(id).vivo).map(([id]) => P.get(id));
+export const hayTiempo = cercanos.filter(nace).length >= Math.max(3, cercanos.length * .6);
+export const generacion = id => deRaiz.get(id)?.[0];
+
 const ASC = ['', 'padre|madre', 'abuelo|abuela', 'bisabuelo|bisabuela', 'tatarabuelo|tatarabuela', 'trastatarabuelo|trastatarabuela'];
 const DESC = ['', 'hijo|hija', 'nieto|nieta', 'bisnieto|bisnieta', 'tataranieto|tataranieta'];
 export function parentesco(id) {
@@ -90,7 +92,7 @@ export function parentesco(id) {
   }
   if (mejor) {
     const [a, b] = mejor;
-    if (!b) return g(ASC[a] ?? `ascendiente de ${a}.ª generación`);
+    if (!b) return g(ASC[a] ?? `antepasado|antepasada`) + (ASC[a] ? '' : ` de hace ${a} generaciones`);
     if (!a) return g(DESC[b] ?? `descendiente de ${b}.ª generación`);
     if (a === 1 && b === 1) { const r = P.get(D.meta.raiz); return g(r.padre === p.padre && r.madre === p.madre ? 'hermano|hermana' : 'medio hermano|media hermana'); }
     if (b === 1) return g(['tío|tía', 'tío abuelo|tía abuela', 'tío bisabuelo|tía bisabuela'][a - 2] ?? 'pariente colateral');

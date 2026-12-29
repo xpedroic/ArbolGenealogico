@@ -56,7 +56,7 @@ export function anillos(caja, { centro, ir }) {
   caja.innerHTML = `<div class="anillos">
     <section class="intro">
       <h1>${esc(centro === D.meta.raiz ? D.meta.titulo : nombre(c))}</h1>
-      <p class="lema">${centro === D.meta.raiz ? 'Cada anillo es una generación. Cuanto más cerca de la corteza, más atrás en el tiempo.' : `Los ascendientes de ${esc(c.nombre)}. <button class="enlace" data-volver>Volver a ${esc(P.get(D.meta.raiz).nombre)}</button>`}</p>
+      <p class="lema">${centro === D.meta.raiz ? 'Cada anillo es una generación. Cuanto más cerca de la corteza, más atrás en el tiempo. Los colores claros están por confirmar.' : `Los ascendientes de ${esc(c.nombre)}. <button class="enlace" data-volver>Volver a ${esc(P.get(D.meta.raiz).nombre)}</button>`}</p>
       <dl class="cifras"><div><dt>personas</dt><dd>${n}</dd></div><div><dt>generaciones</dt><dd>${generaciones}</dd></div><div><dt>documentos</dt><dd>${docs}</dd></div><div><dt>huecos por llenar</dt><dd>${huecos}</dd></div></dl>
       ${!hayTiempo ? '<div hidden>' : '<div class="crecer">'}
         <button class="boton" id="play">Ver crecer el árbol</button>

@@ -2,7 +2,7 @@
 import { D, P, DOC, TIPOS, CERTEZA, esc, nombre, fecha, lugar, anio } from './datos.js';
 import { lienzo } from './lienzo.js';
 
-export const tarjeta = d => `<button class="doc" data-d="${d.id}">${d.imagen ? `<img src="${esc(d.imagen)}" alt="" loading="lazy">` : `<span class="sinimg">${esc((d.transcripcion || 'Sin imagen').slice(0, 90))}</span>`}<strong>${esc(d.titulo)}</strong><small>${esc([TIPOS[d.tipo], fecha(d.fecha)].filter(Boolean).join(', '))}</small></button>`;
+export const tarjeta = d => `<button class="doc" data-d="${d.id}">${d.imagen ? `<img src="${esc(d.imagen)}" alt="" loading="lazy">` : `<span class="sinimg">${esc((d.transcripcion || d.contexto || 'Sin imagen').slice(0, 90))}</span>`}<strong>${esc(d.titulo)}</strong><small>${esc([TIPOS[d.tipo], fecha(d.fecha)].filter(Boolean).join(', '))}</small></button>`;
 
 export function archivo(caja, { ir }) {
   const hay = Object.keys(TIPOS).filter(t => D.documentos.some(d => d.tipo === t));

@@ -194,6 +194,10 @@ dl.gente button{display:block;width:100%;padding:6px 10px;margin:3px 0;border-le
 dl.gente button:hover{background:#c8d5c1}
 .pend{padding-left:20px;margin:0}
 
+.dudas{padding:34px 5vw;max-width:980px}.dudas h1{font-size:clamp(44px,6vw,72px);font-weight:500}.dudas h2{margin:34px 0 10px}.dudas ol{padding-left:24px}.dudas ol li{padding:5px 0}
+.ficha a{color:inherit}.dudas .cifras{display:flex;flex-wrap:wrap}.dudas .lema{margin:14px 0 22px}.dudas .cifras dt.sello{margin:0}.dudas details{border-top:2px solid var(--tinta);padding:12px 0}.dudas summary{cursor:pointer;font:600 25px var(--titulo)}.dudas summary small{font:500 17px var(--texto,inherit);color:var(--suave)}
+.dudas ul{list-style:none;padding:0;margin:0}.dudas ul li{border-left:5px solid var(--c);padding:7px 0 7px 14px;margin-bottom:8px}.dudas ul button{text-align:left;padding:0}.dudas ul p{margin:4px 0 0}
+.nodo.hipotesis rect{stroke-dasharray:2 4}
 @media (max-width:1000px){.cab{gap:12px;padding:0 14px}.marca{display:none}#nav{gap:0}}
 @media (max-width:800px){
  :root{--cab:98px}

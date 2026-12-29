@@ -5,12 +5,12 @@ import { tiempo } from './tiempo.js';
 import { mapa } from './mapa.js';
 import { archivo, visor } from './archivo.js';
 import { apellidos } from './apellidos.js';
+import { dudas } from './dudas.js';
 import { ficha } from './ficha.js';
 
-const VISTAS = { anillos: ['Anillos', anillos], arbol: ['Árbol', arbol], tiempo: ['Tiempo', tiempo], mapa: ['Mapa', mapa], archivo: ['Archivo', archivo], apellidos: ['Apellidos', apellidos] };
+const VISTAS = { anillos: ['Anillos', anillos], arbol: ['Árbol', arbol], tiempo: ['Tiempo', tiempo], mapa: ['Mapa', mapa], archivo: ['Archivo', archivo], apellidos: ['Apellidos', apellidos], dudas: ['Dudas', dudas] };
 const $ = s => document.querySelector(s);
 let antes = {};
-// Con menos de tres personas fechadas la línea del tiempo no dice nada: se oculta hasta que haya datos.
 if (!hayTiempo) delete VISTAS.tiempo;
 
 // Todo el estado vive en la dirección, así cualquier ficha se puede compartir con un enlace.

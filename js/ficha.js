@@ -30,6 +30,7 @@ export function ficha(el, id, { centro, ir }) {
       ${id === centro ? '' : `<button class="boton" data-centrar>Poner en el centro</button>`}</header>
     ${p.vivo ? `<p class="privado">Aquí solo se muestran el nombre y el parentesco. Es lo que se hace con las personas vivas y con las que aún no consta si han fallecido.</p>` : ''}
     ${p.biografia ? `<p class="bio">${esc(p.biografia)}</p>` : ''}
+    ${p.familysearch && !p.vivo ? `<p><a href="https://www.familysearch.org/es/tree/person/details/${esc(p.familysearch)}" target="_blank" rel="noopener noreferrer">Ver su ficha en FamilySearch</a></p>` : ''}
     ${docs.length ? `<h3>Documentos</h3><div class="tira">${docs.map(tarjeta).join('')}</div>` : ''}
     ${parientes.length ? `<h3>Posibles parientes</h3><p>Llevaban los mismos dos apellidos y vivían en el mismo pueblo. Está sin confirmar.</p><div class="tira">${parientes.map(tarjeta).join('')}</div>` : ''}
     ${posibles.length ? `<h3>¿Podría ser esta persona?</h3><p>Recortes de alguien que se llamaba igual. Está sin confirmar.</p><div class="tira">${posibles.map(tarjeta).join('')}</div>` : ''}

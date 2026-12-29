@@ -49,6 +49,16 @@
    "nombre": "Argamasilla de Alba",
    "lat": 39.1293,
    "lon": -3.0893
+  },
+  "lezuza": {
+   "nombre": "Lezuza (Albacete)",
+   "lat": 38.9497,
+   "lon": -2.3544
+  },
+  "valencia": {
+   "nombre": "Valencia",
+   "lat": 39.4699,
+   "lon": -0.3763
   }
  },
  "personas": [
@@ -325,7 +335,8 @@
      "documento": "1884-bautismo-emiliana"
     }
    ],
-   "biografia": "Nació en Barrax, como sus padres y sus cuatro abuelos. Se casó en Tomelloso a los 29 años."
+   "biografia": "Nació en Barrax, como sus padres y sus cuatro abuelos. Se casó en Tomelloso a los 29 años.",
+   "familysearch": "KGLN-RXC"
   },
   {
    "id": "santiago",
@@ -338,7 +349,11 @@
    "certeza": "confirmado",
    "pendientes": [
     "Preguntar si tenía una hermana llamada Isabel que vivía en la calle Joaquín Costa."
-   ]
+   ],
+   "defuncion": {
+    "lugar": "tomelloso"
+   },
+   "familysearch": "G7G4-9N7"
   },
   {
    "id": "eugenia",
@@ -348,7 +363,11 @@
    "nacimiento": {},
    "padre": null,
    "madre": null,
-   "certeza": "confirmado"
+   "certeza": "confirmado",
+   "defuncion": {
+    "lugar": "tomelloso"
+   },
+   "familysearch": "G7GW-51Z"
   },
   {
    "id": "francisco",
@@ -393,7 +412,8 @@
    "pendientes": [
     "Pedir su partida de defunción en Tomelloso, 1987: suele decir la fecha y el lugar de nacimiento y los padres.",
     "Confirmar que nació en Argamasilla de Alba."
-   ]
+   ],
+   "familysearch": "PDRT-D3L"
   },
   {
    "id": "emilia-hija",
@@ -407,7 +427,8 @@
    "defuncion": {
     "fecha": "2018"
    },
-   "biografia": "La familia la recuerda como hermana de la abuela Carmen. El año de su muerte sale de FamilySearch y es probable."
+   "biografia": "La familia la recuerda como hermana de la abuela Carmen. El año de su muerte sale de FamilySearch y es probable.",
+   "familysearch": "PDRT-8FR"
   },
   {
    "id": "emilia",
@@ -415,7 +436,7 @@
    "apellidos": "Lozano Chaparro",
    "sexo": "M",
    "nacimiento": {},
-   "padre": null,
+   "padre": "benancio",
    "madre": "eusebia",
    "certeza": "confirmado"
   },
@@ -429,10 +450,14 @@
     "lugar": "barrax",
     "certeza": "probable"
    },
-   "padre": null,
-   "madre": null,
+   "padre": "francisco-culebras",
+   "madre": "elvira-villanueva",
    "certeza": "confirmado",
-   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables."
+   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables.",
+   "pendientes": [
+    "FamilySearch da dos años de nacimiento distintos, 1815 y 1821: buscar su partida en Barrax."
+   ],
+   "familysearch": "LZZN-ZL3"
   },
   {
    "id": "maria-escribano",
@@ -440,14 +465,24 @@
    "apellidos": "Escribano Toledo",
    "sexo": "M",
    "nacimiento": {
-    "fecha": "~1819",
+    "fecha": "1819-03-21",
     "lugar": "barrax",
     "certeza": "probable"
    },
-   "padre": null,
-   "madre": null,
+   "padre": "jose-escribano",
+   "madre": "andrea-toledo",
    "certeza": "confirmado",
-   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables."
+   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables.",
+   "hechos": [
+    {
+     "fecha": "1819-03-22",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "familysearch": "9692-F9K"
   },
   {
    "id": "juan-perez",
@@ -459,13 +494,18 @@
     "lugar": "barrax",
     "certeza": "probable"
    },
-   "padre": null,
-   "madre": null,
+   "padre": "miguel-perez",
+   "madre": "maria-josefa-cerro",
    "certeza": "confirmado",
    "defuncion": {
-    "fecha": "~1868"
+    "fecha": "1868-12",
+    "lugar": "barrax"
    },
-   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables."
+   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables.",
+   "pendientes": [
+    "FamilySearch da 1803 como nacimiento y un bautismo el 4 de julio de 1802: ver la partida."
+   ],
+   "familysearch": "MRP8-9X7"
   },
   {
    "id": "francisca-andres",
@@ -473,17 +513,31 @@
    "apellidos": "Andrés Sánchez",
    "sexo": "M",
    "nacimiento": {
-    "fecha": "~1807",
+    "fecha": "1807-04-13",
     "lugar": "barrax",
     "certeza": "probable"
    },
-   "padre": null,
-   "madre": null,
+   "padre": "francisco-andres",
+   "madre": "hipolita-sanchez",
    "certeza": "confirmado",
    "defuncion": {
-    "fecha": "~1868"
+    "fecha": "1868-11",
+    "lugar": "barrax"
    },
-   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables."
+   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables.",
+   "hechos": [
+    {
+     "fecha": "1807-04-15",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "pendientes": [
+    "FamilySearch tiene dos Francisca Antonia hijas de los mismos padres, de 1807 y de 1808: comprobar cuál es."
+   ],
+   "familysearch": "KHCF-DCV"
   },
   {
    "id": "jose-culebras",
@@ -499,9 +553,10 @@
    "madre": "maria-escribano",
    "certeza": "confirmado",
    "pendientes": [
-    "Averiguar si su hija nacida el 25 de septiembre de 1871 es María Culebras Pérez, la madrina de Emiliana.",
-    "Buscar su partida de bautismo en Barrax, hacia 1845: puede traer los nombres de sus abuelos."
-   ]
+    "Confirmar que María Fermina, bautizada el 26 de septiembre de 1871, es la María que fue madrina de Emiliana en 1884: tendría 12 años.",
+    "Buscar su partida de bautismo en Barrax, hacia 1845-1846: sus padres se casaron el 5 de noviembre de 1845 y FamilySearch no tiene fuente para su nacimiento."
+   ],
+   "familysearch": "M84T-564"
   },
   {
    "id": "guillerma",
@@ -509,7 +564,7 @@
    "apellidos": "Pérez Andrés",
    "sexo": "M",
    "nacimiento": {
-    "fecha": "~1847",
+    "fecha": "1847-01-28",
     "lugar": "barrax",
     "certeza": "probable"
    },
@@ -518,8 +573,18 @@
    "certeza": "confirmado",
    "biografia": "En FamilySearch figura con el nombre completo: Guadalupe Guillerma Juliana Peres Andres. La partida de bautismo de su hija Emiliana la llama Guillerma.",
    "pendientes": [
-    "Buscar su partida de bautismo en Barrax, hacia 1847: puede traer los nombres de sus abuelos."
-   ]
+    "Pedir la partida de su bautismo en Barrax, 31 de enero de 1847."
+   ],
+   "hechos": [
+    {
+     "fecha": "1847-01-31",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "familysearch": "KGLN-RXD"
   },
   {
    "id": "francisca-eladia",
@@ -527,11 +592,22 @@
    "apellidos": "Culebras Pérez",
    "sexo": "M",
    "nacimiento": {
-    "fecha": "1874-02-18"
+    "fecha": "1874-02-18",
+    "lugar": "barrax",
+    "certeza": "probable"
    },
    "padre": "jose-culebras",
    "madre": "guillerma",
-   "certeza": "probable"
+   "certeza": "probable",
+   "hechos": [
+    {
+     "fecha": "1874-02-19",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "documento": "familysearch-hermanos-culebras"
+    }
+   ],
+   "familysearch": "M8HZ-6P1"
   },
   {
    "id": "juan-fernando",
@@ -539,11 +615,22 @@
    "apellidos": "Culebras Pérez",
    "sexo": "H",
    "nacimiento": {
-    "fecha": "1879-12-20"
+    "fecha": "1879-12-20",
+    "lugar": "barrax",
+    "certeza": "probable"
    },
    "padre": "jose-culebras",
    "madre": "guillerma",
-   "certeza": "probable"
+   "certeza": "probable",
+   "hechos": [
+    {
+     "fecha": "1879-12-21",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "documento": "familysearch-hermanos-culebras"
+    }
+   ],
+   "familysearch": "M8H3-185"
   },
   {
    "id": "perpetuo",
@@ -572,7 +659,8 @@
    "certeza": "probable",
    "defuncion": {
     "fecha": "1883"
-   }
+   },
+   "familysearch": "LQYY-H6Z"
   },
   {
    "id": "luis",
@@ -625,6 +713,892 @@
    "pendientes": [
     "Averiguar su segundo apellido."
    ]
+  },
+  {
+   "id": "maria-fermina",
+   "nombre": "María Fermina",
+   "apellidos": "Culebras Pérez",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1871-09-25",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "jose-culebras",
+   "madre": "guillerma",
+   "certeza": "probable",
+   "hechos": [
+    {
+     "fecha": "1871-09-26",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "En la parroquia de la Purísima Concepción.",
+     "documento": "familysearch-maria-fermina"
+    }
+   ],
+   "biografia": "FamilySearch tiene una niña sin nombre nacida el 25 de septiembre de 1871 y a María Fermina bautizada al día siguiente, con los mismos padres: casi seguro son la misma.",
+   "familysearch": "L49Q-C25"
+  },
+  {
+   "id": "ramona-alejandrina",
+   "nombre": "Ramona Alejandrina",
+   "apellidos": "Culebras Pérez",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1876-11-26",
+    "lugar": "lezuza",
+    "certeza": "probable"
+   },
+   "padre": "jose-culebras",
+   "madre": "guillerma",
+   "certeza": "probable",
+   "hechos": [
+    {
+     "fecha": "1876-11-28",
+     "titulo": "Bautismo",
+     "lugar": "lezuza",
+     "texto": "En la parroquia de Nuestra Señora de la Asunción.",
+     "documento": "familysearch-ramona"
+    }
+   ],
+   "biografia": "Nació en Lezuza, no en Barrax como sus hermanos: la familia pudo vivir allí un tiempo.",
+   "familysearch": "9DWZ-QHJ"
+  },
+  {
+   "id": "benancio",
+   "nombre": "Benancio",
+   "apellidos": "Lozano",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "hipotesis",
+   "biografia": "Sale en FamilySearch como marido de Eusebia Chaparro y padre de Antonio Lozano Chaparro, de Tomelloso. Emilia no figura en esa ficha: se la relaciona porque coinciden el nombre de la madre, los dos apellidos y el pueblo.",
+   "pendientes": [
+    "Confirmar con la familia si el padre de Emilia se llamaba Benancio (o Venancio) y si ella tenía un hermano Antonio que murió en Valencia."
+   ],
+   "familysearch": "GFV3-PJ7"
+  },
+  {
+   "id": "antonio-lozano",
+   "nombre": "Antonio",
+   "apellidos": "Lozano Chaparro",
+   "sexo": "H",
+   "nacimiento": {
+    "lugar": "tomelloso",
+    "certeza": "probable"
+   },
+   "padre": "benancio",
+   "madre": "eusebia",
+   "certeza": "hipotesis",
+   "defuncion": {
+    "lugar": "valencia"
+   },
+   "biografia": "Según FamilySearch nació en Tomelloso y murió en Valencia. Ficha sin documentos.",
+   "familysearch": "GFV3-X54"
+  },
+  {
+   "id": "juan-culebras-aranda",
+   "nombre": "Juan",
+   "apellidos": "Culebras",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch no da ninguna fecha; no se ha abierto su ficha.",
+   "familysearch": "9692-7YS"
+  },
+  {
+   "id": "catalina-aranda",
+   "nombre": "Catalina",
+   "apellidos": "Aranda",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch no da ninguna fecha; no se ha abierto su ficha.",
+   "familysearch": "9692-GFJ"
+  },
+  {
+   "id": "alonso-escribano",
+   "nombre": "Alonso",
+   "apellidos": "Escribano",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1727",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1786",
+    "lugar": "barrax"
+   },
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "M8H4-CJK"
+  },
+  {
+   "id": "ana-moreno",
+   "nombre": "Ana",
+   "apellidos": "Moreno Jiménez",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1731",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1801",
+    "lugar": "barrax"
+   },
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "MGYD-8V8"
+  },
+  {
+   "id": "juan-villanueva-abuelo",
+   "nombre": "Juan",
+   "apellidos": "de Villanueva",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1712",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1804",
+    "lugar": "barrax"
+   },
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "MRPH-PNY"
+  },
+  {
+   "id": "ignacia-bobadilla",
+   "nombre": "Ignacia María",
+   "apellidos": "de Bobadilla",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1728",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1799",
+    "lugar": "barrax"
+   },
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "9DYG-M4R"
+  },
+  {
+   "id": "pedro-ximenez",
+   "nombre": "Pedro",
+   "apellidos": "Ximénez Cantero",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1744",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1821",
+    "lugar": "barrax"
+   },
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "9692-XR9"
+  },
+  {
+   "id": "elvira-lopez-poveda",
+   "nombre": "Elvira",
+   "apellidos": "López-Poveda Rodríguez",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1750",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1823",
+    "lugar": "barrax"
+   },
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "9692-NYY"
+  },
+  {
+   "id": "francisco-toledo",
+   "nombre": "Francisco",
+   "apellidos": "Toledo Romero",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1723",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1791",
+    "lugar": "barrax"
+   },
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "G8SN-W3T"
+  },
+  {
+   "id": "ana-maria-pena",
+   "nombre": "Ana María",
+   "apellidos": "Peña Aranda",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1725",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "GWY1-W5W"
+  },
+  {
+   "id": "esteban-poveda",
+   "nombre": "Esteban",
+   "apellidos": "Poveda Portal",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1725",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha. FamilySearch lo casa hacia 1761, pero le pone hijos desde 1752: algo no cuadra. Lleva los mismos apellidos que Isabel María Poveda Portal, así que podrían ser hermanos.",
+   "pendientes": [
+    "Averiguar si era hermano de Isabel María Poveda Portal."
+   ],
+   "familysearch": "G331-HTZ"
+  },
+  {
+   "id": "andrea-ruiz",
+   "nombre": "Andrea",
+   "apellidos": "Ruiz Berruga y Nieto",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1725",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "M8HC-BK1"
+  },
+  {
+   "id": "juan-andres-quintanilla",
+   "nombre": "Juan",
+   "apellidos": "Andrés Quintanilla Navarro",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1727",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1802",
+    "lugar": "barrax"
+   },
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "M841-1LT"
+  },
+  {
+   "id": "isabel-poveda",
+   "nombre": "Isabel María",
+   "apellidos": "Poveda Portal",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1726",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "M84T-T3K"
+  },
+  {
+   "id": "francisco-garcia-pastor",
+   "nombre": "Francisco",
+   "apellidos": "García Pastor",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1700",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "LTVV-M9N"
+  },
+  {
+   "id": "isabel-garcia-lozano",
+   "nombre": "Isabel Josefa",
+   "apellidos": "García Lozano y Collado",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1717",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1800",
+    "lugar": "barrax"
+   },
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "9692-HXL"
+  },
+  {
+   "id": "juan-ambrosio-sanchez",
+   "nombre": "Juan Ambrosio",
+   "apellidos": "Sánchez Palacios",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1715",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "M5BR-RW1"
+  },
+  {
+   "id": "isabel-garcia-chacon",
+   "nombre": "Isabel",
+   "apellidos": "García Chacón",
+   "sexo": "M",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch no da ninguna fecha; no se ha abierto su ficha.",
+   "familysearch": "M8FD-SVY"
+  },
+  {
+   "id": "ignacio-garijo",
+   "nombre": "Ignacio",
+   "apellidos": "Garijo Peñarrubia",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch no da ninguna fecha; no se ha abierto su ficha.",
+   "familysearch": "GVZ9-T32"
+  },
+  {
+   "id": "isabel-collado",
+   "nombre": "Isabel",
+   "apellidos": "Collado Romero",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1707",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "MTG4-8MV"
+  },
+  {
+   "id": "francisco-culebras-abuelo",
+   "nombre": "Francisco",
+   "apellidos": "Culebras",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": "juan-culebras-aranda",
+   "madre": "catalina-aranda",
+   "certeza": "probable",
+   "biografia": "FamilySearch no da fechas y tiene a sus padres repetidos en varias fichas.",
+   "familysearch": "LHCG-DYW"
+  },
+  {
+   "id": "lorenza-escribano",
+   "nombre": "Lorenza María",
+   "apellidos": "Escribano Moreno",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1762-08-09",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "alonso-escribano",
+   "madre": "ana-moreno",
+   "certeza": "probable",
+   "hechos": [
+    {
+     "fecha": "1762-08-19",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "familysearch": "M8HZ-MTR"
+  },
+  {
+   "id": "juan-villanueva",
+   "nombre": "Juan",
+   "apellidos": "Villanueva Bobadilla",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1769-08-30",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "juan-villanueva-abuelo",
+   "madre": "ignacia-bobadilla",
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1803-12",
+    "lugar": "barrax"
+   },
+   "hechos": [
+    {
+     "fecha": "1769-09-01",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "biografia": "FamilySearch escribe su segundo apellido «Pobedilla»; su madre figura como Bobadilla. La fecha de la muerte es la de su entierro.",
+   "pendientes": [
+    "FamilySearch solo tiene su boda con Josefa García (30 de septiembre de 1787). Falta encontrar la boda con Josefa Pascuala Ximénez, madre de Elvira."
+   ],
+   "familysearch": "M9FK-CZJ"
+  },
+  {
+   "id": "josefa-ximenez",
+   "nombre": "Josefa Pascuala",
+   "apellidos": "Ximénez y López-Poveda",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1770-10-23",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "pedro-ximenez",
+   "madre": "elvira-lopez-poveda",
+   "certeza": "probable",
+   "hechos": [
+    {
+     "fecha": "1770-10-26",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "familysearch": "M8H3-WH8"
+  },
+  {
+   "id": "jose-escribano-abuelo",
+   "nombre": "José",
+   "apellidos": "Escribano",
+   "sexo": "H",
+   "nacimiento": {},
+   "padre": null,
+   "madre": null,
+   "certeza": "hipotesis",
+   "biografia": "FamilySearch tiene dos padres posibles para su hijo: este, sin fechas, y José Escribano de los Reyes, nacido en 1756.",
+   "pendientes": [
+    "Aclarar cuál de los José Escribano de FamilySearch era el padre: el que se casó con Isabel de la Torre el 5 de marzo de 1769 está en otra ficha más (MRPH-B81)."
+   ],
+   "familysearch": "9692-F9T"
+  },
+  {
+   "id": "isabel-de-la-torre",
+   "nombre": "Isabel",
+   "apellidos": "de la Torre",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1750",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "familysearch": "M9FF-JND"
+  },
+  {
+   "id": "juan-jose-toledo",
+   "nombre": "Juan José",
+   "apellidos": "Toledo",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1750",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "francisco-toledo",
+   "madre": "ana-maria-pena",
+   "certeza": "probable",
+   "biografia": "FamilySearch lo tiene repetido en dos fichas (9692-28K y P3JZ-VXP).",
+   "familysearch": "9692-28K"
+  },
+  {
+   "id": "francisca-poveda",
+   "nombre": "Francisca",
+   "apellidos": "Poveda Ruiz",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1752",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "esteban-poveda",
+   "madre": "andrea-ruiz",
+   "certeza": "probable",
+   "familysearch": "9692-N4L"
+  },
+  {
+   "id": "francisco-cerro",
+   "nombre": "Francisco",
+   "apellidos": "del Cerro",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1747",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1815",
+    "lugar": "barrax"
+   },
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "M84B-GTL"
+  },
+  {
+   "id": "catalina-garcia-martinez",
+   "nombre": "Catalina",
+   "apellidos": "García Martínez",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1752",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "FamilySearch solo da los años; no se ha abierto su ficha.",
+   "familysearch": "MRPH-VLV"
+  },
+  {
+   "id": "pedro-andres",
+   "nombre": "Pedro",
+   "apellidos": "Andrés Quintanilla y Poveda",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1754-04-16",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "juan-andres-quintanilla",
+   "madre": "isabel-poveda",
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1845-05",
+    "lugar": "barrax"
+   },
+   "hechos": [
+    {
+     "fecha": "1754-04-30",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "biografia": "Según FamilySearch vivió 91 años. La fecha de la muerte es la de su entierro.",
+   "familysearch": "M5BR-H69"
+  },
+  {
+   "id": "josefa-garcia-pastor",
+   "nombre": "Josefa",
+   "apellidos": "García Pastor y García",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1754-01-28",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "francisco-garcia-pastor",
+   "madre": "isabel-garcia-lozano",
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1805-11",
+    "lugar": "barrax"
+   },
+   "hechos": [
+    {
+     "fecha": "1754-02-02",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "biografia": "La fecha de la muerte es la de su entierro.",
+   "familysearch": "M8F6-TWY"
+  },
+  {
+   "id": "domingo-sanchez",
+   "nombre": "Domingo Ambrosio",
+   "apellidos": "Sánchez García",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1745-05-14",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "juan-ambrosio-sanchez",
+   "madre": "isabel-garcia-chacon",
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1802-08",
+    "lugar": "barrax"
+   },
+   "hechos": [
+    {
+     "fecha": "1745-05-20",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "biografia": "La fecha de la muerte es la de su entierro.",
+   "familysearch": "K6SZ-XKK"
+  },
+  {
+   "id": "francisca-garijo",
+   "nombre": "Francisca Josefa",
+   "apellidos": "Garijo Collado",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1743-04",
+    "lugar": "lezuza",
+    "certeza": "probable"
+   },
+   "padre": "ignacio-garijo",
+   "madre": "isabel-collado",
+   "certeza": "probable",
+   "hechos": [
+    {
+     "fecha": "1743-04-28",
+     "titulo": "Bautismo",
+     "lugar": "lezuza",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "biografia": "Solo consta el bautismo; la fecha de nacimiento es aproximada.",
+   "familysearch": "LHJL-DNL"
+  },
+  {
+   "id": "francisco-culebras",
+   "nombre": "Francisco",
+   "apellidos": "Culebras Escribano",
+   "sexo": "H",
+   "nacimiento": {
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "francisco-culebras-abuelo",
+   "madre": "lorenza-escribano",
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1870-03",
+    "lugar": "barrax"
+   },
+   "biografia": "La fecha de la muerte es la de su entierro.",
+   "familysearch": "LHCL-KTH"
+  },
+  {
+   "id": "elvira-villanueva",
+   "nombre": "Elvira Eleuteria",
+   "apellidos": "Villanueva Ximénez",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1795-04-18",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "juan-villanueva",
+   "madre": "josefa-ximenez",
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "~1875",
+    "lugar": "barrax"
+   },
+   "hechos": [
+    {
+     "fecha": "1795-04-24",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "biografia": "La enterraron el 1 de enero de 1875, con 79 años.",
+   "familysearch": "LHCL-Z1L"
+  },
+  {
+   "id": "jose-escribano",
+   "nombre": "José",
+   "apellidos": "Escribano de la Torre",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1777",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "jose-escribano-abuelo",
+   "madre": "isabel-de-la-torre",
+   "certeza": "probable",
+   "biografia": "FamilySearch da 1777 como nacimiento y un bautismo el 22 de marzo de 1780, los dos sin fuente.",
+   "pendientes": [
+    "FamilySearch fecha su boda en 1801, pero le pone un hijo en 1798: comprobar la partida de matrimonio."
+   ],
+   "familysearch": "9692-F9P"
+  },
+  {
+   "id": "andrea-toledo",
+   "nombre": "Andrea",
+   "apellidos": "Toledo Poveda",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1779",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "juan-jose-toledo",
+   "madre": "francisca-poveda",
+   "certeza": "probable",
+   "familysearch": "9692-F95"
+  },
+  {
+   "id": "miguel-perez",
+   "nombre": "Miguel",
+   "apellidos": "Pérez Rodríguez",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1772-03-14",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1812-09",
+    "lugar": "barrax"
+   },
+   "hechos": [
+    {
+     "fecha": "1772-03-20",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "biografia": "FamilySearch lo tiene repetido en otra ficha sin fechas (PQN7-RFT). La fecha de la muerte es la de su entierro.",
+   "familysearch": "M9FJ-BJQ"
+  },
+  {
+   "id": "maria-josefa-cerro",
+   "nombre": "María Josefa",
+   "apellidos": "Cerro Martínez",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1785",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "francisco-cerro",
+   "madre": "catalina-garcia-martinez",
+   "certeza": "probable",
+   "pendientes": [
+    "Comprobar su nacimiento: si fue en 1785 se casó con unos 16 años. FamilySearch tiene una hermana del mismo nombre nacida en 1781."
+   ],
+   "familysearch": "MRP8-9CQ"
+  },
+  {
+   "id": "francisco-andres",
+   "nombre": "Francisco Teodoro",
+   "apellidos": "Andrés Quintanilla y García",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1775-11-09",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "pedro-andres",
+   "madre": "josefa-garcia-pastor",
+   "certeza": "probable",
+   "hechos": [
+    {
+     "fecha": "1775-11-11",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "familysearch": "9692-WPF"
+  },
+  {
+   "id": "hipolita-sanchez",
+   "nombre": "Hipólita Francisca",
+   "apellidos": "Sánchez Garijo",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1776-10-04",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "domingo-sanchez",
+   "madre": "francisca-garijo",
+   "certeza": "probable",
+   "hechos": [
+    {
+     "fecha": "1776-10-09",
+     "titulo": "Bautismo",
+     "lugar": "barrax",
+     "texto": "Fecha tomada de FamilySearch.",
+     "documento": "familysearch-barrax-antepasados"
+    }
+   ],
+   "familysearch": "969L-S6D"
   }
  ],
  "uniones": [
@@ -649,6 +1623,119 @@
   {
    "a": "luis-miguel",
    "b": "juani"
+  },
+  {
+   "a": "juan-culebras",
+   "b": "maria-escribano",
+   "fecha": "1845-11-05",
+   "lugar": "barrax"
+  },
+  {
+   "a": "juan-perez",
+   "b": "francisca-andres",
+   "fecha": "1826-02-17",
+   "lugar": "barrax"
+  },
+  {
+   "a": "alonso-escribano",
+   "b": "ana-moreno",
+   "fecha": "1749-10-20",
+   "lugar": "barrax"
+  },
+  {
+   "a": "juan-villanueva-abuelo",
+   "b": "ignacia-bobadilla",
+   "fecha": "1768-11-21",
+   "lugar": "barrax"
+  },
+  {
+   "a": "pedro-ximenez",
+   "b": "elvira-lopez-poveda",
+   "fecha": "1770-01-08",
+   "lugar": "barrax"
+  },
+  {
+   "a": "esteban-poveda",
+   "b": "andrea-ruiz",
+   "fecha": "~1761"
+  },
+  {
+   "a": "juan-andres-quintanilla",
+   "b": "isabel-poveda",
+   "fecha": "1748-03-26",
+   "lugar": "barrax"
+  },
+  {
+   "a": "francisco-garcia-pastor",
+   "b": "isabel-garcia-lozano",
+   "fecha": "1746-08-10",
+   "lugar": "barrax"
+  },
+  {
+   "a": "juan-ambrosio-sanchez",
+   "b": "isabel-garcia-chacon",
+   "fecha": "1737-10-07",
+   "lugar": "barrax"
+  },
+  {
+   "a": "ignacio-garijo",
+   "b": "isabel-collado",
+   "fecha": "1727-03-30",
+   "lugar": "lezuza"
+  },
+  {
+   "a": "isabel-de-la-torre",
+   "b": "jose-escribano-abuelo",
+   "fecha": "1769-03-05",
+   "lugar": "barrax"
+  },
+  {
+   "a": "juan-jose-toledo",
+   "b": "francisca-poveda",
+   "fecha": "1774-09-26",
+   "lugar": "barrax"
+  },
+  {
+   "a": "francisco-cerro",
+   "b": "catalina-garcia-martinez",
+   "fecha": "1774-09-09",
+   "lugar": "barrax"
+  },
+  {
+   "a": "pedro-andres",
+   "b": "josefa-garcia-pastor",
+   "fecha": "1772-12-25",
+   "lugar": "barrax"
+  },
+  {
+   "a": "domingo-sanchez",
+   "b": "francisca-garijo",
+   "fecha": "1768",
+   "lugar": "barrax"
+  },
+  {
+   "a": "francisco-culebras",
+   "b": "elvira-villanueva",
+   "fecha": "1814-05-11",
+   "lugar": "barrax"
+  },
+  {
+   "a": "jose-escribano",
+   "b": "andrea-toledo",
+   "fecha": "1801",
+   "lugar": "barrax"
+  },
+  {
+   "a": "miguel-perez",
+   "b": "maria-josefa-cerro",
+   "fecha": "1801-10-21",
+   "lugar": "barrax"
+  },
+  {
+   "a": "francisco-andres",
+   "b": "hipolita-sanchez",
+   "fecha": "1801-03-22",
+   "lugar": "barrax"
   }
  ],
  "documentos": [
@@ -1179,7 +2266,7 @@
    ],
    "certeza": "probable",
    "transcripcion": "Emiliana Culebras Perez, mujer, KGLN-RXC, nacimiento 3 de mayo de 1884. Padres: Jose Culebras Escribano (1845), M84T-564, y Guadalupe Guillerma Juliana Peres Andres (1847), KGLN-RXD. Otros hijos: una niña sin nombre, 25 de septiembre de 1871 (M84T-5DF); Francisca Eladia, 18 de febrero de 1874 (M8HZ-6P1); Juan Fernando, 20 de diciembre de 1879 (M8H3-185); Benjamin, 9 de enero de 1883, muerto ese año (LQYY-H6Z). Abuelos paternos: Juan Culebras De Villanueva (1821) y Maria Escribano Toledo (1819). Abuelos maternos: Juan Perez Cerro (1803–1868) y Francisca Antonia Andres Sanchez (1807–1868).",
-   "contexto": "Resultados de buscar «Culebras Pérez» entre los nacidos en Barrax. La partida de bautismo de Emiliana confirma su fecha y sus padres. De los hermanos solo hay lo que dice FamilySearch, un árbol que rellenan los usuarios: falta ver sus partidas. Los abuelos coinciden con los de la partida. El cuadro de FamilySearch sigue más atrás, hasta principios del siglo XVIII, pero aquí no se ha copiado.",
+   "contexto": "Resultados de buscar «Culebras Pérez» entre los nacidos en Barrax. La partida de bautismo de Emiliana confirma su fecha y sus padres. De los hermanos solo hay lo que dice FamilySearch, un árbol que rellenan los usuarios: falta ver sus partidas. Los abuelos coinciden con los de la partida.",
    "fuente": {
     "nombre": "FamilySearch, ficha de Emiliana Culebras Pérez",
     "url": "https://www.familysearch.org/tree/person/details/KGLN-RXC",
@@ -1203,6 +2290,174 @@
     "nombre": "FamilySearch, ficha de Miguel Noblejas Lucendo",
     "url": "https://www.familysearch.org/es/tree/person/details/PDRT-D3L",
     "signatura": "PDRT-D3L"
+   }
+  },
+  {
+   "id": "familysearch-barrax-antepasados",
+   "tipo": "otro",
+   "titulo": "Los antepasados de Barrax en FamilySearch",
+   "lugar": "barrax",
+   "personas": [
+    "juan-culebras",
+    "maria-escribano",
+    "juan-perez",
+    "francisca-andres",
+    "guillerma",
+    "juan-culebras-aranda",
+    "catalina-aranda",
+    "alonso-escribano",
+    "ana-moreno",
+    "juan-villanueva-abuelo",
+    "ignacia-bobadilla",
+    "pedro-ximenez",
+    "elvira-lopez-poveda",
+    "francisco-toledo",
+    "ana-maria-pena",
+    "esteban-poveda",
+    "andrea-ruiz",
+    "juan-andres-quintanilla",
+    "isabel-poveda",
+    "francisco-garcia-pastor",
+    "isabel-garcia-lozano",
+    "juan-ambrosio-sanchez",
+    "isabel-garcia-chacon",
+    "ignacio-garijo",
+    "isabel-collado",
+    "francisco-culebras-abuelo",
+    "lorenza-escribano",
+    "juan-villanueva",
+    "josefa-ximenez",
+    "jose-escribano-abuelo",
+    "isabel-de-la-torre",
+    "juan-jose-toledo",
+    "francisca-poveda",
+    "francisco-cerro",
+    "catalina-garcia-martinez",
+    "pedro-andres",
+    "josefa-garcia-pastor",
+    "domingo-sanchez",
+    "francisca-garijo",
+    "francisco-culebras",
+    "elvira-villanueva",
+    "jose-escribano",
+    "andrea-toledo",
+    "miguel-perez",
+    "maria-josefa-cerro",
+    "francisco-andres",
+    "hipolita-sanchez"
+   ],
+   "certeza": "probable",
+   "contexto": "Bautismos, bodas y entierros de los antepasados de Emiliana, consultados el 29 de diciembre de 2026. Es un árbol que rellenan los usuarios. Muchas fichas llevan enlazados registros parroquiales, pero no se han visto las partidas. De la generación más antigua solo se leyeron los años, sin abrir cada ficha.",
+   "fuente": {
+    "nombre": "FamilySearch, cuadro de José Culebras Escribano",
+    "url": "https://www.familysearch.org/es/tree/person/details/M84T-564",
+    "signatura": "M84T-564"
+   }
+  },
+  {
+   "id": "familysearch-maria-fermina",
+   "tipo": "parroquial",
+   "titulo": "Bautismo de María Fermina Culebras",
+   "fecha": "1871-09-26",
+   "lugar": "barrax",
+   "personas": [
+    "maria-fermina",
+    "jose-culebras",
+    "guillerma"
+   ],
+   "certeza": "probable",
+   "contexto": "Índice de «España, Diócesis de Albacete, registros parroquiales, 1504-1979». Padres: José Culebras y Guillerma Pérez. Falta ver la partida.",
+   "fuente": {
+    "nombre": "FamilySearch, ficha de María Fermina Culebras",
+    "url": "https://www.familysearch.org/es/tree/person/details/L49Q-C25",
+    "signatura": "L49Q-C25"
+   }
+  },
+  {
+   "id": "familysearch-ramona",
+   "tipo": "parroquial",
+   "titulo": "Bautismo de Ramona Alejandrina Culebras",
+   "fecha": "1876-11-28",
+   "lugar": "lezuza",
+   "personas": [
+    "ramona-alejandrina",
+    "jose-culebras",
+    "guillerma"
+   ],
+   "certeza": "probable",
+   "contexto": "Índice de «España, Diócesis de Albacete, registros parroquiales, 1504-1979». Nació el 26 de noviembre. Padres: José Culebras y Guillerma Pérez. Falta ver la partida.",
+   "fuente": {
+    "nombre": "FamilySearch, ficha de Ramona Alejandrina Culebras",
+    "url": "https://www.familysearch.org/es/tree/person/details/9DWZ-QHJ",
+    "signatura": "9DWZ-QHJ"
+   }
+  },
+  {
+   "id": "familysearch-hermanos-culebras",
+   "tipo": "parroquial",
+   "titulo": "Bautismos de Francisca Eladia y Juan Fernando",
+   "lugar": "barrax",
+   "personas": [
+    "francisca-eladia",
+    "juan-fernando",
+    "jose-culebras",
+    "guillerma"
+   ],
+   "certeza": "probable",
+   "contexto": "Índice de «España, Diócesis de Albacete, registros parroquiales, 1504-1979»: Francisca Eladia, 19 de febrero de 1874; Juan Fernando, 21 de diciembre de 1879. Padres: José Culebras y Guillerma Pérez. Falta ver las partidas.",
+   "fuente": {
+    "nombre": "FamilySearch, búsqueda de registros históricos",
+    "url": "https://www.familysearch.org/es/search/record/results?q.surname=Culebras&q.surname.exact=on&q.fatherGivenName=Jose&q.motherSurname=Perez&q.anyPlace=Albacete"
+   }
+  },
+  {
+   "id": "familysearch-lozano-chaparro",
+   "tipo": "otro",
+   "titulo": "Los Lozano Chaparro de Tomelloso en FamilySearch",
+   "lugar": "tomelloso",
+   "personas": [
+    "benancio",
+    "eusebia",
+    "antonio-lozano"
+   ],
+   "certeza": "hipotesis",
+   "contexto": "Benancio Lozano y Eusebia Chaparro, padres de Antonio Lozano Chaparro. Fichas hechas por un usuario en 2022, sin fechas ni fuentes. Emilia no aparece entre los hijos.",
+   "fuente": {
+    "nombre": "FamilySearch, ficha de Benancio Lozano",
+    "url": "https://www.familysearch.org/es/tree/person/details/GFV3-PJ7",
+    "signatura": "GFV3-PJ7"
+   }
+  },
+  {
+   "id": "familysearch-garcia-pertusa",
+   "tipo": "otro",
+   "titulo": "Santiago García Ortiz y Eugenia Pertusa Picazo en FamilySearch",
+   "lugar": "tomelloso",
+   "personas": [
+    "santiago",
+    "eugenia"
+   ],
+   "certeza": "probable",
+   "contexto": "Un usuario los registró como matrimonio en 2020, los dos muertos en Tomelloso, sin fechas ni fuentes.",
+   "fuente": {
+    "nombre": "FamilySearch, ficha de Santiago García Ortiz",
+    "url": "https://www.familysearch.org/es/tree/person/details/G7G4-9N7",
+    "signatura": "G7G4-9N7"
+   }
+  },
+  {
+   "id": "1910-culebras-escribano",
+   "tipo": "prensa",
+   "fecha": "1910-02-23",
+   "personas": [],
+   "imagen": "documentos/recortes/1910-culebras-escribano.jpg",
+   "certeza": "hipotesis",
+   "titulo": "Baldomero Culebras Escribano, guardia en Madrid",
+   "contexto": "Era guardia de primera clase del Cuerpo de Seguridad de Madrid. Su viuda, Valentina del Olmo Martínez, cobra una ayuda por su muerte. Lleva los mismos dos apellidos que el tatarabuelo José, pero el anuncio no dice de dónde era y no hay prueba de parentesco.",
+   "fuente": {
+    "nombre": "Gaceta de Madrid",
+    "url": "https://www.boe.es/datos/pdfs/BOE//1910/054/A00398-00399.pdf",
+    "signatura": "núm. 54, p. 399"
    }
   }
  ],
@@ -1263,6 +2518,16 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1869/102/A00003-00004.pdf"
      },
      "documento": "1869-culebras-rubio-barrax"
+    },
+    {
+     "anio": 1910,
+     "titulo": "Baldomero Culebras Escribano, guardia en Madrid",
+     "texto": "Era guardia de primera clase del Cuerpo de Seguridad de Madrid. Su viuda, Valentina del Olmo Martínez, cobra una ayuda por su muerte. Lleva los mismos dos apellidos que el tatarabuelo José, pero el anuncio no dice de dónde era y no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 54, p. 399",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1910/054/A00398-00399.pdf"
+     },
+     "documento": "1910-culebras-escribano"
     },
     {
      "anio": 1920,
@@ -1837,12 +3102,69 @@
   {
    "nombre": "Escribano",
    "persona": "maria-escribano",
-   "menciones": []
+   "menciones": [
+    {
+     "anio": 1910,
+     "titulo": "Baldomero Culebras Escribano, guardia en Madrid",
+     "texto": "Era guardia de primera clase del Cuerpo de Seguridad de Madrid. Su viuda, Valentina del Olmo Martínez, cobra una ayuda por su muerte. Lleva los mismos dos apellidos que el tatarabuelo José, pero el anuncio no dice de dónde era y no hay prueba de parentesco.",
+     "fuente": {
+      "nombre": "Gaceta de Madrid, núm. 54, p. 399",
+      "url": "https://www.boe.es/datos/pdfs/BOE//1910/054/A00398-00399.pdf"
+     },
+     "documento": "1910-culebras-escribano"
+    }
+   ]
   },
   {
    "nombre": "Andrés",
    "persona": "francisca-andres",
    "menciones": []
+  }
+ ],
+ "preguntas": [
+  {
+   "persona": "emilia",
+   "texto": "¿El padre de Emilia Lozano Chaparro se llamaba Venancio (o Benancio)? ¿Tenía ella un hermano Antonio que murió en Valencia?"
+  },
+  {
+   "persona": "miguel",
+   "texto": "¿Miguel Noblejas nació en Argamasilla de Alba? ¿Murió en 1987, y con qué edad?"
+  },
+  {
+   "persona": "emilia-hija",
+   "texto": "¿Emilia, la hermana de la yaya Carmen, murió en 2018? ¿Se casó y tuvo hijos?"
+  },
+  {
+   "persona": "josefa",
+   "texto": "¿De qué pueblo era Josefa Algaba Sierra? ¿Cómo se llamaba su madre, la mujer de Luis Algaba?"
+  },
+  {
+   "persona": "francisco",
+   "texto": "¿Francisco Castellanos Navarro tuvo un molino en Corvera (Murcia)? ¿Tenía hermanos llamados Rafael o Juan?"
+  },
+  {
+   "persona": "juan-jose",
+   "texto": "¿Quiénes eran los padres de Juan José Izquierdo García? ¿De qué pueblo venían?"
+  },
+  {
+   "persona": "perpetuo",
+   "texto": "¿A alguien le suena un tío Perpetuo u Honesto, herrero en Tomelloso, hermano de Emiliana?"
+  },
+  {
+   "persona": "santiago",
+   "texto": "¿Santiago García Ortiz tenía una hermana Isabel en la calle Joaquín Costa? ¿En qué año murió?"
+  },
+  {
+   "persona": "eugenia",
+   "texto": "¿De qué pueblo era Eugenia Pertusa Picazo? ¿En qué año murió?"
+  },
+  {
+   "persona": "carmen-garcia",
+   "texto": "¿En qué año y en qué pueblo nació la abuela Carmen García Pertusa?"
+  },
+  {
+   "persona": "juan-antonio",
+   "texto": "¿En qué año nació el abuelo Juan Antonio Izquierdo Culebras? ¿Tuvo hermanos?"
   }
  ]
 }
