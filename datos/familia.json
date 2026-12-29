@@ -399,62 +399,68 @@
   {
    "id": "juan-culebras",
    "nombre": "Juan",
-   "apellidos": "Culebras",
+   "apellidos": "Culebras de Villanueva",
    "sexo": "H",
    "nacimiento": {
-    "lugar": "barrax"
+    "fecha": "~1821",
+    "lugar": "barrax",
+    "certeza": "probable"
    },
    "padre": null,
    "madre": null,
    "certeza": "confirmado",
-   "pendientes": [
-    "Averiguar su segundo apellido."
-   ]
+   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables."
   },
   {
    "id": "maria-escribano",
    "nombre": "María",
-   "apellidos": "Escribano",
+   "apellidos": "Escribano Toledo",
    "sexo": "M",
    "nacimiento": {
-    "lugar": "barrax"
+    "fecha": "~1819",
+    "lugar": "barrax",
+    "certeza": "probable"
    },
    "padre": null,
    "madre": null,
    "certeza": "confirmado",
-   "pendientes": [
-    "Averiguar su segundo apellido."
-   ]
+   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables."
   },
   {
    "id": "juan-perez",
    "nombre": "Juan",
-   "apellidos": "Pérez",
+   "apellidos": "Pérez Cerro",
    "sexo": "H",
    "nacimiento": {
-    "lugar": "barrax"
+    "fecha": "~1803",
+    "lugar": "barrax",
+    "certeza": "probable"
    },
    "padre": null,
    "madre": null,
    "certeza": "confirmado",
-   "pendientes": [
-    "Averiguar su segundo apellido."
-   ]
+   "defuncion": {
+    "fecha": "~1868"
+   },
+   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables."
   },
   {
    "id": "francisca-andres",
    "nombre": "Francisca",
-   "apellidos": "Andrés",
+   "apellidos": "Andrés Sánchez",
    "sexo": "M",
    "nacimiento": {
-    "lugar": "barrax"
+    "fecha": "~1807",
+    "lugar": "barrax",
+    "certeza": "probable"
    },
    "padre": null,
    "madre": null,
    "certeza": "confirmado",
-   "pendientes": [
-    "Averiguar su segundo apellido."
-   ]
+   "defuncion": {
+    "fecha": "~1868"
+   },
+   "biografia": "Su nombre, su primer apellido y su pueblo salen de la partida de bautismo de su nieta Emiliana. El segundo apellido y los años salen de FamilySearch y son probables."
   },
   {
    "id": "jose-culebras",
@@ -1142,11 +1148,15 @@
     "guillerma",
     "francisca-eladia",
     "juan-fernando",
-    "benjamin"
+    "benjamin",
+    "juan-culebras",
+    "maria-escribano",
+    "juan-perez",
+    "francisca-andres"
    ],
    "certeza": "probable",
-   "transcripcion": "Emiliana Culebras Perez, mujer, KGLN-RXC, nacimiento 3 de mayo de 1884. Padres: Jose Culebras Escribano (1845), M84T-564, y Guadalupe Guillerma Juliana Peres Andres (1847), KGLN-RXD. Otros hijos: una niña sin nombre, 25 de septiembre de 1871 (M84T-5DF); Francisca Eladia, 18 de febrero de 1874 (M8HZ-6P1); Juan Fernando, 20 de diciembre de 1879 (M8H3-185); Benjamin, 9 de enero de 1883, muerto ese año (LQYY-H6Z).",
-   "contexto": "Resultados de buscar «Culebras Pérez» entre los nacidos en Barrax. La partida de bautismo de Emiliana confirma su fecha y sus padres. De los hermanos solo hay lo que dice FamilySearch, un árbol que rellenan los usuarios: falta ver sus partidas.",
+   "transcripcion": "Emiliana Culebras Perez, mujer, KGLN-RXC, nacimiento 3 de mayo de 1884. Padres: Jose Culebras Escribano (1845), M84T-564, y Guadalupe Guillerma Juliana Peres Andres (1847), KGLN-RXD. Otros hijos: una niña sin nombre, 25 de septiembre de 1871 (M84T-5DF); Francisca Eladia, 18 de febrero de 1874 (M8HZ-6P1); Juan Fernando, 20 de diciembre de 1879 (M8H3-185); Benjamin, 9 de enero de 1883, muerto ese año (LQYY-H6Z). Abuelos paternos: Juan Culebras De Villanueva (1821) y Maria Escribano Toledo (1819). Abuelos maternos: Juan Perez Cerro (1803–1868) y Francisca Antonia Andres Sanchez (1807–1868).",
+   "contexto": "Resultados de buscar «Culebras Pérez» entre los nacidos en Barrax. La partida de bautismo de Emiliana confirma su fecha y sus padres. De los hermanos solo hay lo que dice FamilySearch, un árbol que rellenan los usuarios: falta ver sus partidas. Los abuelos coinciden con los de la partida. El cuadro de FamilySearch sigue más atrás, hasta principios del siglo XVIII, pero aquí no se ha copiado.",
    "fuente": {
     "nombre": "FamilySearch, ficha de Emiliana Culebras Pérez",
     "url": "https://www.familysearch.org/tree/person/details/KGLN-RXC",
