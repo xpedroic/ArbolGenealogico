@@ -1,6 +1,6 @@
 # Árbol genealógico: guía de trabajo
 
-Web estática en español, sin compilación. Los datos viven en `datos/familia.json`; `js/datos.js` deduce lo demás (parentescos, ramas, generaciones). Tras tocar datos: `node scripts/validar.mjs`.
+Web estática en español, sin compilación. Los datos viven en `datos/familia.json`; `js/datos.js` deduce lo demás (parentescos, ramas, generaciones). Tras tocar datos **o código**, y antes de cada commit: `node scripts/validar.mjs`. También pone la versión de los archivos en `index.html`; sin eso, un móvil con copia antigua mezcla archivos y la web no abre (GitHub Pages los guarda 10 minutos).
 
 ## Formato
 - `meta`: `titulo`, `raiz` (id de la persona de partida), `ejemplo` (true muestra el aviso de familia inventada).

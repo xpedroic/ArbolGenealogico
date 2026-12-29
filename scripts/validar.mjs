@@ -1,4 +1,5 @@
 // Comprueba datos/familia.json. Uso: node scripts/validar.mjs
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 const D = JSON.parse(fs.readFileSync(new URL('../datos/familia.json', import.meta.url)));
 const errores = [];
@@ -77,5 +78,12 @@ for (const a of D.apellidos ?? []) {
   lugar(a.lugar, a.nombre);
   for (const m of a.menciones) if (!m.anio || !m.fuente?.nombre) e(`Apellido ${a.nombre}: mención sin año o sin fuente`); else if (m.documento && !docs.has(m.documento)) e(`Apellido ${a.nombre}: documento «${m.documento}» no existe`);
 }
+// Versión de los archivos en index.html: cambia sola cuando cambia el código.
+const js = fs.readdirSync(new URL('../js/', import.meta.url)).filter(f => f.endsWith('.js')).sort(), h = createHash('sha256');
+for (const f of [...js.map(f => 'js/' + f), 'css/estilo.css']) h.update(fs.readFileSync(new URL('../' + f, import.meta.url)));
+const v = h.digest('hex').slice(0, 8), indice = new URL('../index.html', import.meta.url), antes = fs.readFileSync(indice, 'utf8');
+const ahora = antes.replace(/(css\/estilo\.css|js\/app\.js)\?v=\w+/g, `$1?v=${v}`)
+  .replace(/(<script type="importmap">).*?(<\/script>)/, (_, a, b) => a + JSON.stringify({ imports: Object.fromEntries(js.map(f => [`./js/${f}`, `./js/${f}?v=${v}`])) }) + b);
+if (ahora !== antes) { fs.writeFileSync(indice, ahora); console.log(`Versión ${v} escrita en index.html.`); }
 if (errores.length) { console.error(errores.join('\n')); process.exit(1); }
 console.log(`Datos correctos: ${P.size} personas, ${docs.size} documentos.`);
