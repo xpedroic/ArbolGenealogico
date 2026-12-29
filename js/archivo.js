@@ -2,7 +2,7 @@
 import { D, P, DOC, TIPOS, CERTEZA, esc, nombre, fecha, lugar, anio } from './datos.js';
 import { lienzo } from './lienzo.js';
 
-export const tarjeta = d => `<button class="doc" data-d="${d.id}">${d.imagen ? `<img src="${esc(d.imagen)}" alt="" loading="lazy">` : `<span class="sinimg">${esc((d.transcripcion || 'Sin imagen').slice(0, 160))}</span>`}<strong>${esc(d.titulo)}</strong><small>${esc([TIPOS[d.tipo], fecha(d.fecha)].filter(Boolean).join(', '))}</small></button>`;
+export const tarjeta = d => `<button class="doc" data-d="${d.id}">${d.imagen ? `<img src="${esc(d.imagen)}" alt="" loading="lazy">` : `<span class="sinimg">${esc((d.transcripcion || 'Sin imagen').slice(0, 90))}</span>`}<strong>${esc(d.titulo)}</strong><small>${esc([TIPOS[d.tipo], fecha(d.fecha)].filter(Boolean).join(', '))}</small></button>`;
 
 export function archivo(caja, { ir }) {
   const hay = Object.keys(TIPOS).filter(t => D.documentos.some(d => d.tipo === t));
@@ -19,7 +19,8 @@ export function visor(dlg, id, ir) {
   const d = DOC.get(id);
   if (!d) { if (dlg.open) dlg.close(); return; }
   const url = /^https?:\/\//.test(d.fuente?.url ?? '') ? d.fuente.url : '';
-  dlg.innerHTML = `<div class="lamina">${d.imagen ? `<img src="${esc(d.imagen)}" alt="${esc(d.titulo)}" draggable="false"><div class="controles"><button data-z="1.4" aria-label="Acercar">+</button><button data-z="0.7" aria-label="Alejar">−</button></div>` : '<p class="vacio">Este documento no tiene imagen.</p>'}</div>
+  dlg.classList.toggle('sinfoto', !d.imagen);
+  dlg.innerHTML = `<div class="lamina">${d.imagen ? `<img src="${esc(d.imagen)}" alt="${esc(d.titulo)}" draggable="false"><div class="controles"><button data-z="1.4" aria-label="Acercar">+</button><button data-z="0.7" aria-label="Alejar">−</button></div>` : ''}</div>
     <div class="datos"><button class="cerrar" aria-label="Cerrar">×</button><h2>${esc(d.titulo)}</h2><p>${esc([TIPOS[d.tipo], fecha(d.fecha), lugar(d.lugar)].filter(Boolean).join(', '))}</p>
     ${d.transcripcion ? `<h3>Transcripción</h3><blockquote>${esc(d.transcripcion)}</blockquote>` : ''}
     ${d.contexto ? `<h3>Contexto</h3><p>${esc(d.contexto)}</p>` : ''}

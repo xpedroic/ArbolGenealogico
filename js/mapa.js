@@ -17,7 +17,7 @@ export async function mapa(caja, { ir }) {
   const cuna = (D.apellidos ?? []).filter(a => D.lugares[a.lugar]);
   const gente = v => new Set(v.map(x => x.p.id)).size;
   const orden = [...sitios].sort((a, b) => gente(b[1]) - gente(a[1]));
-  caja.innerHTML = `<div class="mapa"><div id="plano"></div><section class="lugares"><h2>Lugares</h2>${orden.length ? '' : '<p>Aún no se sabe dónde nació ninguno de los antepasados.</p>'}<ul>${orden.map(([l, v]) => `<li><button data-l="${l}">${esc(D.lugares[l].nombre)} <small>${gente(v)}</small></button></li>`).join('')}</ul>${orden.length ? '<p>Las líneas siguen a cada familia desde donde nacieron los padres hasta donde nacieron los hijos.</p>' : ''}${cuna.length ? `<h3>Posible origen de los apellidos</h3><ul>${cuna.map(a => `<li><button data-l="${a.lugar}">${esc(D.lugares[a.lugar].nombre)}</button></li>`).join('')}</ul>` : ''}</section></div>`;
+  caja.innerHTML = `<div class="mapa"><div id="plano"></div><section class="lugares"><h2>Lugares</h2>${orden.length ? '' : '<p>Aún no se sabe dónde nació ninguno de los antepasados.</p>'}<ul>${orden.map(([l, v]) => `<li><button data-l="${l}">${esc(D.lugares[l].nombre)} <small>${gente(v)}</small></button></li>`).join('')}</ul>${orden.length > 1 ? '<p>Las líneas siguen a cada familia desde donde nacieron los padres hasta donde nacieron los hijos.</p>' : ''}${cuna.length ? `<h3>Posible origen de los apellidos</h3><ul>${cuna.map(a => `<li><button data-l="${a.lugar}">${esc(D.lugares[a.lugar].nombre)}</button></li>`).join('')}</ul>` : ''}</section></div>`;
   const plano = caja.querySelector('#plano');
   const L = await leaflet().catch(() => null);
   if (!plano.isConnected) return;

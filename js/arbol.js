@@ -49,7 +49,7 @@ export function arbol(caja, { centro, ir }) {
   caja.innerHTML = `<div class="arbol"><svg width="100%" height="100%" aria-label="Árbol de ${esc(nombre(c))}"><g>
     <g class="ramas">${lineas.map(d => `<path d="${d}"/>`).join('')}</g>
     ${nodos.map(({ p, x, y, cl }) => `<g class="nodo ${cl} ${p.certeza}" data-p="${p.id}" tabindex="0" role="button" aria-label="${esc(`${nombre(p)}, ${vida(p)}`)}" transform="translate(${x - W / 2} ${y - H / 2})" style="--c:${rama(p.id)}">
-      <rect width="${W}" height="${H}" rx="5"/><text class="l0" x="12" y="27">${esc(p.nombre)}</text><text class="l1" x="12" y="45">${esc(p.apellidos)}</text><text class="l2" x="12" y="62">${esc(vida(p))}</text></g>`).join('')}
+      <rect width="${W}" height="${H}" rx="5"/><text class="l0" x="12" y="27"${p.nombre.length > 17 ? ` textLength="${W - 24}" lengthAdjust="spacingAndGlyphs"` : ''}>${esc(p.nombre)}</text><text class="l1" x="12" y="45">${esc(p.apellidos)}</text><text class="l2" x="12" y="62">${esc(vida(p))}</text></g>`).join('')}
   </g></svg>
   <div class="modos" role="group" aria-label="Quién se muestra"><button data-m="directa" aria-pressed="${modo === 'directa'}">Familia directa</button><button data-m="toda" aria-pressed="${modo === 'toda'}">Toda la familia</button></div>
   <div class="controles"><button data-z="1.3" aria-label="Acercar">+</button><button data-z="0.77" aria-label="Alejar">−</button><button data-z="0">Ver todo</button></div>

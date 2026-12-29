@@ -7,7 +7,7 @@ export function ficha(el, id, { centro, ir }) {
   if (!p) { el.innerHTML = ''; return; }
   const h = [], dato = (f, t, l, x, d) => h.push({ f, t, l, x, d }), f = p.sexo === 'M';
   if (!p.vivo) {
-    if (p.nacimiento?.fecha || p.nacimiento?.lugar) dato(p.nacimiento.fecha, 'Nacimiento', p.nacimiento.lugar);
+    if (p.nacimiento?.fecha || p.nacimiento?.lugar) dato(p.nacimiento.fecha, p.nacimiento.certeza ? 'Nacimiento, sin confirmar' : 'Nacimiento', p.nacimiento.lugar);
     for (const q of parejas(id)) { const u = union(id, q.id); if (u?.fecha) dato(u.fecha, `Boda con ${nombre(q)}`, u.lugar); }
     for (const x of hijos(id)) if (!x.vivo && nace(x)) dato(x.nacimiento.fecha, `Nace ${x.sexo === 'M' ? 'su hija' : 'su hijo'} ${x.nombre}`, x.nacimiento.lugar);
     for (const x of p.hechos ?? []) dato(x.fecha, x.titulo, x.lugar, x.texto, x.documento);

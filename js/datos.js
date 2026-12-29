@@ -34,7 +34,7 @@ export function fecha(f) {
 }
 const corto = f => f ? (/^[~<>]/.test(f) ? 'h. ' : '') + anio(f) : '?';
 export const vida = p => p.vivo ? (p.nacimiento?.fecha ? `años ${anio(p.nacimiento.fecha)}` : '') :
-  !p.nacimiento?.fecha && !p.defuncion?.fecha ? 'sin fechas' : `${corto(p.nacimiento?.fecha)} – ${corto(p.defuncion?.fecha)}`;
+  !p.nacimiento?.fecha && !p.defuncion?.fecha ? 'sin fechas' : `${p.nacimiento?.certeza ? `¿${anio(p.nacimiento.fecha)}?` : corto(p.nacimiento?.fecha)} – ${corto(p.defuncion?.fecha)}`;
 
 export const nace = p => anio(p.nacimiento?.fecha);
 export const muere = p => anio(p.defuncion?.fecha);
@@ -46,6 +46,9 @@ export function estadoEn(p, a) {
   if (p.vivo) return 'vive';
   return a - n > 100 ? 'fue' : a - n > 80 ? 'quizas' : 'vive';
 }
+// El paso del tiempo solo se entiende si se sabe cuándo nació la mayoría: hasta entonces no se enseña.
+const difuntos = D.personas.filter(p => !p.vivo);
+export const hayTiempo = difuntos.filter(nace).length >= Math.max(3, difuntos.length * .6);
 export const vivosEn = a => D.personas.filter(p => estadoEn(p, a) === 'vive');
 export const primerAnio = Math.min(...D.personas.map(nace).filter(Boolean), HOY);
 

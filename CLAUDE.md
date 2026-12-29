@@ -4,12 +4,13 @@ Web estática en español, sin compilación. Los datos viven en `datos/familia.j
 
 ## Formato
 - `meta`: `titulo`, `raiz` (id de la persona de partida), `ejemplo` (true muestra el aviso de familia inventada).
-- Persona: `id, nombre, apellidos, sexo (H|M), vivo, nacimiento{fecha,lugar}, defuncion{fecha,lugar}, oficio, padre, madre, foto, biografia, hechos[{fecha,titulo,lugar,texto,documento}], pendientes[], certeza`.
+- Persona: `id, nombre, apellidos, sexo (H|M), vivo, nacimiento{fecha,lugar,certeza}, defuncion{fecha,lugar}, oficio, padre, madre, foto, biografia, hechos[{fecha,titulo,lugar,texto,documento}], pendientes[], certeza`.
 - Fechas: `1893-04-12`, `1893-04`, `1893`, con prefijo `~` (hacia), `<` (antes de) o `>` (después de).
+- `nacimiento.certeza` (probable o hipotesis) solo se pone si la persona es segura pero la fecha no: se muestra «¿1884?».
 - `lugar` es una clave de `lugares`. `certeza`: confirmado, probable o hipotesis.
 - Documento: `id, tipo, titulo, fecha, lugar, personas[], imagen, transcripcion, fuente{nombre,url,signatura}, certeza, posible, pariente`. `pariente` (id de una persona fallecida) lo muestra en su ficha como posible pariente: mismos dos apellidos y mismo pueblo. `posible` (id de una persona fallecida) muestra el recorte en su ficha como coincidencia de nombre sin confirmar.
 - `apellidos`: rastros de gente con el mismo apellido, `{nombre, persona, lugar, origen, fuente, menciones[{anio,titulo,texto,fuente,documento}]}`. Nunca se presentan como antepasados.
-- La vista Tiempo y el control de año aparecen solos cuando hay al menos tres personas con fecha de nacimiento.
+- La vista Tiempo y el control de año aparecen solos cuando se sabe cuándo nació el 60 % de los fallecidos (`hayTiempo`).
 
 ## Reglas
 - **No inventar nada.** Cada dato sale de la familia o de una fuente citada. Coincidir en nombre y apellidos no basta: hace falta otro dato (fecha, lugar, cónyuge, padres). Si no, `hipotesis`, y lo que falta va a `pendientes`.
@@ -26,6 +27,8 @@ Web estática en español, sin compilación. Los datos viven en `datos/familia.j
 - Rechazan visitas automáticas: PARES, FamilySearch, BNE (Hemeroteca y datos), Prensa Histórica, Hispana, Geneanet, Combatientes.es, CECLM digital (UCLM), entomelloso.com. No se elude el bloqueo: se prepara la búsqueda para que la familia la abra y suba la captura o descarga.
 - **El archivo parroquial antiguo de Tomelloso consta como desaparecido** (La Voz de Tomelloso, artículo sobre Ortiz, 2022). La vía principal es el Registro Civil de Tomelloso (desde 1871). El investigador Rafael Olmedo Pérez aporta datos que había en ese archivo.
 - Serie útil: «De los apellidos de Tomelloso», de Ángel Martín-Fontecha, en La Voz de Tomelloso.
-- Pistas de origen por confirmar: Culebras Pérez → Barrax (Albacete), padres José y Guillerma; Noblejas → Manzanares; Algaba → Campo de Montiel (Almedina); Pertusa → Vega Baja de Alicante.
+- FamilySearch lo consulta la familia y pega los resultados. Es un árbol de usuarios: como mucho `probable`, con el código de la ficha.
+- Culebras Pérez, de Barrax (Albacete): Emiliana (KGLN-RXC, 1884), hija de José Culebras Escribano (M84T-564) y Guillerma Pérez Andrés (KGLN-RXD). Falta un papel que la una a Juan José Izquierdo García. Siguiente paso: los padres de ambos. En Barrax hay otra familia Culebras Pérez, la de Manuel Nicasio Culebras de Resa e Inés Pérez Díaz, sin relación probada.
+- Pistas de origen por confirmar: Noblejas → Manzanares; Algaba → Campo de Montiel (Almedina); Pertusa → Vega Baja de Alicante.
 - El certificado de nacimiento por internet solo sirve para inscripciones desde 1950; lo anterior se pide en persona o por correo.
 - Búsquedas ya hechas en BOE y Gaceta (formulario, frase exacta), sin resultado: Izquierdo Culebras, Pertusa Picazo, Algaba Sierra, Noblejas Lucendo. Por confirmar con la familia: un Francisco Castellanos Navarro con molino en Corvera, Murcia (BOE 27-7-1957, p. 3510).

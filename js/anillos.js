@@ -1,5 +1,5 @@
 // Vista principal: los ascendientes como anillos de un tronco cortado.
-import { D, P, HOY, RAMA, NEUTRO, esc, nombre, vida, ascendientes, rama, estadoEn, vivosEn, historiaEn, primerAnio, generaciones, nace } from './datos.js';
+import { D, P, HOY, RAMA, NEUTRO, esc, nombre, vida, ascendientes, rama, estadoEn, vivosEn, historiaEn, primerAnio, generaciones, nace, hayTiempo } from './datos.js';
 
 const R0 = 82, ANCHO = [78, 74, 68, 62, 92], TAU = Math.PI * 2;
 const RADIOS = ANCHO.reduce((r, w) => [...r, r.at(-1) + w], [R0]);
@@ -58,7 +58,7 @@ export function anillos(caja, { centro, ir }) {
       <h1>${esc(centro === D.meta.raiz ? D.meta.titulo : nombre(c))}</h1>
       <p class="lema">${centro === D.meta.raiz ? 'Cada anillo es una generación. Cuanto más cerca de la corteza, más atrás en el tiempo.' : `Los ascendientes de ${esc(c.nombre)}. <button class="enlace" data-volver>Volver a ${esc(P.get(D.meta.raiz).nombre)}</button>`}</p>
       <dl class="cifras"><div><dt>personas</dt><dd>${n}</dd></div><div><dt>generaciones</dt><dd>${generaciones}</dd></div><div><dt>documentos</dt><dd>${docs}</dd></div><div><dt>huecos por llenar</dt><dd>${huecos}</dd></div></dl>
-      ${D.personas.filter(nace).length < 3 ? '<div hidden>' : '<div class="crecer">'}
+      ${!hayTiempo ? '<div hidden>' : '<div class="crecer">'}
         <button class="boton" id="play">Ver crecer el árbol</button>
         <label for="anio">Año <output id="oanio">${HOY}</output></label>
         <input id="anio" type="range" min="${primerAnio}" max="${HOY}" value="${HOY}">

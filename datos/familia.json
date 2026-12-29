@@ -306,13 +306,19 @@
    "nombre": "Emiliana",
    "apellidos": "Culebras Pérez",
    "sexo": "M",
-   "nacimiento": {},
-   "padre": null,
-   "madre": null,
+   "nacimiento": {
+    "fecha": "1884-05-03",
+    "lugar": "barrax",
+    "certeza": "probable"
+   },
+   "padre": "jose-culebras",
+   "madre": "guillerma",
    "certeza": "confirmado",
    "pendientes": [
-    "Comprobar si nació en Barrax (Albacete) y si sus padres fueron José Culebras y Guillerma Pérez."
-   ]
+    "Comprobar que la Emiliana de FamilySearch es ella: mirar en su ficha si se casó con Juan José Izquierdo García.",
+    "Pedir su partida de nacimiento en Barrax (Albacete), 3 de mayo de 1884. Trae los nombres de los padres y de los cuatro abuelos."
+   ],
+   "biografia": "Los datos de nacimiento y los padres salen de FamilySearch y son probables: coinciden el nombre, los dos apellidos y un hermano que vivía en Tomelloso."
   },
   {
    "id": "santiago",
@@ -382,6 +388,91 @@
    "padre": null,
    "madre": "eusebia",
    "certeza": "confirmado"
+  },
+  {
+   "id": "jose-culebras",
+   "nombre": "José",
+   "apellidos": "Culebras Escribano",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1845"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "pendientes": [
+    "Averiguar el nombre de una hija nacida el 25 de septiembre de 1871.",
+    "Abrir su ficha en FamilySearch (M84T-564) para ver quiénes fueron sus padres."
+   ]
+  },
+  {
+   "id": "guillerma",
+   "nombre": "Guillerma",
+   "apellidos": "Pérez Andrés",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "~1847"
+   },
+   "padre": null,
+   "madre": null,
+   "certeza": "probable",
+   "biografia": "En FamilySearch figura con el nombre completo: Guadalupe Guillerma Juliana Peres Andres. El periódico de 1920 la llama Guillerma.",
+   "pendientes": [
+    "Comprobar si era hermana de Francisca Pérez Andrés, nacida en Barrax en 1843 e hija de José María Pérez Ramos y María Josefa Andrés García. Llevan los mismos dos apellidos. Se ve en su ficha de FamilySearch (KGLN-RXD)."
+   ]
+  },
+  {
+   "id": "francisca-eladia",
+   "nombre": "Francisca Eladia",
+   "apellidos": "Culebras Pérez",
+   "sexo": "M",
+   "nacimiento": {
+    "fecha": "1874-02-18"
+   },
+   "padre": "jose-culebras",
+   "madre": "guillerma",
+   "certeza": "probable"
+  },
+  {
+   "id": "juan-fernando",
+   "nombre": "Juan Fernando",
+   "apellidos": "Culebras Pérez",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1879-12-20"
+   },
+   "padre": "jose-culebras",
+   "madre": "guillerma",
+   "certeza": "probable"
+  },
+  {
+   "id": "perpetuo",
+   "nombre": "Perpetuo Honesto",
+   "apellidos": "Culebras Pérez",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "~1880",
+    "lugar": "barrax"
+   },
+   "padre": "jose-culebras",
+   "madre": "guillerma",
+   "certeza": "probable",
+   "oficio": "herrero"
+  },
+  {
+   "id": "benjamin",
+   "nombre": "Benjamín",
+   "apellidos": "Culebras Pérez",
+   "sexo": "H",
+   "nacimiento": {
+    "fecha": "1883-01-09"
+   },
+   "padre": "jose-culebras",
+   "madre": "guillerma",
+   "certeza": "probable",
+   "defuncion": {
+    "fecha": "1883"
+   }
   },
   {
    "id": "luis",
@@ -459,13 +550,14 @@
    "id": "1920-culebras-perez-tomelloso",
    "tipo": "prensa",
    "fecha": "1920-02-27",
-   "personas": [],
+   "personas": [
+    "perpetuo"
+   ],
    "imagen": "documentos/recortes/1920-culebras-perez-tomelloso.jpg",
-   "certeza": "hipotesis",
+   "certeza": "probable",
    "titulo": "Perpetuo Honesto Culebras Pérez, herrero en Tomelloso",
    "lugar": "barrax",
-   "pariente": "emiliana",
-   "contexto": "Tiene 39 años, está casado y es hijo de José y de Guillerma. Nació en Barrax (Albacete) y vivía en Tomelloso. El juzgado de Alcázar de San Juan lo cita por una causa judicial. Lleva los mismos dos apellidos que la bisabuela Emiliana y vivía en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
+   "contexto": "Tiene 39 años, está casado y es hijo de José y de Guillerma. Nació en Barrax (Albacete) y vivía en Tomelloso. El juzgado de Alcázar de San Juan lo cita por una causa judicial. En FamilySearch hay una Emiliana Culebras Pérez con los mismos padres, así que probablemente era hermano de la bisabuela.",
    "fuente": {
     "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive",
     "url": "https://archive.org/details/ElPuebloManchego_X_2739_19200227",
@@ -937,6 +1029,28 @@
     "nombre": "La Voz de Tomelloso, «De los apellidos de Tomelloso (XII). Navarro»",
     "url": "https://lavozdetomelloso.com/45069/www.saboresdelquijote.es"
    }
+  },
+  {
+   "id": "familysearch-culebras-perez",
+   "tipo": "otro",
+   "titulo": "La familia Culebras Pérez en FamilySearch",
+   "lugar": "barrax",
+   "personas": [
+    "emiliana",
+    "jose-culebras",
+    "guillerma",
+    "francisca-eladia",
+    "juan-fernando",
+    "benjamin"
+   ],
+   "certeza": "probable",
+   "transcripcion": "Emiliana Culebras Perez, mujer, KGLN-RXC, nacimiento 3 de mayo de 1884. Padres: Jose Culebras Escribano (1845), M84T-564, y Guadalupe Guillerma Juliana Peres Andres (1847), KGLN-RXD. Otros hijos: una niña sin nombre, 25 de septiembre de 1871 (M84T-5DF); Francisca Eladia, 18 de febrero de 1874 (M8HZ-6P1); Juan Fernando, 20 de diciembre de 1879 (M8H3-185); Benjamin, 9 de enero de 1883, muerto ese año (LQYY-H6Z).",
+   "contexto": "Resultados de buscar «Culebras Pérez» entre los nacidos en Barrax. Es un árbol que rellenan los usuarios, así que hay que confirmarlo con la partida. Los padres, José y Guillerma, son los mismos que declara el periódico de 1920 para Perpetuo, que vivía en Tomelloso. Falta un papel que una a esta Emiliana con Juan José Izquierdo García.",
+   "fuente": {
+    "nombre": "FamilySearch, ficha de Emiliana Culebras Pérez",
+    "url": "https://www.familysearch.org/tree/person/details/KGLN-RXC",
+    "signatura": "KGLN-RXC"
+   }
   }
  ],
  "apellidos": [
@@ -981,7 +1095,7 @@
    "nombre": "Culebras",
    "persona": "emiliana",
    "lugar": "culebras",
-   "origen": "Coincide con el nombre de un pueblo de Cuenca. Un genealogista con antepasados Culebras lo sitúa en la Alcarria y dice que hoy es más frecuente en Cuenca y Ciudad Real. La mejor pista para esta familia es Barrax (Albacete): allí salen Culebras en 1869, 1920 y 1932.",
+   "origen": "Coincide con el nombre de un pueblo de Cuenca. Un genealogista con antepasados Culebras lo sitúa en la Alcarria y dice que hoy es más frecuente en Cuenca y Ciudad Real. La mejor pista para esta familia es Barrax (Albacete): allí sale el apellido en 1869, 1920 y 1932, y allí aparece en FamilySearch una Emiliana Culebras Pérez nacida en 1884.",
    "fuente": {
     "nombre": "Viajeros del tiempo, «La familia Culebras»",
     "url": "https://www.verdesmontenegro.es/2019/06/la-familia-culebras.html"
@@ -1000,7 +1114,7 @@
     {
      "anio": 1920,
      "titulo": "Perpetuo Honesto Culebras Pérez, herrero en Tomelloso",
-     "texto": "Tiene 39 años, está casado y es hijo de José y de Guillerma. Nació en Barrax (Albacete) y vivía en Tomelloso. El juzgado de Alcázar de San Juan lo cita por una causa judicial. Lleva los mismos dos apellidos que la bisabuela Emiliana y vivía en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
+     "texto": "Tiene 39 años, está casado y es hijo de José y de Guillerma. Nació en Barrax (Albacete) y vivía en Tomelloso. El juzgado de Alcázar de San Juan lo cita por una causa judicial. En FamilySearch hay una Emiliana Culebras Pérez con los mismos padres, así que probablemente era hermano de la bisabuela.",
      "fuente": {
       "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive, núm. 2739",
       "url": "https://archive.org/details/ElPuebloManchego_X_2739_19200227"
@@ -1538,7 +1652,7 @@
     {
      "anio": 1920,
      "titulo": "Perpetuo Honesto Culebras Pérez, herrero en Tomelloso",
-     "texto": "Tiene 39 años, está casado y es hijo de José y de Guillerma. Nació en Barrax (Albacete) y vivía en Tomelloso. El juzgado de Alcázar de San Juan lo cita por una causa judicial. Lleva los mismos dos apellidos que la bisabuela Emiliana y vivía en el mismo pueblo: podría ser su hermano, pero falta comprobarlo.",
+     "texto": "Tiene 39 años, está casado y es hijo de José y de Guillerma. Nació en Barrax (Albacete) y vivía en Tomelloso. El juzgado de Alcázar de San Juan lo cita por una causa judicial. En FamilySearch hay una Emiliana Culebras Pérez con los mismos padres, así que probablemente era hermano de la bisabuela.",
      "fuente": {
       "nombre": "El Pueblo Manchego (Ciudad Real), en Internet Archive, núm. 2739",
       "url": "https://archive.org/details/ElPuebloManchego_X_2739_19200227"

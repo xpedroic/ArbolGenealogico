@@ -1,4 +1,4 @@
-import { D, P, esc, nombre, vida, rama, buscar, gedcom, nace } from './datos.js';
+import { D, P, esc, nombre, vida, rama, buscar, gedcom, hayTiempo } from './datos.js';
 import { anillos } from './anillos.js';
 import { arbol } from './arbol.js';
 import { tiempo } from './tiempo.js';
@@ -11,7 +11,7 @@ const VISTAS = { anillos: ['Anillos', anillos], arbol: ['Árbol', arbol], tiempo
 const $ = s => document.querySelector(s);
 let antes = {};
 // Con menos de tres personas fechadas la línea del tiempo no dice nada: se oculta hasta que haya datos.
-if (D.personas.filter(nace).length < 3) delete VISTAS.tiempo;
+if (!hayTiempo) delete VISTAS.tiempo;
 
 // Todo el estado vive en la dirección, así cualquier ficha se puede compartir con un enlace.
 function leer() {

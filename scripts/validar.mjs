@@ -28,6 +28,7 @@ for (const p of D.personas) {
     fecha(h.fecha, p.id); lugar(h.lugar, p.id);
     if (h.documento && !docs.has(h.documento)) e(`${p.id}: documento «${h.documento}» no existe`);
   }
+  if (p.nacimiento?.certeza && !['probable', 'hipotesis'].includes(p.nacimiento.certeza)) e(`${p.id}: certeza del nacimiento no válida`);
   const n = +p.nacimiento?.fecha?.match(/\d{4}/)?.[0], d = +p.defuncion?.fecha?.match(/\d{4}/)?.[0];
   if (n && d && (d < n || d - n > 112)) e(`${p.id}: vida imposible (${n}–${d})`);
   for (const k of ['padre', 'madre']) {
