@@ -331,7 +331,7 @@
    "madre": null,
    "certeza": "confirmado",
    "pendientes": [
-    "Pedir su partida de matrimonio en Tomelloso, 16 de febrero de 1914. Suele decir la edad, el pueblo y los padres de los novios."
+    "Pedir su partida de matrimonio en Tomelloso, 16 de febrero de 1914. Suele decir la edad, el oficio, el pueblo y los padres de los novios."
    ]
   },
   {
@@ -1809,7 +1809,7 @@
     "documento": "2026-fechas-cementerios"
    },
    "pendientes": [
-    "Pedir su partida de defunción (29 de marzo de 1918): suele decir el pueblo donde nació, los padres y el nombre de su mujer, de apellido García."
+    "Pedir su partida de defunción (29 de marzo de 1918): suele decir el oficio, el pueblo donde nació, los padres y el nombre de su mujer, de apellido García. Si pone barbero, es el de las guías de 1900 a 1911."
    ]
   },
   {
@@ -3435,6 +3435,43 @@
     "url": "https://www.boe.es/datos/pdfs/BOE//1943/224/A07878-07882.pdf",
     "signatura": "núm. 224, p. 7880"
    }
+  },
+  {
+   "id": "1900-barberos-izquierdo",
+   "tipo": "otro",
+   "titulo": "Juan y Francisco Izquierdo, barberos en Tomelloso",
+   "fecha": "1900",
+   "lugar": "tomelloso",
+   "personas": [],
+   "imagen": "documentos/recortes/1900-barberos-izquierdo.jpg",
+   "transcripcion": "Peluquerías: Araque (Ramón). Blanco (Mariano). Cano (Antonio). Cano (Juan Ángel). Díaz (Aquilino). Hervás (Gumersindo). Izquierdo (Francisco). Izquierdo (Juan). Martínez (Tomás). Mulas (Arcadio). Munilla (Aurelio). Munilla (Sixto). Perales (Francisco).",
+   "contexto": "Barberías de Tomelloso en una guía comercial de 1900: están Francisco Izquierdo y Juan Izquierdo. Los dos siguen en las guías de 1901, 1902, 1903, 1904, 1905, 1908, 1910 y 1911. Juan podría ser Juan Izquierdo Parra, que nació hacia 1860 y murió en 1918, y Francisco, un hermano u otro pariente. La familia recuerda una barbería de unos Izquierdo en el pueblo. La guía solo da un apellido, así que falta confirmarlo.",
+   "certeza": "hipotesis",
+   "posible": "juan-izquierdo",
+   "foco": "0% 62%",
+   "fuente": {
+    "nombre": "Anuario Riera, en la Biblioteca Patrimonial Digital de la Universitat de Barcelona",
+    "url": "https://bipadi.ub.edu/digital/collection/anuarioriera/id/7338",
+    "signatura": "año 1900, p. 872"
+   }
+  },
+  {
+   "id": "1903-barberos-culebras",
+   "tipo": "otro",
+   "titulo": "Francisco y Mariano Culebras, barberos en Tomelloso",
+   "fecha": "1903",
+   "lugar": "tomelloso",
+   "personas": [],
+   "imagen": "documentos/recortes/1903-barberos-culebras.jpg",
+   "transcripcion": "Barberías: Araque (Ramón). Blanco (Francisco). Cano (Antonio). Cano (Juan Ángel). Candell (Juan V.). Coronado (José M.ª). Culebras (Francisco). Culebras (Mariano). Díaz (Aquilino). Hervás (Gumersindo). Izquierdo (Francisco). Izquierdo (Juan). Martínez (Tomás). Mulas (Arcadio). Munilla (Aurelio). Munilla (Sixto). Perales (Francisco). Romero (José).",
+   "contexto": "En la lista de barberías de Tomelloso salen Francisco y Mariano Culebras, junto a Francisco y Juan Izquierdo. Francisco Culebras aparece ya en 1901, y Mariano sigue en 1911. La bisabuela Emiliana Culebras, de Barrax, se casó en Tomelloso con un Izquierdo en 1914, y allí vivía también Perpetuo, su probable hermano. Podrían ser parientes suyos, pero la guía no da el segundo apellido ni el pueblo de origen.",
+   "certeza": "hipotesis",
+   "foco": "0% 45%",
+   "fuente": {
+    "nombre": "Anuario Riera, en la Biblioteca Patrimonial Digital de la Universitat de Barcelona",
+    "url": "https://bipadi.ub.edu/digital/collection/anuarioriera/id/11162",
+    "signatura": "año 1903, p. 1003"
+   }
   }
  ],
  "apellidos": [
@@ -3474,6 +3511,16 @@
      "documento": "lavoz-galeras"
     },
     {
+     "anio": 1900,
+     "titulo": "Juan y Francisco Izquierdo, barberos en Tomelloso",
+     "texto": "Barberías de Tomelloso en una guía comercial de 1900: están Francisco Izquierdo y Juan Izquierdo. Los dos siguen en las guías de 1901, 1902, 1903, 1904, 1905, 1908, 1910 y 1911. Juan podría ser Juan Izquierdo Parra, que nació hacia 1860 y murió en 1918, y Francisco, un hermano u otro pariente. La familia recuerda una barbería de unos Izquierdo en el pueblo. La guía solo da un apellido, así que falta confirmarlo.",
+     "fuente": {
+      "nombre": "Anuario Riera, en la Biblioteca Patrimonial Digital de la Universitat de Barcelona, año 1900, p. 872",
+      "url": "https://bipadi.ub.edu/digital/collection/anuarioriera/id/7338"
+     },
+     "documento": "1900-barberos-izquierdo"
+    },
+    {
      "anio": 1988,
      "titulo": "Juan Antonio Izquierdo Culebras, donante de sangre",
      "texto": "Su nombre está en la lista de 123 donantes homenajeados por la Hermandad de Donantes de Sangre de Tomelloso. La familia confirma que donaba sangre.",
@@ -3505,6 +3552,16 @@
       "url": "https://www.boe.es/datos/pdfs/BOE//1869/102/A00003-00004.pdf"
      },
      "documento": "1869-culebras-rubio-barrax"
+    },
+    {
+     "anio": 1903,
+     "titulo": "Francisco y Mariano Culebras, barberos en Tomelloso",
+     "texto": "En la lista de barberías de Tomelloso salen Francisco y Mariano Culebras, junto a Francisco y Juan Izquierdo. Francisco Culebras aparece ya en 1901, y Mariano sigue en 1911. La bisabuela Emiliana Culebras, de Barrax, se casó en Tomelloso con un Izquierdo en 1914, y allí vivía también Perpetuo, su probable hermano. Podrían ser parientes suyos, pero la guía no da el segundo apellido ni el pueblo de origen.",
+     "fuente": {
+      "nombre": "Anuario Riera, en la Biblioteca Patrimonial Digital de la Universitat de Barcelona, año 1903, p. 1003",
+      "url": "https://bipadi.ub.edu/digital/collection/anuarioriera/id/11162"
+     },
+     "documento": "1903-barberos-culebras"
     },
     {
      "anio": 1910,
@@ -4406,6 +4463,14 @@
   {
    "persona": "eugenia",
    "texto": "¿De qué pueblo era Eugenia Pertusa Picazo? ¿En qué año murió?"
+  },
+  {
+   "persona": "juan-izquierdo",
+   "texto": "¿Era barbero Juan Izquierdo Parra? ¿Y el Francisco Izquierdo que también tenía barbería era su hermano?"
+  },
+  {
+   "persona": "emiliana",
+   "texto": "¿Tenía Emiliana parientes barberos en Tomelloso, llamados Francisco o Mariano Culebras?"
   }
  ]
 }
