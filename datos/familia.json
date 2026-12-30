@@ -461,7 +461,8 @@
    },
    "biografia": "La familia confirma que nació en Argamasilla de Alba y que murió en 1987. Por la edad de su madre, tuvo que nacer antes de 1915. Fueron diez hermanos.",
    "pendientes": [
-    "Pedir su partida de defunción en Tomelloso, 1987: suele decir la fecha de nacimiento y los padres."
+    "Pedir su partida de defunción en Tomelloso, 1987: suele decir la fecha de nacimiento y los padres.",
+    "Pedir su partida de nacimiento literal en el Registro Civil de Argamasilla de Alba: las de esa época traen los nombres de los cuatro abuelos."
    ],
    "familysearch": "PDRT-D3L"
   },
@@ -778,7 +779,8 @@
    "madre": "paula-carmona",
    "certeza": "confirmado",
    "pendientes": [
-    "Pedir su partida de defunción (11 de noviembre de 1944): suele decir los padres. Si pone Benito y Paula, quedan confirmados ellos y los cuatro abuelos. Falta saber en qué pueblo murió."
+    "Pedir su partida de defunción (11 de noviembre de 1944): suele decir los padres. Si pone Benito y Paula, quedan confirmados ellos y los cuatro abuelos. Falta saber en qué pueblo murió.",
+    "También valdría la partida de nacimiento literal de Miguel o de cualquiera de sus hermanos: trae los abuelos maternos, que son los padres de Luciana."
    ],
    "defuncion": {
     "fecha": "1944-11-11",
@@ -2141,7 +2143,7 @@
    "padre": "benito-lucendo",
    "madre": "paula-carmona",
    "certeza": "hipotesis",
-   "biografia": "Podría ser hermano de Luciana: mismos apellidos, cinco años menor y del pueblo donde nació Miguel. Se fue a Madrid. Un hijo suyo, Tomás Lucendo Muñoz, fue profesor de la Escuela-Fábrica de Cerámica de Madrid.",
+   "biografia": "Podría ser hermano de Luciana y tío de Miguel: mismos apellidos, cinco años menor y del pueblo donde nació Miguel. Se fue a Madrid. Un hijo suyo, Tomás Lucendo Muñoz, fue profesor de la Escuela-Fábrica de Cerámica de Madrid.",
    "hechos": [
     {
      "fecha": "1868-10-17",
@@ -4331,7 +4333,7 @@
  "preguntas": [
   {
    "persona": "francisco-noblejas",
-   "texto": "Miguel Noblejas y sus hermanos eran diez. Además de Antonio, Tomás, Isabel y Antonia, ¿cómo se llamaban los otros cinco? ¿Con quién se casaron y qué hijos tuvieron?"
+   "texto": "Miguel Noblejas y sus hermanos eran diez. Además de Antonio, Tomás, Isabel y Antonia, ¿cómo se llamaban los otros cinco? ¿Alguno se llamaba Benito o Paula? ¿Con quién se casaron y qué hijos tuvieron?"
   },
   {
    "persona": "francisco",
