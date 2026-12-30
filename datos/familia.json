@@ -4472,5 +4472,383 @@
    "persona": "emiliana",
    "texto": "¿Tenía Emiliana parientes barberos en Tomelloso, llamados Francisco o Mariano Culebras?"
   }
+ ],
+ "novedades": [
+  {
+   "version": 29,
+   "fecha": "2026-12-30",
+   "titulo": "Novedades en la portada",
+   "texto": "La portada cuenta qué hay de nuevo, por fechas y desde el primer día. Cada vez que se actualice la web se añadirá una versión."
+  },
+  {
+   "version": 28,
+   "fecha": "2026-12-30",
+   "titulo": "Barberos Izquierdo y Culebras en Tomelloso",
+   "texto": "Juan y Francisco Izquierdo tenían barbería en 1900 y siguen en las guías comerciales hasta 1911. Juan podría ser Juan Izquierdo Parra. En las mismas listas están Francisco y Mariano Culebras. Falta confirmarlo.",
+   "enlaces": [
+    {
+     "texto": "Guía de 1900",
+     "doc": "1900-barberos-izquierdo"
+    },
+    {
+     "texto": "Guía de 1903",
+     "doc": "1903-barberos-culebras"
+    }
+   ]
+  },
+  {
+   "version": 27,
+   "fecha": "2026-12-30",
+   "titulo": "Qué papeles confirmarían a los padres de Luciana",
+   "texto": "Las fichas de Luciana y de sus hijos explican qué partidas hay que pedir y dónde.",
+   "enlaces": [
+    {
+     "texto": "Ver a Luciana",
+     "persona": "luciana"
+    }
+   ]
+  },
+  {
+   "version": 26,
+   "fecha": "2026-12-30",
+   "titulo": "Los posibles padres de Luciana Lucendo Carmona",
+   "texto": "Un árbol de 1945 da los padres y los abuelos de Tomás Lucendo Carmona, de Argamasilla de Alba, que pudo ser su hermano: Benito Lucendo Moya y Paula Carmona Fides. La familia confirma que Tomás Noblejas era guardia municipal, y se apartan 19 recortes ajenos.",
+   "enlaces": [
+    {
+     "texto": "Árbol de 1945",
+     "doc": "1945-arbol-lucendo-carmona"
+    },
+    {
+     "texto": "Luciana",
+     "persona": "luciana"
+    },
+    {
+     "texto": "Tomás Noblejas",
+     "persona": "tomas-noblejas"
+    }
+   ]
+  },
+  {
+   "version": 25,
+   "fecha": "2026-12-30",
+   "titulo": "Toda la familia en el árbol",
+   "texto": "Cada antepasado sale con sus hermanos, y estos con su pareja y sus hijos. Se añade a Antonio Noblejas Lucendo: ya se conocen cinco de los diez hermanos.",
+   "enlaces": [
+    {
+     "texto": "Ver el árbol",
+     "vista": "arbol"
+    }
+   ]
+  },
+  {
+   "version": 24,
+   "fecha": "2026-12-29",
+   "titulo": "Juan Francisco Castellanos Navarro, preso en Irún",
+   "texto": "La familia recuerda su nombre completo, que estuvo preso en Irún y a sus siete hermanos. Aparece un Eustaquio Castellanos Navarro, carabinero en 1937, aún sin confirmar.",
+   "enlaces": [
+    {
+     "texto": "Juan Francisco",
+     "persona": "francisco"
+    },
+    {
+     "texto": "Recorte de 1937",
+     "doc": "1937-eustaquio-castellanos-navarro"
+    }
+   ]
+  },
+  {
+   "version": 23,
+   "fecha": "2026-12-29",
+   "titulo": "Arreglo: la web se quedaba colgada",
+   "texto": "Pasaba en algunos móviles que guardaban una copia antigua. Ahora se cargan siempre los archivos nuevos."
+  },
+  {
+   "version": 22,
+   "fecha": "2026-12-29",
+   "titulo": "Siete recortes descartados",
+   "texto": "Al cruzarlos con las fechas de los cementerios se ve que no eran de la familia. Pasan a Dudas, con el motivo.",
+   "enlaces": [
+    {
+     "texto": "Ver los descartados",
+     "vista": "dudas"
+    }
+   ]
+  },
+  {
+   "version": 21,
+   "fecha": "2026-12-29",
+   "titulo": "Los hermanos de Carmen García Pertusa",
+   "texto": "La familia confirma que Eugenia y Santiago también eran García Pertusa.",
+   "enlaces": [
+    {
+     "texto": "Eugenia",
+     "persona": "eugenia-garcia"
+    },
+    {
+     "texto": "Santiago",
+     "persona": "santiago-garcia"
+    }
+   ]
+  },
+  {
+   "version": 20,
+   "fecha": "2026-12-29",
+   "titulo": "Fechas de cementerios y fotos",
+   "texto": "Llega un tatarabuelo nuevo, Juan Izquierdo Parra, que murió en 1918. También Antonia Noblejas Lucendo, con su marido y sus dos hijas, y las fechas de Francisco Noblejas Serrano, Luciana Lucendo Carmona, Emiliana y Josefa.",
+   "enlaces": [
+    {
+     "texto": "Juan",
+     "persona": "juan-izquierdo"
+    },
+    {
+     "texto": "Antonia",
+     "persona": "antonia-noblejas"
+    },
+    {
+     "texto": "Todas las fechas",
+     "doc": "2026-fechas-cementerios"
+    }
+   ]
+  },
+  {
+   "version": 19,
+   "fecha": "2026-12-29",
+   "titulo": "La familia confirma datos",
+   "texto": "El día en que murió Carmen García Pertusa, que Juan Antonio donaba sangre, el pueblo de Miguel y el año de su muerte, y que Juan Francisco Castellanos estuvo preso durante la guerra.",
+   "enlaces": [
+    {
+     "texto": "Carmen",
+     "persona": "carmen-garcia"
+    },
+    {
+     "texto": "Juan Antonio",
+     "persona": "juan-antonio"
+    }
+   ]
+  },
+  {
+   "version": 18,
+   "fecha": "2026-12-29",
+   "titulo": "Diez papeles de boletines y prensa local",
+   "texto": "Tomás e Isabel Noblejas Lucendo, la licencia de caza de Miguel, el homenaje a Juan Antonio como donante de sangre y Anselmo Algaba Sierra, mozo en 1943, que da una pista de la madre de Josefa: Antonia Sierra.",
+   "enlaces": [
+    {
+     "texto": "Anselmo",
+     "doc": "1943-anselmo-algaba-sierra"
+    },
+    {
+     "texto": "Licencia de Miguel",
+     "doc": "1932-miguel-noblejas-lucendo"
+    },
+    {
+     "texto": "Homenaje a Juan Antonio",
+     "doc": "1988-juan-antonio-izquierdo"
+    }
+   ]
+  },
+  {
+   "version": 17,
+   "fecha": "2026-12-29",
+   "titulo": "Cada persona, con sus papeles",
+   "texto": "Desde la ficha se abren sus documentos y las pistas de sus apellidos, y desde cada documento se vuelve a la persona."
+  },
+  {
+   "version": 16,
+   "fecha": "2026-12-29",
+   "titulo": "Los antepasados de Barrax, hasta hacia 1700",
+   "texto": "Entran 46 personas, casi todas de la rama de Emiliana y como probables. También Benancio y Antonio Lozano. Se estrena la vista Dudas, con lo que falta por confirmar.",
+   "enlaces": [
+    {
+     "texto": "Ver las dudas",
+     "vista": "dudas"
+    }
+   ]
+  },
+  {
+   "version": 15,
+   "fecha": "2026-12-29",
+   "titulo": "Miguel Noblejas Lucendo y su hija Emilia",
+   "texto": "Miguel nació en Argamasilla de Alba y murió en Tomelloso en 1987. Se añade a su hija Emilia, que murió en 2018.",
+   "enlaces": [
+    {
+     "texto": "Miguel",
+     "persona": "miguel"
+    },
+    {
+     "texto": "Emilia",
+     "persona": "emilia-hija"
+    }
+   ]
+  },
+  {
+   "version": 14,
+   "fecha": "2026-12-29",
+   "titulo": "Apellidos y años de los abuelos de Emiliana",
+   "texto": "Juan Culebras de Villanueva, María Escribano Toledo, Juan Pérez Cerro y Francisca Andrés Sánchez. Los segundos apellidos y los años son probables.",
+   "enlaces": [
+    {
+     "texto": "Juan Culebras",
+     "persona": "juan-culebras"
+    },
+    {
+     "texto": "María",
+     "persona": "maria-escribano"
+    },
+    {
+     "texto": "Juan Pérez",
+     "persona": "juan-perez"
+    },
+    {
+     "texto": "Francisca",
+     "persona": "francisca-andres"
+    }
+   ]
+  },
+  {
+   "version": 13,
+   "fecha": "2026-12-29",
+   "titulo": "Aparece la partida de bautismo de Emiliana",
+   "texto": "Es de 1884, de Barrax (Albacete). Confirma a sus padres, da los nombres de sus cuatro abuelos y hasta apunta su boda en Tomelloso en 1914.",
+   "enlaces": [
+    {
+     "texto": "Leer la partida",
+     "doc": "1884-bautismo-emiliana"
+    }
+   ]
+  },
+  {
+   "version": 12,
+   "fecha": "2026-12-29",
+   "titulo": "La familia Culebras Pérez, de Barrax",
+   "texto": "FamilySearch da los probables padres de Emiliana, José Culebras Escribano y Guillerma Pérez Andrés, y cuatro hermanos.",
+   "enlaces": [
+    {
+     "texto": "José",
+     "persona": "jose-culebras"
+    },
+    {
+     "texto": "Guillerma",
+     "persona": "guillerma"
+    }
+   ]
+  },
+  {
+   "version": 11,
+   "fecha": "2026-12-29",
+   "titulo": "Diez recortes más",
+   "texto": "El mejor: Perpetuo Honesto Culebras Pérez, herrero en Tomelloso en 1920 y probable hermano de Emiliana. También sale Quintín Algaba, panadero de Tomelloso, aún sin confirmar.",
+   "enlaces": [
+    {
+     "texto": "Recorte de Perpetuo",
+     "doc": "1920-culebras-perez-tomelloso"
+    },
+    {
+     "texto": "Recorte de Quintín",
+     "doc": "1939-quintin-algaba"
+    }
+   ]
+  },
+  {
+   "version": 10,
+   "fecha": "2026-12-29",
+   "titulo": "Primeros recortes en imagen",
+   "texto": "Veintiún recortes de boletines y prensa con el nombre marcado. Se retira una obra de teatro que no tenía que ver. Más tarde se descartaron todos: solo coincidía el apellido o los datos no cuadraban.",
+   "enlaces": [
+    {
+     "texto": "Ver los descartados",
+     "vista": "dudas"
+    }
+   ]
+  },
+  {
+   "version": 9,
+   "fecha": "2026-12-29",
+   "titulo": "Los apellidos en la posguerra",
+   "texto": "Menciones de Picazo, Navarro, Ortiz y Castellanos en las listas de víctimas de Alcázar de San Juan. Más tarde se descartaron: no eran de la familia."
+  },
+  {
+   "version": 8,
+   "fecha": "2026-12-29",
+   "titulo": "De los vivos, solo el nombre",
+   "texto": "La web es pública, así que de las personas vivas se enseñan solo el nombre y el parentesco. El árbol gana botones para ver más o menos familia."
+  },
+  {
+   "version": 7,
+   "fecha": "2026-12-29",
+   "titulo": "Hermanas, tíos y sus parejas",
+   "texto": "Entran quince familiares, y la vista Árbol empieza a mostrar hermanos y tíos.",
+   "enlaces": [
+    {
+     "texto": "Ver el árbol",
+     "vista": "arbol"
+    }
+   ]
+  },
+  {
+   "version": 6,
+   "fecha": "2026-12-29",
+   "titulo": "Los apellidos en el Tomelloso antiguo",
+   "texto": "Primeras menciones de García, Castellanos y Ortiz en artículos de La Voz de Tomelloso, desde 1604. No son antepasados: solo comparten el apellido."
+  },
+  {
+   "version": 5,
+   "fecha": "2026-12-29",
+   "titulo": "Eusebia Chaparro, confirmada",
+   "texto": "Había dudas con su nombre. La familia confirma que era Eusebia.",
+   "enlaces": [
+    {
+     "texto": "Ver a Eusebia",
+     "persona": "eusebia"
+    }
+   ]
+  },
+  {
+   "version": 4,
+   "fecha": "2026-12-29",
+   "titulo": "Cuatro tatarabuelos",
+   "texto": "Luis Algaba, Francisco Noblejas, Luciana Lucendo y Eusebia Chaparro, todos de la rama materna.",
+   "enlaces": [
+    {
+     "texto": "Luis",
+     "persona": "luis"
+    },
+    {
+     "texto": "Francisco",
+     "persona": "francisco-noblejas"
+    },
+    {
+     "texto": "Luciana",
+     "persona": "luciana"
+    },
+    {
+     "texto": "Eusebia",
+     "persona": "eusebia"
+    }
+   ]
+  },
+  {
+   "version": 3,
+   "fecha": "2026-12-29",
+   "titulo": "Los ocho bisabuelos",
+   "texto": "Juan José Izquierdo García, Emiliana Culebras Pérez, Santiago García Ortiz, Eugenia Pertusa Picazo, Juan Francisco Castellanos Navarro, Josefa Algaba Sierra, Miguel Noblejas Lucendo y Emilia Lozano Chaparro."
+  },
+  {
+   "version": 2,
+   "fecha": "2026-12-28",
+   "titulo": "Entra la familia de verdad",
+   "texto": "Pedro, sus padres y sus cuatro abuelos sustituyen a la familia de muestra. Se estrena la vista Apellidos, con el posible origen de cada uno.",
+   "enlaces": [
+    {
+     "texto": "Ver los apellidos",
+     "vista": "apellidos"
+    }
+   ]
+  },
+  {
+   "version": 1,
+   "fecha": "2026-12-28",
+   "titulo": "Nace la web",
+   "texto": "Anillos, árbol, mapa, archivo de documentos y una ficha para cada persona. De momento, con una familia inventada de muestra."
+  }
  ]
 }

@@ -1,5 +1,6 @@
 // Comprueba datos/familia.json. Uso: node scripts/validar.mjs
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 const D = JSON.parse(fs.readFileSync(new URL('../datos/familia.json', import.meta.url)));
 const errores = [];
@@ -78,6 +79,19 @@ for (const a of D.apellidos ?? []) {
   lugar(a.lugar, a.nombre);
   for (const m of a.menciones) if (!m.anio || !m.fuente?.nombre) e(`Apellido ${a.nombre}: mención sin año o sin fuente`); else if (m.documento && !docs.has(m.documento)) e(`Apellido ${a.nombre}: documento «${m.documento}» no existe`);
 }
+// Novedades: de la más nueva a la más antigua, sin saltos, y una versión nueva en cada subida.
+const N = D.novedades ?? [], VISTAS = ['arbol', 'mapa', 'archivo', 'apellidos', 'dudas'];
+N.forEach((n, i) => {
+  if (n.version !== N.length - i) e(`Novedades: la versión ${n.version} está fuera de orden`);
+  if (!/^\d{4}-\d\d-\d\d$/.test(n.fecha) || (i && n.fecha > N[i - 1].fecha)) e(`Novedades ${n.version}: fecha no válida`);
+  if (!n.titulo || !n.texto) e(`Novedades ${n.version}: falta el título o el texto`);
+  for (const x of n.enlaces ?? []) if (!x.texto || !(P.has(x.persona) || docs.has(x.doc) || VISTAS.includes(x.vista))) e(`Novedades ${n.version}: enlace no válido «${x.texto}»`);
+});
+try {
+  const raiz = new URL('..', import.meta.url), git = (...a) => execFileSync('git', a, { cwd: raiz, encoding: 'utf8', maxBuffer: 1e8, stdio: ['ignore', 'pipe', 'ignore'] });
+  const cambios = git('diff', '--name-only', '@{u}', '--', 'datos', 'js', 'css', 'documentos'), publicadas = JSON.parse(git('show', '@{u}:datos/familia.json')).novedades?.length ?? 0;
+  if (cambios && N.length <= publicadas) e(`Hay cambios sin contar: añade la versión ${publicadas + 1} al principio de «novedades»`);
+} catch { /* sin git o sin rama publicada no se puede comparar */ }
 // Versión de los archivos en index.html: cambia sola cuando cambia el código.
 const js = fs.readdirSync(new URL('../js/', import.meta.url)).filter(f => f.endsWith('.js')).sort(), h = createHash('sha256');
 for (const f of [...js.map(f => 'js/' + f), 'css/estilo.css']) h.update(fs.readFileSync(new URL('../' + f, import.meta.url)));

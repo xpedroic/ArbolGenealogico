@@ -1,4 +1,5 @@
 // Vista principal: los ascendientes como anillos de un tronco cortado.
+import { novedades, ultima } from './novedades.js';
 import { D, P, HOY, RAMA, NEUTRO, esc, nombre, vida, ascendientes, rama, estadoEn, vivosEn, historiaEn, primerAnio, generaciones, nace, hayTiempo } from './datos.js';
 
 const R0 = 82, ANCHO = [78, 74, 68, 62, 92], TAU = Math.PI * 2;
@@ -58,6 +59,7 @@ export function anillos(caja, { centro, ir }) {
       <h1>${esc(centro === D.meta.raiz ? D.meta.titulo : nombre(c))}</h1>
       <p class="lema">${centro === D.meta.raiz ? 'Cada anillo es una generación. Cuanto más cerca de la corteza, más atrás en el tiempo. Los colores claros están por confirmar.' : `Los ascendientes de ${esc(c.nombre)}. <button class="enlace" data-volver>Volver a ${esc(P.get(D.meta.raiz).nombre)}</button>`}</p>
       <dl class="cifras"><div><dt>personas</dt><dd>${n}</dd></div><div><dt>generaciones</dt><dd>${generaciones}</dd></div><div><dt>documentos</dt><dd>${docs}</dd></div><div><dt>huecos por llenar</dt><dd>${huecos}</dd></div></dl>
+      ${centro === D.meta.raiz ? ultima() : ''}
       ${!hayTiempo ? '<div hidden>' : '<div class="crecer">'}
         <button class="boton" id="play">Ver crecer el árbol</button>
         <label for="anio">Año <output id="oanio">${HOY}</output></label>
@@ -73,12 +75,17 @@ export function anillos(caja, { centro, ir }) {
       <path class="grieta" d="M${xy(R0 + 6, Math.PI / 2)}L${xy(fin, Math.PI / 2 - .012)}L${xy(corteza + 3, Math.PI / 2)}L${xy(fin, Math.PI / 2 + .014)}Z"/>
       <path class="celda medula" data-p="${c.id}" tabindex="0" role="button" aria-label="${esc(nombre(c))}" d="M${curva(R0, 0, TAU)}Z" style="--c:#17352b;--g:0"/>
       <g class="rotulos">${textos}<g class="yo" data-de="${c.id}"><text class="l0" y="-8">${esc(c.nombre)}</text><text class="l1" y="14">${esc(c.apellidos.split(' ')[0])}</text><text class="l1" y="31">${esc(c.apellidos.split(' ').slice(1).join(' '))}</text></g></g>
-    </svg></div></div>`;
+    </svg></div></div>${centro === D.meta.raiz ? novedades() : ''}`;
 
   const svg = caja.querySelector('svg'), ran = caja.querySelector('#anio'), out = caja.querySelector('#oanio'), suc = caja.querySelector('#suceso'), play = caja.querySelector('#play');
   const abrir = e => { const x = e.target.closest('[data-p],[data-ir]'); if (x) ir({ persona: x.dataset.p ?? x.dataset.ir }); };
   svg.addEventListener('click', abrir);
   svg.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(e); } });
+  caja.querySelector('#novedades')?.addEventListener('click', e => {
+    const b = e.target.closest('[data-p],[data-d],[data-v]'); if (!b) return;
+    ir(b.dataset.p ? { persona: b.dataset.p } : b.dataset.d ? { doc: b.dataset.d } : { vista: b.dataset.v, persona: null });
+  });
+  caja.querySelector('[data-novedades]')?.addEventListener('click', () => caja.querySelector('#novedades').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }));
   caja.querySelector('[data-volver]')?.addEventListener('click', () => ir({ centro: null }));
 
   function poner(a) {

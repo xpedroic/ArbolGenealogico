@@ -199,6 +199,15 @@ dl.gente button:hover{background:#c8d5c1}
 .dudas ul{list-style:none;padding:0;margin:0}.dudas ul li{border-left:5px solid var(--c);padding:7px 0 7px 14px;margin-bottom:8px}.dudas ul button{text-align:left;padding:0}.dudas ul p{margin:4px 0 0}
 .nodo.hipotesis rect{stroke-dasharray:2 4}
 .ficha .crono .enlace{display:block}.papeles{display:block;color:var(--suave)}.rastros{margin-top:26px}.rastros summary{cursor:pointer;font:600 22px var(--titulo)}
+/* Novedades */
+.ultima{margin:0;padding-top:16px;border-top:2px solid var(--tinta);max-width:34ch}.ultima strong{display:block}
+.novedades{display:grid;grid-template-columns:minmax(270px,380px) 1fr;gap:20px;padding:48px 24px 56px 5vw;background:var(--claro);scroll-margin-top:var(--cab)}
+.novedades h2{font-size:clamp(40px,4.4vw,60px);font-weight:500}.novedades h2+p{margin:14px 0 0;max-width:32ch}
+.novedades h3,.novedades summary{font:600 27px/1.1 var(--titulo)}.novedades summary{cursor:pointer}.novedades summary small{font:500 17px Alegreya,"Segoe UI",sans-serif}
+.novedades details{border-top:2px solid var(--tinta);padding:14px 0;max-width:66ch}.novedades h3~details:first-of-type{margin-top:30px}
+.novedades article{margin-top:20px;max-width:66ch}.novedades h4{margin:0;font-size:19px;line-height:1.25}.novedades h4 small{font-weight:400;font-size:15px;white-space:nowrap}
+.novedades article p{margin:3px 0 0}.novedades .ir{display:flex;flex-wrap:wrap;gap:2px 20px}.novedades .ir button{padding:5px 0}
+@media (min-width:801px){.con-ficha .novedades{grid-template-columns:1fr;padding-right:454px}}
 @media (max-width:1000px){.cab{gap:12px;padding:0 14px}.marca{display:none}#nav{gap:0}}
 @media (max-width:800px){
  :root{--cab:98px}
@@ -210,7 +219,8 @@ dl.gente button:hover{background:#c8d5c1}
  .anillos{display:flex;flex-direction:column;align-items:stretch;padding:20px 14px}
  .intro{display:contents}.intro h1{font-size:50px}.lema{margin:0}.cifras{order:3;margin:0}.crecer{order:2}.tronco{order:1;margin:0 -8px}
  .cifras{gap:8px 24px}
- .pista{display:none}
+ .pista,.ultima{display:none}
+ .novedades{display:block;margin-top:30px;padding:34px 14px 40px}.novedades h2+p{margin-bottom:26px;max-width:none}.novedades .ir button{padding:9px 0}
  .arbol,.mapa{min-height:calc(100dvh - 190px)}
  .mapa{display:flex;flex-direction:column}#plano{order:0;height:58dvh}.lugares{padding:18px 14px}
  .tiempo{padding:0 14px 20px}.ahora{gap:12px;min-height:92px}.ahora h2{font-size:44px}.ahora p{font-size:15.5px;line-height:1.25}

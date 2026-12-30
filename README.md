@@ -5,7 +5,7 @@ Es una web estática, sin compilación ni servicios de pago, pensada para GitHub
 
 | Vista | Qué enseña |
 | --- | --- |
-| Anillos | Los ascendientes como anillos de un tronco. El control de año muestra quién vivía en cada momento |
+| Anillos | Los ascendientes como anillos de un tronco, con las novedades de cada versión debajo. El control de año muestra quién vivía en cada momento |
 | Árbol | Ascendientes, hermanos, parejas y descendientes de la persona central |
 | Tiempo | Todas las vidas en paralelo, con el contexto histórico |
 | Mapa | Lugares y movimientos de cada rama |

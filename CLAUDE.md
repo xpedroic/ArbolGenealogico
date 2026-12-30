@@ -13,6 +13,7 @@ Web estática en español, sin compilación. Los datos viven en `datos/familia.j
 - `nacimiento`, `defuncion` y `uniones[]` llevan `documento` (id) con el papel del que sale el dato. Los recortes de `apellidos` se enlazan solos a la ficha de cada fallecido que comparte uno o los dos apellidos (`rastrosDe`), y al revés en el visor (`relacionadas`).
 - `apellidos`: rastros de gente con el mismo apellido, `{nombre, persona, lugar, origen, fuente, menciones[{anio,titulo,texto,fuente,documento}]}`. Nunca se presentan como antepasados.
 - La vista Tiempo y el control de año aparecen solos cuando se sabe cuándo nació el 60 % de los fallecidos hasta los bisabuelos (`hayTiempo`).
+- `novedades[{version,fecha,titulo,texto,enlaces[{texto,persona|doc|vista}]}]`: lo que sale en la portada, de la más nueva a la más antigua. **Cada subida lleva una versión nueva al principio** (lo pidió la familia; `validar.mjs` da error si hay cambios sin contar). Fecha de España. Se escribe para la familia: qué se ha encontrado, confirmado o descartado, sin tecnicismos y diciendo si falta confirmarlo. Las versiones antiguas no se renumeran. De los vivos, solo el nombre.
 - `familysearch` (en persona): código de su ficha, se enlaza solo. `preguntas[{persona,texto}]`: lo que hay que preguntar a la familia. La vista Dudas junta las preguntas y todo lo que no está `confirmado`; al confirmar algo, cambiar la `certeza` y quitar la pregunta.
 
 ## Reglas
